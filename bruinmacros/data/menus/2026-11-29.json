@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "2026-11-28T20:56:14+00:00",
+ "updated": "2026-11-29T02:04:32+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -1578,10 +1578,10 @@
          "id": "887",
          "name": "Sauteed Spinach & Kale",
          "serving": "1.64oz",
-         "cal": 30.0,
+         "cal": 123.0,
          "p": 1.95,
          "c": 4.1,
-         "f": 1.15,
+         "f": 11.44,
          "tags": []
         }
        ]
