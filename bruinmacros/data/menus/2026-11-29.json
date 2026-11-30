@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "2026-11-29T21:17:09+00:00",
+ "updated": "2026-11-30T02:45:20+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -950,23 +950,33 @@
        "name": "The Kitchen",
        "items": [
         {
-         "id": "3423",
-         "name": "Texas BBQ Beef Brisket Nachos w/ Spicy Green Chili Cheese Sauce",
-         "serving": "8.64oz",
-         "cal": 550.0,
-         "p": 34.27,
-         "c": 33.83,
-         "f": 29.91,
+         "id": "2052",
+         "name": "Carne Asada Fries",
+         "serving": "3.81oz",
+         "cal": 183.0,
+         "p": 12.46,
+         "c": 6.78,
+         "f": 11.3,
          "tags": []
         },
         {
-         "id": "3403",
-         "name": "Guacamole Nachos",
-         "serving": "6.42oz",
-         "cal": 509.0,
-         "p": 13.9,
-         "c": 60.74,
-         "f": 23.68,
+         "id": "6188",
+         "name": "Beyond Chicken Tenders",
+         "serving": "4oz",
+         "cal": 303.0,
+         "p": 18.45,
+         "c": 18.45,
+         "f": 15.81,
+         "tags": []
+        },
+        {
+         "id": "744",
+         "name": "French Fries",
+         "serving": "4oz",
+         "cal": 163.0,
+         "p": 2.7,
+         "c": 26.98,
+         "f": 4.04,
          "tags": []
         }
        ]
@@ -1086,16 +1096,6 @@
        "name": "Harvest Kitchen",
        "items": [
         {
-         "id": "6907",
-         "name": "Garlic Marinated Chicken Thigh",
-         "serving": "3.05oz",
-         "cal": 115.0,
-         "p": 15.57,
-         "c": 0.77,
-         "f": 4.58,
-         "tags": []
-        },
-        {
          "id": "7327",
          "name": "Cilantro Rice",
          "serving": "3.68oz",
@@ -1134,6 +1134,16 @@
          "c": 13.19,
          "f": 9.49,
          "tags": []
+        },
+        {
+         "id": "6125",
+         "name": "Hawaiian Roasted Pork",
+         "serving": "6.06oz",
+         "cal": 324.0,
+         "p": 31.25,
+         "c": 7.92,
+         "f": 18.32,
+         "tags": []
         }
        ]
       },
@@ -1151,16 +1161,6 @@
          "tags": []
         },
         {
-         "id": "7335",
-         "name": "Roasted Broccoli w/ Garlic",
-         "serving": "3.24oz",
-         "cal": 85.0,
-         "p": 2.65,
-         "c": 5.21,
-         "f": 6.36,
-         "tags": []
-        },
-        {
          "id": "6903",
          "name": "Pan Roasted Mushrooms with Onions",
          "serving": "2.8oz",
@@ -1168,6 +1168,26 @@
          "p": 2.03,
          "c": 4.25,
          "f": 1.47,
+         "tags": []
+        },
+        {
+         "id": "6905",
+         "name": "Roasted Brussels Sprouts",
+         "serving": "2.15oz",
+         "cal": 35.0,
+         "p": 2.03,
+         "c": 5.4,
+         "f": 1.14,
+         "tags": []
+        },
+        {
+         "id": "6364",
+         "name": "Buttery Corn on the Cob",
+         "serving": "5.19oz",
+         "cal": 185.0,
+         "p": 5.06,
+         "c": 31.78,
+         "f": 5.48,
          "tags": []
         }
        ]
@@ -1249,6 +1269,36 @@
          "p": 0.15,
          "c": 3.7,
          "f": 0.03,
+         "tags": []
+        },
+        {
+         "id": "7941",
+         "name": "Shrimp Ceviche Tostada Bar",
+         "serving": "3.42oz",
+         "cal": 71.0,
+         "p": 12.66,
+         "c": 2.87,
+         "f": 1.25,
+         "tags": []
+        },
+        {
+         "id": "3451",
+         "name": "Elote (Mexican Street Corn)",
+         "serving": "1.88oz",
+         "cal": 126.0,
+         "p": 1.92,
+         "c": 7.5,
+         "f": 9.37,
+         "tags": []
+        },
+        {
+         "id": "1795",
+         "name": "Cole Slaw",
+         "serving": "3.99oz",
+         "cal": 299.0,
+         "p": 1.21,
+         "c": 8.01,
+         "f": 29.0,
          "tags": []
         }
        ]
@@ -1500,13 +1550,13 @@
          "tags": []
         },
         {
-         "id": "2200",
-         "name": "Yukon Gold Potato & Celery Root Mash",
-         "serving": "2.06oz",
-         "cal": 53.0,
-         "p": 1.33,
-         "c": 10.83,
-         "f": 0.61,
+         "id": "178",
+         "name": "Mashed Potatoes",
+         "serving": "4oz",
+         "cal": 102.0,
+         "p": 1.81,
+         "c": 13.61,
+         "f": 4.77,
          "tags": []
         },
         {
@@ -1555,12 +1605,12 @@
          "tags": []
         },
         {
-         "id": "929",
-         "name": "Red Quinoa",
-         "serving": "2.33oz",
-         "cal": 97.0,
-         "p": 3.68,
-         "c": 17.13,
+         "id": "937",
+         "name": "Tri-Color Quinoa",
+         "serving": "2.34oz",
+         "cal": 98.0,
+         "p": 3.69,
+         "c": 17.3,
          "f": 1.54,
          "tags": []
         },
@@ -1786,16 +1836,6 @@
          "tags": []
         },
         {
-         "id": "888",
-         "name": "Cacao Butter",
-         "serving": "1.09oz",
-         "cal": 38.0,
-         "p": 0.97,
-         "c": 7.08,
-         "f": 0.69,
-         "tags": []
-        },
-        {
          "id": "3156",
          "name": "Chocolate Peanut Butter",
          "serving": "1.03oz",
@@ -1806,23 +1846,33 @@
          "tags": []
         },
         {
-         "id": "994",
-         "name": "Pear-Pineapple Compote",
-         "serving": "1.76oz",
-         "cal": 48.0,
-         "p": 0.3,
-         "c": 11.92,
-         "f": 0.06,
+         "id": "2939",
+         "name": "Almond Cashew Butter",
+         "serving": "1oz",
+         "cal": 167.0,
+         "p": 5.12,
+         "c": 7.24,
+         "f": 14.09,
          "tags": []
         },
         {
-         "id": "3384",
-         "name": "Nopales & Vanilla Marmalade",
-         "serving": "1.95oz",
-         "cal": 59.0,
-         "p": 0.51,
-         "c": 15.17,
-         "f": 0.04,
+         "id": "2179",
+         "name": "Pineapple Compote",
+         "serving": "1.02oz",
+         "cal": 35.0,
+         "p": 0.13,
+         "c": 8.97,
+         "f": 0.03,
+         "tags": []
+        },
+        {
+         "id": "1205",
+         "name": "Blueberry Compote",
+         "serving": "1.7oz",
+         "cal": 31.0,
+         "p": 0.07,
+         "c": 7.47,
+         "f": 0.11,
          "tags": []
         }
        ]
@@ -2109,13 +2159,13 @@
          "tags": []
         },
         {
-         "id": "3651",
-         "name": "Campania Panini",
-         "serving": "11.98oz",
-         "cal": 306.0,
-         "p": 8.32,
-         "c": 30.08,
-         "f": 18.03,
+         "id": "6342",
+         "name": "Grilled Cheese Spanakopita",
+         "serving": "2.72oz",
+         "cal": 127.0,
+         "p": 7.25,
+         "c": 15.94,
+         "f": 4.44,
          "tags": []
         },
         {
@@ -2139,13 +2189,13 @@
          "tags": []
         },
         {
-         "id": "1396",
-         "name": "Greek Style Roasted Carrot & Pepper Saute",
-         "serving": "3.36oz",
-         "cal": 85.0,
-         "p": 0.95,
-         "c": 7.23,
-         "f": 5.83,
+         "id": "3537",
+         "name": "Roasted Cumin & Coriander Carrots",
+         "serving": "2oz",
+         "cal": 14.0,
+         "p": 0.18,
+         "c": 1.81,
+         "f": 0.75,
          "tags": []
         },
         {
@@ -2157,27 +2207,6 @@
          "c": 4.49,
          "f": 6.76,
          "tags": []
-        },
-        {
-         "id": "5077",
-         "name": "Moroccan Couscous Salad",
-         "serving": "2.02oz",
-         "cal": 127.0,
-         "p": 2.88,
-         "c": 16.75,
-         "f": 5.98,
-         "tags": []
-        },
-        {
-         "id": "10626",
-         "name": "Three-Bean Salad",
-         "serving": "160oz",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
         }
        ]
       },
@@ -2281,13 +2310,13 @@
          "tags": []
         },
         {
-         "id": "4297",
-         "name": "Italian Cream Cake",
-         "serving": "1.9oz",
-         "cal": 207.0,
-         "p": 2.38,
-         "c": 20.43,
-         "f": 12.73,
+         "id": "5378",
+         "name": "Greek Honey Pistachio Cake",
+         "serving": "1.83oz",
+         "cal": 196.0,
+         "p": 3.37,
+         "c": 17.76,
+         "f": 12.48,
          "tags": []
         },
         {
@@ -2306,6 +2335,36 @@
       {
        "name": "Mezze",
        "items": [
+        {
+         "id": "2013",
+         "name": "Spanish Style Grilled Pork Chop",
+         "serving": "3.55oz",
+         "cal": 106.0,
+         "p": 0.15,
+         "c": 0.84,
+         "f": 10.88,
+         "tags": []
+        },
+        {
+         "id": "1123",
+         "name": "Spinach, Tomato, & Pesto Grilled Cheese Sandwich",
+         "serving": "4.86oz",
+         "cal": 274.0,
+         "p": 13.33,
+         "c": 34.51,
+         "f": 8.99,
+         "tags": []
+        },
+        {
+         "id": "2492",
+         "name": "Risi & Bisi Garlic Rice",
+         "serving": "3.13oz",
+         "cal": 145.0,
+         "p": 1.99,
+         "c": 18.64,
+         "f": 6.82,
+         "tags": []
+        },
         {
          "id": "5476",
          "name": "Focaccia",
@@ -2328,36 +2387,6 @@
          "tags": []
         },
         {
-         "id": "6637",
-         "name": "Sun-Dried Tomato Pesto",
-         "serving": "0.98oz",
-         "cal": 146.0,
-         "p": 2.06,
-         "c": 7.15,
-         "f": 12.59,
-         "tags": []
-        },
-        {
-         "id": "869",
-         "name": "Garlic Oil",
-         "serving": "1.46oz",
-         "cal": 275.0,
-         "p": 0.9,
-         "c": 4.67,
-         "f": 27.25,
-         "tags": []
-        },
-        {
-         "id": "6696",
-         "name": "Parsley Pesto",
-         "serving": "1.31oz",
-         "cal": 159.0,
-         "p": 4.86,
-         "c": 2.09,
-         "f": 14.78,
-         "tags": []
-        },
-        {
          "id": "173",
          "name": "Hummus",
          "serving": "0.13lb",
@@ -2368,36 +2397,6 @@
          "tags": []
         },
         {
-         "id": "2748",
-         "name": "Tzatziki",
-         "serving": "1.03oz",
-         "cal": 20.0,
-         "p": 2.57,
-         "c": 1.22,
-         "f": 0.53,
-         "tags": []
-        },
-        {
-         "id": "4416",
-         "name": "Baba Ghanoush",
-         "serving": "4.64oz",
-         "cal": 73.0,
-         "p": 2.1,
-         "c": 8.55,
-         "f": 4.05,
-         "tags": []
-        },
-        {
-         "id": "6203",
-         "name": "Muhammara (Spicy Roasted Pepper Dip)",
-         "serving": "1.99oz",
-         "cal": 97.0,
-         "p": 1.68,
-         "c": 3.5,
-         "f": 8.38,
-         "tags": []
-        },
-        {
          "id": "1511",
          "name": "Artichoke Spinach Dip",
          "serving": "2.28oz",
@@ -2405,16 +2404,6 @@
          "p": 2.8,
          "c": 4.48,
          "f": 10.3,
-         "tags": []
-        },
-        {
-         "id": "2565",
-         "name": "Cauliflower Skordalia Spread",
-         "serving": "1.21oz",
-         "cal": 49.0,
-         "p": 1.5,
-         "c": 3.73,
-         "f": 3.33,
          "tags": []
         },
         {
@@ -2438,26 +2427,6 @@
          "tags": []
         },
         {
-         "id": "1569",
-         "name": "Tunisian Vegetable Dip",
-         "serving": "1oz",
-         "cal": 35.0,
-         "p": 0.44,
-         "c": 4.2,
-         "f": 2.01,
-         "tags": []
-        },
-        {
-         "id": "1323",
-         "name": "Morrocan Spicy Lentil Dip",
-         "serving": "4.19oz",
-         "cal": 190.0,
-         "p": 12.44,
-         "c": 32.65,
-         "f": 1.69,
-         "tags": []
-        },
-        {
          "id": "1274",
          "name": "White Bean, Feta, & Za'atar Spread",
          "serving": "1.14oz",
@@ -2465,46 +2434,6 @@
          "p": 1.89,
          "c": 3.89,
          "f": 3.69,
-         "tags": []
-        },
-        {
-         "id": "3043",
-         "name": "Zhug",
-         "serving": "1.08oz",
-         "cal": 1797.0,
-         "p": 0.48,
-         "c": 1.73,
-         "f": 198.1,
-         "tags": []
-        },
-        {
-         "id": "8142",
-         "name": "Garlic Lebneh",
-         "serving": "8.64oz",
-         "cal": 142.0,
-         "p": 23.13,
-         "c": 9.57,
-         "f": 0.88,
-         "tags": []
-        },
-        {
-         "id": "1870",
-         "name": "Htipiti Feta Spread",
-         "serving": "1oz",
-         "cal": 70.0,
-         "p": 2.87,
-         "c": 2.65,
-         "f": 5.24,
-         "tags": []
-        },
-        {
-         "id": "3852",
-         "name": "Marinated Red Grape Tomatoes",
-         "serving": "4.7oz",
-         "cal": 307.0,
-         "p": 0.88,
-         "c": 4.34,
-         "f": 30.93,
          "tags": []
         },
         {
@@ -2601,27 +2530,6 @@
          "c": 4.49,
          "f": 6.76,
          "tags": []
-        },
-        {
-         "id": "5077",
-         "name": "Moroccan Couscous Salad",
-         "serving": "2.02oz",
-         "cal": 127.0,
-         "p": 2.88,
-         "c": 16.75,
-         "f": 5.98,
-         "tags": []
-        },
-        {
-         "id": "10626",
-         "name": "Three-Bean Salad",
-         "serving": "160oz",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
         }
        ]
       },
