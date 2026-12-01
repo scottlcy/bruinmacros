@@ -195,7 +195,7 @@
   "c": 8.88,
   "p": 3.22,
   "tags": [],
-  "fetched": "2026-10-31",
+  "fetched": "2026-11-30",
   "seen": "2026-11-30"
  },
  "1931": {
@@ -328,7 +328,7 @@
   "p": 12.66,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-11-29"
+  "seen": "2026-11-30"
  },
  "2400": {
   "name": "Larchmont Chicken Salad",
@@ -339,7 +339,7 @@
   "p": 6.11,
   "tags": [],
   "fetched": "2026-11-08",
-  "seen": "2026-11-15"
+  "seen": "2026-11-30"
  },
  "5612": {
   "name": "Balsamic & Parmesan Broccoli Salad",
@@ -350,7 +350,7 @@
   "p": 3.46,
   "tags": [],
   "fetched": "2026-11-08",
-  "seen": "2026-11-19"
+  "seen": "2026-11-30"
  },
  "5432": {
   "name": "Chocolate Ganache Cake",
@@ -1536,13 +1536,13 @@
  "2131": {
   "name": "Baked Purple Potato",
   "serving": "3.09oz",
-  "cal": 87.0,
-  "f": 2.34,
+  "cal": 352.0,
+  "f": 31.76,
   "c": 14.91,
   "p": 1.75,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-11-30",
+  "seen": "2026-11-30"
  },
  "2179": {
   "name": "Pineapple Compote",
@@ -5219,13 +5219,13 @@
  "985": {
   "name": "Sauteed Kale",
   "serving": "2.33oz",
-  "cal": 48.0,
-  "f": 2.18,
+  "cal": 239.0,
+  "f": 23.43,
   "c": 5.96,
   "p": 2.57,
   "tags": [],
-  "fetched": "2026-10-27",
-  "seen": "2026-11-22"
+  "fetched": "2026-11-30",
+  "seen": "2026-11-30"
  },
  "989": {
   "name": "Scrambled Egg Whites",
@@ -6141,7 +6141,7 @@
   "c": 28.49,
   "p": 2.82,
   "tags": [],
-  "fetched": "2026-10-31",
+  "fetched": "2026-11-30",
   "seen": "2026-11-30"
  },
  "2858": {
@@ -6280,11 +6280,11 @@
   "name": "Herbed Cream Cheese",
   "serving": "1.03oz",
   "cal": 62.0,
-  "f": 5.06,
+  "f": 5.08,
   "c": 2.1,
   "p": 3.06,
   "tags": [],
-  "fetched": "2026-10-31",
+  "fetched": "2026-11-30",
   "seen": "2026-11-30"
  },
  "3049": {
@@ -10137,8 +10137,8 @@
   "c": 7.66,
   "p": 2.78,
   "tags": [],
-  "fetched": "2026-10-29",
-  "seen": "2026-11-19"
+  "fetched": "2026-11-30",
+  "seen": "2026-11-30"
  },
  "10501": {
   "name": "Speical K Berry",
@@ -10261,7 +10261,7 @@
   "c": 7.47,
   "p": 0.07,
   "tags": [],
-  "fetched": "2026-10-31",
+  "fetched": "2026-11-30",
   "seen": "2026-11-30"
  },
  "1302": {
@@ -12592,7 +12592,7 @@
   "p": 5.06,
   "tags": [],
   "fetched": "2026-11-11",
-  "seen": "2026-11-29"
+  "seen": "2026-11-30"
  },
  "6365": {
   "name": "Kansas City BBQ Pork Ribs",
@@ -14149,7 +14149,7 @@
   "p": 1.29,
   "tags": [],
   "fetched": "2026-11-05",
-  "seen": "2026-11-20"
+  "seen": "2026-11-30"
  },
  "2064": {
   "name": "Tri-Color Quinoa Pancake w/ Blueberries",
@@ -14513,7 +14513,7 @@
   "p": 1.84,
   "tags": [],
   "fetched": "2026-11-01",
-  "seen": "2026-11-28"
+  "seen": "2026-11-30"
  },
  "7343": {
   "name": "Country Fried Beef Steak",
@@ -14625,7 +14625,7 @@
   "p": 7.32,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-29"
+  "seen": "2026-11-30"
  },
  "1555": {
   "name": "Baked Cod w/ Tarragon Dijon Sauce",
@@ -14636,7 +14636,7 @@
   "p": 14.27,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-11-29"
+  "seen": "2026-11-30"
  },
  "2052": {
   "name": "Carne Asada Fries",
@@ -15001,7 +15001,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-10",
-  "seen": "2026-11-17"
+  "seen": "2026-11-30"
  },
  "7580": {
   "name": "Halal Chipotle BBQ Chicken Thigh",
@@ -15552,7 +15552,7 @@
   "p": 31.25,
   "tags": [],
   "fetched": "2026-11-15",
-  "seen": "2026-11-29"
+  "seen": "2026-11-30"
  },
  "6182": {
   "name": "Peppered Beyond Steak",
@@ -18332,7 +18332,7 @@
   "p": 1.92,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-29"
+  "seen": "2026-11-30"
  },
  "3513": {
   "name": "Albacore Tuna, Beet, Roasted Potato, & Egg Salad",
@@ -25300,7 +25300,7 @@
   "p": 7.67,
   "tags": [],
   "fetched": "2026-11-21",
-  "seen": "2026-11-23"
+  "seen": "2026-11-30"
  },
  "10758": {
   "name": "Pumpkin Cheesecake",
@@ -25486,6 +25486,28 @@
   "f": 6.41,
   "c": 11.33,
   "p": 10.94,
+  "tags": [],
+  "fetched": "2026-11-30",
+  "seen": "2026-11-30"
+ },
+ "1200": {
+  "name": "Roasted Cauliflower",
+  "serving": "3.37oz",
+  "cal": 54.0,
+  "f": 3.4,
+  "c": 4.99,
+  "p": 1.82,
+  "tags": [],
+  "fetched": "2026-11-30",
+  "seen": "2026-11-30"
+ },
+ "2992": {
+  "name": "Marleny's Vegan Ceviche",
+  "serving": "2.38oz",
+  "cal": 16.0,
+  "f": 0.14,
+  "c": 3.47,
+  "p": 0.74,
   "tags": [],
   "fetched": "2026-11-30",
   "seen": "2026-11-30"
