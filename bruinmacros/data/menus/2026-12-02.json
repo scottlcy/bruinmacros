@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "2026-12-01T16:09:00+00:00",
+ "updated": "2026-12-02T11:47:58+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -1967,10 +1967,10 @@
          "id": "3143",
          "name": "Roasted Pork, Sorrel, & Goat Cheese Pizza",
          "serving": "2.62oz",
-         "cal": 150.0,
+         "cal": 156.0,
          "p": 6.6,
-         "c": 22.99,
-         "f": 3.97,
+         "c": 23.19,
+         "f": 4.46,
          "tags": []
         },
         {
@@ -3816,6 +3816,16 @@
          "tags": []
         },
         {
+         "id": "1421",
+         "name": "Stewed Cannellini Beans w/ Tomatoes",
+         "serving": "3.68oz",
+         "cal": 74.0,
+         "p": 2.69,
+         "c": 9.13,
+         "f": 3.03,
+         "tags": []
+        },
+        {
          "id": "2134",
          "name": "Honey-Glazed Tempeh",
          "serving": "2.53oz",
@@ -4339,16 +4349,6 @@
        "name": "Spice Kitchen",
        "items": [
         {
-         "id": "1427",
-         "name": "Chicken Katsu Cutlet Curry Bowl",
-         "serving": "6oz",
-         "cal": 189.0,
-         "p": 12.94,
-         "c": 15.78,
-         "f": 7.6,
-         "tags": []
-        },
-        {
          "id": "7445",
          "name": "Japanese Tofu Cutlet Curry Bowl",
          "serving": "9.3oz",
@@ -4377,6 +4377,17 @@
          "c": 139.94,
          "f": 1.6,
          "tags": []
+        },
+        {
+         "id": "2612",
+         "name": "Chicken Katsu Udon Noodle Bowl",
+         "serving": "23.76oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
         }
        ]
       },
@@ -4793,10 +4804,10 @@
          "id": "3746",
          "name": "Bruin Waffle Plate",
          "serving": "8.58oz",
-         "cal": 481.0,
-         "p": 28.35,
-         "c": 63.3,
-         "f": 39.36,
+         "cal": 476.0,
+         "p": 28.27,
+         "c": 62.62,
+         "f": 39.16,
          "tags": []
         },
         {
