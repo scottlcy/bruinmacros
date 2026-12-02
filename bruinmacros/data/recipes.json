@@ -328,7 +328,7 @@
   "p": 12.66,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-11-30"
+  "seen": "2026-12-02"
  },
  "2400": {
   "name": "Larchmont Chicken Salad",
@@ -350,7 +350,7 @@
   "p": 3.46,
   "tags": [],
   "fetched": "2026-11-08",
-  "seen": "2026-11-30"
+  "seen": "2026-12-02"
  },
  "5432": {
   "name": "Chocolate Ganache Cake",
@@ -8681,7 +8681,7 @@
   "p": 0.26,
   "tags": [],
   "fetched": "2026-11-08",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "1001": {
   "name": "Crunchy French Toast w/ Pistachio Butter & Pineapple",
@@ -10138,7 +10138,7 @@
   "p": 2.78,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-11-30"
+  "seen": "2026-12-02"
  },
  "10501": {
   "name": "Speical K Berry",
@@ -10215,8 +10215,8 @@
   "p": 0,
   "tags": [],
   "nodata": true,
-  "fetched": "2026-10-28",
-  "seen": "2026-11-25"
+  "fetched": "2026-12-02",
+  "seen": "2026-12-02"
  },
  "6189": {
   "name": "Soup Special",
@@ -13971,8 +13971,8 @@
   "p": 0,
   "tags": [],
   "nodata": true,
-  "fetched": "2026-10-01",
-  "seen": "2026-10-26"
+  "fetched": "2026-12-02",
+  "seen": "2026-12-02"
  },
  "812": {
   "name": "Mexican Street Corn Salad",
@@ -14093,7 +14093,7 @@
   "p": 3.97,
   "tags": [],
   "fetched": "2026-11-08",
-  "seen": "2026-11-15"
+  "seen": "2026-12-02"
  },
  "10458": {
   "name": "Glazed Salmon",
@@ -16016,7 +16016,7 @@
   "p": 17.8,
   "tags": [],
   "fetched": "2026-11-10",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "1220": {
   "name": "Calypso Bean, Shell Pasta, & Arugula Sauté",
@@ -16671,13 +16671,13 @@
  "7578": {
   "name": "Herbed Farro",
   "serving": "1.27oz",
-  "cal": 65.0,
-  "f": 2.76,
+  "cal": 373.0,
+  "f": 36.79,
   "c": 8.59,
   "p": 1.78,
   "tags": [],
-  "fetched": "2026-10-06",
-  "seen": "2026-11-03"
+  "fetched": "2026-12-02",
+  "seen": "2026-12-02"
  },
  "10555": {
   "name": "Yucatan Pork w/ Plantain Bowl",
@@ -25521,6 +25521,17 @@
   "p": 0,
   "tags": [],
   "nodata": true,
+  "fetched": "2026-12-02",
+  "seen": "2026-12-02"
+ },
+ "1467": {
+  "name": "Teriyaki Glazed Tofu Bowl",
+  "serving": "15.98oz",
+  "cal": 999.0,
+  "f": 15.04,
+  "c": 179.12,
+  "p": 32.29,
+  "tags": [],
   "fetched": "2026-12-02",
   "seen": "2026-12-02"
  }
