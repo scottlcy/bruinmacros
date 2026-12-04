@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated": "2026-12-03T15:52:34+00:00",
+ "updated": "2026-12-04T01:06:50+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -683,13 +683,13 @@
          "tags": []
         },
         {
-         "id": "10040",
-         "name": "Potato Dumpling Soup",
+         "id": "753",
+         "name": "Garden Vegetable Soup",
          "serving": "6oz",
-         "cal": 149.0,
-         "p": 3.11,
-         "c": 13.19,
-         "f": 9.49,
+         "cal": 34.0,
+         "p": 1.29,
+         "c": 6.12,
+         "f": 0.65,
          "tags": []
         }
        ]
@@ -806,6 +806,46 @@
          "p": 0.24,
          "c": 2.3,
          "f": 0.05,
+         "tags": []
+        },
+        {
+         "id": "10382",
+         "name": "Chickpea Salad w/ Roasted Chilies",
+         "serving": "2.01oz",
+         "cal": 76.0,
+         "p": 2.78,
+         "c": 7.66,
+         "f": 3.76,
+         "tags": []
+        },
+        {
+         "id": "5612",
+         "name": "Balsamic & Parmesan Broccoli Salad",
+         "serving": "2oz",
+         "cal": 70.0,
+         "p": 3.46,
+         "c": 3.07,
+         "f": 5.2,
+         "tags": []
+        },
+        {
+         "id": "7941",
+         "name": "Shrimp Ceviche Tostada Bar",
+         "serving": "3.42oz",
+         "cal": 71.0,
+         "p": 12.66,
+         "c": 2.87,
+         "f": 1.25,
+         "tags": []
+        },
+        {
+         "id": "2400",
+         "name": "Larchmont Chicken Salad",
+         "serving": "3oz",
+         "cal": 88.0,
+         "p": 6.11,
+         "c": 3.14,
+         "f": 5.73,
          "tags": []
         }
        ]
@@ -1143,13 +1183,24 @@
          "tags": []
         },
         {
-         "id": "10040",
-         "name": "Potato Dumpling Soup",
-         "serving": "6oz",
-         "cal": 149.0,
-         "p": 3.11,
-         "c": 13.19,
-         "f": 9.49,
+         "id": "752",
+         "name": "Garden Vegetable Soup",
+         "serving": "21.11oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "6401",
+         "name": "Smoked Chicken w/ Alabama White Sauce",
+         "serving": "2.99oz",
+         "cal": 224.0,
+         "p": 12.46,
+         "c": 3.09,
+         "f": 17.62,
          "tags": []
         }
        ]
@@ -1266,6 +1317,56 @@
          "p": 0.15,
          "c": 3.7,
          "f": 0.03,
+         "tags": []
+        },
+        {
+         "id": "7941",
+         "name": "Shrimp Ceviche Tostada Bar",
+         "serving": "3.42oz",
+         "cal": 71.0,
+         "p": 12.66,
+         "c": 2.87,
+         "f": 1.25,
+         "tags": []
+        },
+        {
+         "id": "5612",
+         "name": "Balsamic & Parmesan Broccoli Salad",
+         "serving": "2oz",
+         "cal": 70.0,
+         "p": 3.46,
+         "c": 3.07,
+         "f": 5.2,
+         "tags": []
+        },
+        {
+         "id": "2400",
+         "name": "Larchmont Chicken Salad",
+         "serving": "3oz",
+         "cal": 88.0,
+         "p": 6.11,
+         "c": 3.14,
+         "f": 5.73,
+         "tags": []
+        },
+        {
+         "id": "10382",
+         "name": "Chickpea Salad w/ Roasted Chilies",
+         "serving": "2.01oz",
+         "cal": 76.0,
+         "p": 2.78,
+         "c": 7.66,
+         "f": 3.76,
+         "tags": []
+        },
+        {
+         "id": "3451",
+         "name": "Elote (Mexican Street Corn)",
+         "serving": "1.88oz",
+         "cal": 126.0,
+         "p": 1.92,
+         "c": 7.5,
+         "f": 9.37,
          "tags": []
         }
        ]
@@ -2062,16 +2163,6 @@
          "tags": []
         },
         {
-         "id": "2230",
-         "name": "Red Quinoa & Sweet Potato Patty",
-         "serving": "2.07oz",
-         "cal": 75.0,
-         "p": 1.85,
-         "c": 15.46,
-         "f": 0.61,
-         "tags": []
-        },
-        {
          "id": "1072",
          "name": "Roasted Potatoes & Fennel",
          "serving": "2.47oz",
@@ -2079,6 +2170,16 @@
          "p": 1.6,
          "c": 13.2,
          "f": 7.71,
+         "tags": []
+        },
+        {
+         "id": "3508",
+         "name": "Thai Tofu Stacker",
+         "serving": "2.1oz",
+         "cal": 78.0,
+         "p": 3.64,
+         "c": 10.03,
+         "f": 2.56,
          "tags": []
         }
        ]
@@ -2573,6 +2674,16 @@
          "tags": []
         },
         {
+         "id": "1971",
+         "name": "Black Eyed Peas & Collard Greens",
+         "serving": "2.38oz",
+         "cal": 66.0,
+         "p": 1.29,
+         "c": 3.69,
+         "f": 5.2,
+         "tags": []
+        },
+        {
          "id": "956",
          "name": "Brown Calrose Rice",
          "serving": "2.03oz",
@@ -2583,13 +2694,13 @@
          "tags": []
         },
         {
-         "id": "3994",
-         "name": "Mixed Grains -- Lentil, Chickpea, Quinoa & Brown Rice",
-         "serving": "2oz",
-         "cal": 114.0,
-         "p": 5.01,
-         "c": 21.2,
-         "f": 1.02,
+         "id": "8055",
+         "name": "Green Chile Rice",
+         "serving": "3.76oz",
+         "cal": 109.0,
+         "p": 4.07,
+         "c": 21.47,
+         "f": 0.92,
          "tags": []
         },
         {
@@ -3211,13 +3322,13 @@
          "tags": []
         },
         {
-         "id": "3725",
-         "name": "Green Beans & Mushrooms",
-         "serving": "2.74oz",
-         "cal": 27.0,
-         "p": 1.06,
-         "c": 5.25,
-         "f": 0.05,
+         "id": "3116",
+         "name": "Wild Mushroom Saute",
+         "serving": "2.55oz",
+         "cal": 34.0,
+         "p": 1.47,
+         "c": 3.03,
+         "f": 2.1,
          "tags": []
         },
         {
@@ -3239,17 +3350,6 @@
          "c": 16.75,
          "f": 5.98,
          "tags": []
-        },
-        {
-         "id": "10626",
-         "name": "Three-Bean Salad",
-         "serving": "160oz",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
         }
        ]
       },
@@ -3379,6 +3479,38 @@
        "name": "Mezze",
        "items": [
         {
+         "id": "8477",
+         "name": "Mezze Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "6181",
+         "name": "Mezze Vegetarian Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "2495",
+         "name": "Lebanese Rice",
+         "serving": "3.93oz",
+         "cal": 172.0,
+         "p": 3.13,
+         "c": 35.62,
+         "f": 1.62,
+         "tags": []
+        },
+        {
          "id": "5476",
          "name": "Focaccia",
          "serving": "80.45oz",
@@ -3450,16 +3582,6 @@
          "tags": []
         },
         {
-         "id": "4416",
-         "name": "Baba Ghanoush",
-         "serving": "4.64oz",
-         "cal": 73.0,
-         "p": 2.1,
-         "c": 8.55,
-         "f": 4.05,
-         "tags": []
-        },
-        {
          "id": "6203",
          "name": "Muhammara (Spicy Roasted Pepper Dip)",
          "serving": "1.99oz",
@@ -3470,26 +3592,6 @@
          "tags": []
         },
         {
-         "id": "1511",
-         "name": "Artichoke Spinach Dip",
-         "serving": "2.28oz",
-         "cal": 131.0,
-         "p": 2.8,
-         "c": 4.48,
-         "f": 10.3,
-         "tags": []
-        },
-        {
-         "id": "2565",
-         "name": "Cauliflower Skordalia Spread",
-         "serving": "1.21oz",
-         "cal": 49.0,
-         "p": 1.5,
-         "c": 3.73,
-         "f": 3.33,
-         "tags": []
-        },
-        {
          "id": "1105",
          "name": "Smoked Mozzarella Spread",
          "serving": "1.02oz",
@@ -3497,16 +3599,6 @@
          "p": 3.17,
          "c": 1.8,
          "f": 14.69,
-         "tags": []
-        },
-        {
-         "id": "1277",
-         "name": "Paprika Garlic Spread",
-         "serving": "1.18oz",
-         "cal": 231.0,
-         "p": 0.09,
-         "c": 0.44,
-         "f": 24.01,
          "tags": []
         },
         {
@@ -3558,66 +3650,6 @@
          "c": 9.57,
          "f": 0.88,
          "tags": []
-        },
-        {
-         "id": "1870",
-         "name": "Htipiti Feta Spread",
-         "serving": "1oz",
-         "cal": 70.0,
-         "p": 2.87,
-         "c": 2.65,
-         "f": 5.24,
-         "tags": []
-        },
-        {
-         "id": "3852",
-         "name": "Marinated Red Grape Tomatoes",
-         "serving": "4.7oz",
-         "cal": 307.0,
-         "p": 0.88,
-         "c": 4.34,
-         "f": 30.93,
-         "tags": []
-        },
-        {
-         "id": "6553",
-         "name": "Pitted Kalamata Olives",
-         "serving": "1oz",
-         "cal": 237.0,
-         "p": 0,
-         "c": 9.4,
-         "f": 28.2,
-         "tags": []
-        },
-        {
-         "id": "1267",
-         "name": "Pickled Vegetables",
-         "serving": "2.05oz",
-         "cal": 15.0,
-         "p": 0.31,
-         "c": 2.44,
-         "f": 0.06,
-         "tags": []
-        },
-        {
-         "id": "9172",
-         "name": "Dolma",
-         "serving": "2.65oz",
-         "cal": 94.0,
-         "p": 1.88,
-         "c": 14.06,
-         "f": 3.75,
-         "tags": []
-        },
-        {
-         "id": "7054",
-         "name": "Grated Parmesan Cheese",
-         "serving": "1oz",
-         "cal": 95.0,
-         "p": 9.4,
-         "c": 0,
-         "f": 4.7,
-         "tags": []
         }
        ]
       },
@@ -3655,6 +3687,16 @@
          "tags": []
         },
         {
+         "id": "1887",
+         "name": "Seafood Marinara Pizza",
+         "serving": "4.52oz",
+         "cal": 291.0,
+         "p": 11.79,
+         "c": 26.73,
+         "f": 15.37,
+         "tags": []
+        },
+        {
          "id": "2967",
          "name": "Caesar Salad",
          "serving": "3oz",
@@ -3683,17 +3725,6 @@
          "c": 16.75,
          "f": 5.98,
          "tags": []
-        },
-        {
-         "id": "10626",
-         "name": "Three-Bean Salad",
-         "serving": "160oz",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
         }
        ]
       }
@@ -3939,6 +3970,38 @@
        "name": "Mezze",
        "items": [
         {
+         "id": "5962",
+         "name": "Mezze Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "6181",
+         "name": "Mezze Vegetarian Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "907",
+         "name": "Greek Lemon Herb Potatoes",
+         "serving": "2.69oz",
+         "cal": 63.0,
+         "p": 1.49,
+         "c": 12.05,
+         "f": 1.11,
+         "tags": []
+        },
+        {
          "id": "5476",
          "name": "Focaccia",
          "serving": "80.45oz",
@@ -4030,26 +4093,6 @@
          "tags": []
         },
         {
-         "id": "1511",
-         "name": "Artichoke Spinach Dip",
-         "serving": "2.28oz",
-         "cal": 131.0,
-         "p": 2.8,
-         "c": 4.48,
-         "f": 10.3,
-         "tags": []
-        },
-        {
-         "id": "2565",
-         "name": "Cauliflower Skordalia Spread",
-         "serving": "1.21oz",
-         "cal": 49.0,
-         "p": 1.5,
-         "c": 3.73,
-         "f": 3.33,
-         "tags": []
-        },
-        {
          "id": "1105",
          "name": "Smoked Mozzarella Spread",
          "serving": "1.02oz",
@@ -4120,46 +4163,6 @@
          "tags": []
         },
         {
-         "id": "1870",
-         "name": "Htipiti Feta Spread",
-         "serving": "1oz",
-         "cal": 70.0,
-         "p": 2.87,
-         "c": 2.65,
-         "f": 5.24,
-         "tags": []
-        },
-        {
-         "id": "3852",
-         "name": "Marinated Red Grape Tomatoes",
-         "serving": "4.7oz",
-         "cal": 307.0,
-         "p": 0.88,
-         "c": 4.34,
-         "f": 30.93,
-         "tags": []
-        },
-        {
-         "id": "6553",
-         "name": "Pitted Kalamata Olives",
-         "serving": "1oz",
-         "cal": 237.0,
-         "p": 0,
-         "c": 9.4,
-         "f": 28.2,
-         "tags": []
-        },
-        {
-         "id": "1267",
-         "name": "Pickled Vegetables",
-         "serving": "2.05oz",
-         "cal": 15.0,
-         "p": 0.31,
-         "c": 2.44,
-         "f": 0.06,
-         "tags": []
-        },
-        {
          "id": "9172",
          "name": "Dolma",
          "serving": "2.65oz",
@@ -4167,16 +4170,6 @@
          "p": 1.88,
          "c": 14.06,
          "f": 3.75,
-         "tags": []
-        },
-        {
-         "id": "7054",
-         "name": "Grated Parmesan Cheese",
-         "serving": "1oz",
-         "cal": 95.0,
-         "p": 9.4,
-         "c": 0,
-         "f": 4.7,
          "tags": []
         }
        ]
@@ -4501,24 +4494,23 @@
        "name": "Bruin Wok",
        "items": [
         {
-         "id": "7461",
-         "name": "Marinated Shaking Beef",
-         "serving": "97.46oz",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
+         "id": "5928",
+         "name": "Korean Grilled Beef",
+         "serving": "1.95oz",
+         "cal": 124.0,
+         "p": 10.17,
+         "c": 1.5,
+         "f": 8.65,
+         "tags": []
         },
         {
-         "id": "4130",
-         "name": "Fried Tofu with Vegan Sweet Chili Sauce",
-         "serving": "11.22oz",
-         "cal": 440.0,
-         "p": 8.4,
-         "c": 89.74,
-         "f": 5.91,
+         "id": "5414",
+         "name": "Korean Style Bulgogi Tofu",
+         "serving": "6.58oz",
+         "cal": 277.0,
+         "p": 12.82,
+         "c": 22.57,
+         "f": 14.35,
          "tags": []
         }
        ]
@@ -4785,185 +4777,6 @@
     {
      "name": "All Day",
      "stations": [
-      {
-       "name": "BREAKFAST SPECIALS",
-       "items": [
-        {
-         "id": "6321",
-         "name": "Build-Your-Own Breakfast Bowl",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "6323",
-         "name": "Build-Your-Own Breakfast Burrito",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "3746",
-         "name": "Bruin Waffle Plate",
-         "serving": "8.58oz",
-         "cal": 476.0,
-         "p": 28.27,
-         "c": 62.62,
-         "f": 39.16,
-         "tags": []
-        },
-        {
-         "id": "6938",
-         "name": "Parfait Fresh Berry",
-         "serving": "10oz",
-         "cal": 138.0,
-         "p": 13.06,
-         "c": 20.83,
-         "f": 1.11,
-         "tags": []
-        },
-        {
-         "id": "6807",
-         "name": "Parfait Oatmeal Blueberry & Apple",
-         "serving": "11.5oz",
-         "cal": 455.0,
-         "p": 14.7,
-         "c": 75.67,
-         "f": 11.83,
-         "tags": []
-        },
-        {
-         "id": "466",
-         "name": "Fresh Fruit Cup",
-         "serving": "14oz",
-         "cal": 167.0,
-         "p": 2.58,
-         "c": 42.54,
-         "f": 0.6,
-         "tags": []
-        },
-        {
-         "id": "6620",
-         "name": "Steel Cut Oatmeal",
-         "serving": "7.8oz",
-         "cal": 236.0,
-         "p": 6.92,
-         "c": 44.33,
-         "f": 3.47,
-         "tags": []
-        },
-        {
-         "id": "7204",
-         "name": "Oatmeal",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "5889",
-         "name": "General Mills Cereal",
-         "serving": "16oz",
-         "cal": 199.0,
-         "p": 3.54,
-         "c": 48.16,
-         "f": 1.09,
-         "tags": []
-        },
-        {
-         "id": "7392",
-         "name": "Multi Grain Cheerios",
-         "serving": "2oz",
-         "cal": 210.0,
-         "p": 4.7,
-         "c": 46.07,
-         "f": 2.31,
-         "tags": []
-        },
-        {
-         "id": "7037",
-         "name": "Cheerios Cereal",
-         "serving": "1.5oz",
-         "cal": 153.0,
-         "p": 5.44,
-         "c": 31.53,
-         "f": 2.72,
-         "tags": []
-        },
-        {
-         "id": "7159",
-         "name": "Honey Nut Cheerios Cereal",
-         "serving": "1.5oz",
-         "cal": 161.0,
-         "p": 3.44,
-         "c": 34.38,
-         "f": 2.29,
-         "tags": []
-        },
-        {
-         "id": "7393",
-         "name": "Lucky Charms Cereal",
-         "serving": "1oz",
-         "cal": 108.0,
-         "p": 2.16,
-         "c": 22.81,
-         "f": 1.42,
-         "tags": []
-        },
-        {
-         "id": "7160",
-         "name": "Cinnamon Toast Crunch Cereal",
-         "serving": "1.5oz",
-         "cal": 187.0,
-         "p": 2.07,
-         "c": 34.13,
-         "f": 4.14,
-         "tags": []
-        },
-        {
-         "id": "7394",
-         "name": "Cocoa Puffs",
-         "serving": "1oz",
-         "cal": 109.0,
-         "p": 1.58,
-         "c": 23.6,
-         "f": 1.47,
-         "tags": []
-        },
-        {
-         "id": "7395",
-         "name": "Trix Cereal",
-         "serving": "1oz",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "7398",
-         "name": "Rice Chex Cereal",
-         "serving": "1oz",
-         "cal": 114.0,
-         "p": 2.12,
-         "c": 24.68,
-         "f": 0.71,
-         "tags": []
-        }
-       ]
-      },
       {
        "name": "DAILY SPECIALS",
        "items": [

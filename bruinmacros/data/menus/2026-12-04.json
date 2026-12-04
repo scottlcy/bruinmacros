@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated": "2026-12-03T15:53:27+00:00",
+ "updated": "2026-12-04T01:07:20+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -1807,9 +1807,9 @@
          "id": "130",
          "name": "Seafood, Leek & Tomato Chowder",
          "serving": "7.16oz",
-         "cal": 80.0,
-         "p": 9.96,
-         "c": 6.13,
+         "cal": 74.0,
+         "p": 9.76,
+         "c": 5.01,
          "f": 0.97,
          "tags": []
         },
@@ -2378,9 +2378,9 @@
          "id": "130",
          "name": "Seafood, Leek & Tomato Chowder",
          "serving": "7.16oz",
-         "cal": 80.0,
-         "p": 9.96,
-         "c": 6.13,
+         "cal": 74.0,
+         "p": 9.76,
+         "c": 5.01,
          "f": 0.97,
          "tags": []
         },
@@ -3178,10 +3178,10 @@
          "id": "1606",
          "name": "Chicken Noodle Soup",
          "serving": "6.01oz",
-         "cal": 438.0,
+         "cal": 340.0,
          "p": 14.12,
          "c": 65.16,
-         "f": 14.12,
+         "f": 3.25,
          "tags": []
         },
         {
@@ -3631,16 +3631,6 @@
        "name": "Spice Kitchen",
        "items": [
         {
-         "id": "9468",
-         "name": "Japanese Beef Bowl",
-         "serving": "5.38oz",
-         "cal": 363.0,
-         "p": 14.43,
-         "c": 52.97,
-         "f": 8.6,
-         "tags": []
-        },
-        {
          "id": "7454",
          "name": "Teriyaki Tofu Bowl",
          "serving": "1Calories",
@@ -3792,13 +3782,13 @@
        "name": "Bruin Wok",
        "items": [
         {
-         "id": "4000",
-         "name": "Chinese Style Spare Ribs",
-         "serving": "4.06oz",
-         "cal": 298.0,
-         "p": 13.27,
-         "c": 16.81,
-         "f": 19.42,
+         "id": "9478",
+         "name": "Spicy Chicken Booldak",
+         "serving": "4.05oz",
+         "cal": 148.0,
+         "p": 16.0,
+         "c": 7.49,
+         "f": 5.04,
          "tags": []
         },
         {
@@ -3817,33 +3807,23 @@
        "name": "Spice Kitchen",
        "items": [
         {
-         "id": "9478",
-         "name": "Spicy Chicken Booldak",
-         "serving": "4.05oz",
-         "cal": 148.0,
-         "p": 16.0,
-         "c": 7.49,
-         "f": 5.04,
+         "id": "1829",
+         "name": "Jiro Style Pork Ramen",
+         "serving": "18.51oz",
+         "cal": 1424.0,
+         "p": 38.35,
+         "c": 167.98,
+         "f": 65.94,
          "tags": []
         },
         {
-         "id": "1484",
-         "name": "Seared Tofu w/ Spicy Sauce",
-         "serving": "4.21oz",
-         "cal": 247.0,
-         "p": 16.55,
-         "c": 9.08,
-         "f": 17.62,
-         "tags": []
-        },
-        {
-         "id": "7743",
-         "name": "Sticky Rice",
-         "serving": "6oz",
-         "cal": 647.0,
-         "p": 13.29,
-         "c": 139.94,
-         "f": 1.6,
+         "id": "1838",
+         "name": "Vegetarian Miso Ramen",
+         "serving": "8.11oz",
+         "cal": 334.0,
+         "p": 9.93,
+         "c": 36.52,
+         "f": 16.29,
          "tags": []
         }
        ]
@@ -3867,23 +3847,23 @@
        "name": "Iron Grill",
        "items": [
         {
-         "id": "1567",
-         "name": "Takoyaki",
-         "serving": "1.78oz",
-         "cal": 70.0,
-         "p": 1.96,
-         "c": 9.85,
-         "f": 2.33,
+         "id": "8732",
+         "name": "Spicy Korean Pork w/ Bao Bun",
+         "serving": "14.41oz",
+         "cal": 1002.0,
+         "p": 30.67,
+         "c": 119.29,
+         "f": 41.41,
          "tags": []
         },
         {
-         "id": "9296",
-         "name": "Korean Egg Sandwich",
-         "serving": "5.88oz",
-         "cal": 334.0,
-         "p": 11.75,
-         "c": 29.75,
-         "f": 18.23,
+         "id": "6810",
+         "name": "Vegetable Egg Roll",
+         "serving": "1oz",
+         "cal": 47.0,
+         "p": 1.0,
+         "c": 6.97,
+         "f": 1.49,
          "tags": []
         },
         {
@@ -4065,185 +4045,6 @@
     {
      "name": "All Day",
      "stations": [
-      {
-       "name": "BREAKFAST SPECIALS",
-       "items": [
-        {
-         "id": "6321",
-         "name": "Build-Your-Own Breakfast Bowl",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "6323",
-         "name": "Build-Your-Own Breakfast Burrito",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "3746",
-         "name": "Bruin Waffle Plate",
-         "serving": "8.58oz",
-         "cal": 476.0,
-         "p": 28.27,
-         "c": 62.62,
-         "f": 39.16,
-         "tags": []
-        },
-        {
-         "id": "6938",
-         "name": "Parfait Fresh Berry",
-         "serving": "10oz",
-         "cal": 138.0,
-         "p": 13.06,
-         "c": 20.83,
-         "f": 1.11,
-         "tags": []
-        },
-        {
-         "id": "6807",
-         "name": "Parfait Oatmeal Blueberry & Apple",
-         "serving": "11.5oz",
-         "cal": 455.0,
-         "p": 14.7,
-         "c": 75.67,
-         "f": 11.83,
-         "tags": []
-        },
-        {
-         "id": "466",
-         "name": "Fresh Fruit Cup",
-         "serving": "14oz",
-         "cal": 167.0,
-         "p": 2.58,
-         "c": 42.54,
-         "f": 0.6,
-         "tags": []
-        },
-        {
-         "id": "6620",
-         "name": "Steel Cut Oatmeal",
-         "serving": "7.8oz",
-         "cal": 236.0,
-         "p": 6.92,
-         "c": 44.33,
-         "f": 3.47,
-         "tags": []
-        },
-        {
-         "id": "7204",
-         "name": "Oatmeal",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "5889",
-         "name": "General Mills Cereal",
-         "serving": "16oz",
-         "cal": 199.0,
-         "p": 3.54,
-         "c": 48.16,
-         "f": 1.09,
-         "tags": []
-        },
-        {
-         "id": "7392",
-         "name": "Multi Grain Cheerios",
-         "serving": "2oz",
-         "cal": 210.0,
-         "p": 4.7,
-         "c": 46.07,
-         "f": 2.31,
-         "tags": []
-        },
-        {
-         "id": "7037",
-         "name": "Cheerios Cereal",
-         "serving": "1.5oz",
-         "cal": 153.0,
-         "p": 5.44,
-         "c": 31.53,
-         "f": 2.72,
-         "tags": []
-        },
-        {
-         "id": "7159",
-         "name": "Honey Nut Cheerios Cereal",
-         "serving": "1.5oz",
-         "cal": 161.0,
-         "p": 3.44,
-         "c": 34.38,
-         "f": 2.29,
-         "tags": []
-        },
-        {
-         "id": "7393",
-         "name": "Lucky Charms Cereal",
-         "serving": "1oz",
-         "cal": 108.0,
-         "p": 2.16,
-         "c": 22.81,
-         "f": 1.42,
-         "tags": []
-        },
-        {
-         "id": "7160",
-         "name": "Cinnamon Toast Crunch Cereal",
-         "serving": "1.5oz",
-         "cal": 187.0,
-         "p": 2.07,
-         "c": 34.13,
-         "f": 4.14,
-         "tags": []
-        },
-        {
-         "id": "7394",
-         "name": "Cocoa Puffs",
-         "serving": "1oz",
-         "cal": 109.0,
-         "p": 1.58,
-         "c": 23.6,
-         "f": 1.47,
-         "tags": []
-        },
-        {
-         "id": "7395",
-         "name": "Trix Cereal",
-         "serving": "1oz",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "7398",
-         "name": "Rice Chex Cereal",
-         "serving": "1oz",
-         "cal": 114.0,
-         "p": 2.12,
-         "c": 24.68,
-         "f": 0.71,
-         "tags": []
-        }
-       ]
-      },
       {
        "name": "DAILY SPECIALS",
        "items": [

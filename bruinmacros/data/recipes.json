@@ -328,7 +328,7 @@
   "p": 12.66,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-02"
+  "seen": "2026-12-03"
  },
  "2400": {
   "name": "Larchmont Chicken Salad",
@@ -339,7 +339,7 @@
   "p": 6.11,
   "tags": [],
   "fetched": "2026-11-08",
-  "seen": "2026-11-30"
+  "seen": "2026-12-03"
  },
  "5612": {
   "name": "Balsamic & Parmesan Broccoli Salad",
@@ -350,7 +350,7 @@
   "p": 3.46,
   "tags": [],
   "fetched": "2026-11-08",
-  "seen": "2026-12-02"
+  "seen": "2026-12-03"
  },
  "5432": {
   "name": "Chocolate Ganache Cake",
@@ -692,8 +692,8 @@
   "p": 0,
   "tags": [],
   "nodata": true,
-  "fetched": "2026-11-01",
-  "seen": "2026-11-25"
+  "fetched": "2026-12-03",
+  "seen": "2026-12-03"
  },
  "6379": {
   "name": "Bulgur Wheat",
@@ -10138,7 +10138,7 @@
   "p": 2.78,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-02"
+  "seen": "2026-12-03"
  },
  "10501": {
   "name": "Speical K Berry",
@@ -10216,7 +10216,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-12-02",
-  "seen": "2026-12-02"
+  "seen": "2026-12-03"
  },
  "6189": {
   "name": "Soup Special",
@@ -10717,7 +10717,7 @@
   "p": 3.13,
   "tags": [],
   "fetched": "2026-12-01",
-  "seen": "2026-12-02"
+  "seen": "2026-12-03"
  },
  "2516": {
   "name": "Grilled Santa Maria Tri-Tip",
@@ -12249,7 +12249,7 @@
   "c": 5.21,
   "p": 0.76,
   "tags": [],
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-03",
   "seen": "2026-12-03"
  },
  "3474": {
@@ -12658,7 +12658,7 @@
   "p": 1.0,
   "tags": [],
   "fetched": "2026-11-08",
-  "seen": "2026-11-26"
+  "seen": "2026-12-03"
  },
  "7093": {
   "name": "BBQ Turkey Burger",
@@ -13096,12 +13096,12 @@
  "130": {
   "name": "Seafood, Leek & Tomato Chowder",
   "serving": "7.16oz",
-  "cal": 80.0,
+  "cal": 74.0,
   "f": 0.97,
-  "c": 6.13,
-  "p": 9.96,
+  "c": 5.01,
+  "p": 9.76,
   "tags": [],
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-03",
   "seen": "2026-12-03"
  },
  "1381": {
@@ -13536,13 +13536,13 @@
  "3508": {
   "name": "Thai Tofu Stacker",
   "serving": "2.1oz",
-  "cal": 74.0,
-  "f": 2.17,
+  "cal": 78.0,
+  "f": 2.56,
   "c": 10.03,
   "p": 3.64,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-14"
+  "fetched": "2026-12-03",
+  "seen": "2026-12-03"
  },
  "3563": {
   "name": "Farro, White Bean, & Endive Flatbread",
@@ -15117,12 +15117,12 @@
  "1606": {
   "name": "Chicken Noodle Soup",
   "serving": "6.01oz",
-  "cal": 438.0,
-  "f": 14.12,
+  "cal": 340.0,
+  "f": 3.25,
   "c": 65.16,
   "p": 14.12,
   "tags": [],
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-03",
   "seen": "2026-12-03"
  },
  "1786": {
@@ -15161,13 +15161,13 @@
  "1887": {
   "name": "Seafood Marinara Pizza",
   "serving": "4.52oz",
-  "cal": 296.0,
-  "f": 15.31,
-  "c": 27.88,
-  "p": 10.71,
+  "cal": 291.0,
+  "f": 15.37,
+  "c": 26.73,
+  "p": 11.79,
   "tags": [],
-  "fetched": "2026-11-03",
-  "seen": "2026-12-02"
+  "fetched": "2026-12-03",
+  "seen": "2026-12-03"
  },
  "1955": {
   "name": "Ground Beef",
@@ -15738,7 +15738,7 @@
   "c": 0.88,
   "p": 15.26,
   "tags": [],
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-03",
   "seen": "2026-12-03"
  },
  "9377": {
@@ -18332,7 +18332,7 @@
   "p": 1.92,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-30"
+  "seen": "2026-12-03"
  },
  "3513": {
   "name": "Albacore Tuna, Beet, Roasted Potato, & Egg Salad",
@@ -18685,7 +18685,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-11",
-  "seen": "2026-11-18"
+  "seen": "2026-12-03"
  },
  "9527": {
   "name": "Strawberry Compote & Red Wine",
@@ -22641,8 +22641,8 @@
   "c": 119.29,
   "p": 30.67,
   "tags": [],
-  "fetched": "2026-10-19",
-  "seen": "2026-11-17"
+  "fetched": "2026-12-03",
+  "seen": "2026-12-03"
  },
  "6241": {
   "name": "Chef's Special",
@@ -25542,6 +25542,73 @@
   "f": 2.75,
   "c": 14.02,
   "p": 11.67,
+  "tags": [],
+  "fetched": "2026-12-03",
+  "seen": "2026-12-03"
+ },
+ "5414": {
+  "name": "Korean Style Bulgogi Tofu",
+  "serving": "6.58oz",
+  "cal": 277.0,
+  "f": 14.35,
+  "c": 22.57,
+  "p": 12.82,
+  "tags": [],
+  "fetched": "2026-12-03",
+  "seen": "2026-12-03"
+ },
+ "5928": {
+  "name": "Korean Grilled Beef",
+  "serving": "1.95oz",
+  "cal": 124.0,
+  "f": 8.65,
+  "c": 1.5,
+  "p": 10.17,
+  "tags": [],
+  "fetched": "2026-12-03",
+  "seen": "2026-12-03"
+ },
+ "752": {
+  "name": "Garden Vegetable Soup",
+  "serving": "21.11oz",
+  "cal": 0,
+  "f": 0,
+  "c": 0,
+  "p": 0,
+  "tags": [],
+  "nodata": true,
+  "fetched": "2026-12-03",
+  "seen": "2026-12-03"
+ },
+ "8055": {
+  "name": "Green Chile Rice",
+  "serving": "3.76oz",
+  "cal": 109.0,
+  "f": 0.92,
+  "c": 21.47,
+  "p": 4.07,
+  "tags": [],
+  "fetched": "2026-12-03",
+  "seen": "2026-12-03"
+ },
+ "1829": {
+  "name": "Jiro Style Pork Ramen",
+  "serving": "18.51oz",
+  "cal": 1424.0,
+  "f": 65.94,
+  "c": 167.98,
+  "p": 38.35,
+  "tags": [],
+  "fetched": "2026-12-03",
+  "seen": "2026-12-03"
+ },
+ "1838": {
+  "name": "Vegetarian Miso Ramen",
+  "serving": "8.11oz",
+  "cal": 334.0,
+  "f": 16.29,
+  "c": 36.52,
+  "p": 9.93,
   "tags": [],
   "fetched": "2026-12-03",
   "seen": "2026-12-03"
