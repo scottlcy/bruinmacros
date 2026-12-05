@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated": "2026-12-05T03:39:09+00:00",
+ "updated": "2026-12-05T07:48:56+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -948,6 +948,16 @@
          "c": 54.51,
          "f": 24.06,
          "tags": []
+        },
+        {
+         "id": "10668",
+         "name": "Birria Taco",
+         "serving": "3oz",
+         "cal": 71.0,
+         "p": 1.95,
+         "c": 14.39,
+         "f": 0.87,
+         "tags": []
         }
        ]
       },
@@ -1075,13 +1085,13 @@
          "tags": []
         },
         {
-         "id": "9043",
-         "name": "Curly Fries",
+         "id": "744",
+         "name": "French Fries",
          "serving": "4oz",
-         "cal": 214.0,
-         "p": 2.66,
-         "c": 26.66,
-         "f": 10.66,
+         "cal": 163.0,
+         "p": 2.7,
+         "c": 26.98,
+         "f": 4.04,
          "tags": []
         }
        ]
@@ -1130,14 +1140,15 @@
          "tags": []
         },
         {
-         "id": "116",
-         "name": "Broccoli Cheddar Soup",
-         "serving": "6oz",
-         "cal": 385.0,
-         "p": 8.57,
-         "c": 11.03,
-         "f": 31.72,
-         "tags": []
+         "id": "752",
+         "name": "Garden Vegetable Soup",
+         "serving": "21.11oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
         }
        ]
       },
@@ -1266,16 +1277,6 @@
          "tags": []
         },
         {
-         "id": "5612",
-         "name": "Balsamic & Parmesan Broccoli Salad",
-         "serving": "2oz",
-         "cal": 70.0,
-         "p": 3.46,
-         "c": 3.07,
-         "f": 5.2,
-         "tags": []
-        },
-        {
          "id": "2400",
          "name": "Larchmont Chicken Salad",
          "serving": "3oz",
@@ -1293,6 +1294,16 @@
          "p": 2.78,
          "c": 7.66,
          "f": 3.76,
+         "tags": []
+        },
+        {
+         "id": "3451",
+         "name": "Elote (Mexican Street Corn)",
+         "serving": "1.88oz",
+         "cal": 126.0,
+         "p": 1.92,
+         "c": 7.5,
+         "f": 9.37,
          "tags": []
         }
        ]
