@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated": "2026-12-04T21:29:35+00:00",
+ "updated": "2026-12-05T03:39:09+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -408,10 +408,10 @@
          "id": "5426",
          "name": "Sliced White Bread",
          "serving": "1.6oz",
-         "cal": 106.0,
-         "p": 3.57,
-         "c": 20.07,
-         "f": 1.11,
+         "cal": 107.0,
+         "p": 3.49,
+         "c": 20.32,
+         "f": 1.05,
          "tags": []
         },
         {
@@ -427,11 +427,11 @@
         {
          "id": "5473",
          "name": "Sliced Raisin Bread",
-         "serving": "1.46oz",
+         "serving": "1.47oz",
          "cal": 119.0,
-         "p": 2.69,
-         "c": 22.44,
-         "f": 2.2,
+         "p": 2.68,
+         "c": 22.45,
+         "f": 2.19,
          "tags": []
         }
        ]
@@ -1137,26 +1137,6 @@
          "p": 8.57,
          "c": 11.03,
          "f": 31.72,
-         "tags": []
-        },
-        {
-         "id": "1942",
-         "name": "Beef Fajitas",
-         "serving": "4.99oz",
-         "cal": 138.0,
-         "p": 16.84,
-         "c": 4.99,
-         "f": 5.78,
-         "tags": []
-        },
-        {
-         "id": "6365",
-         "name": "Kansas City BBQ Pork Ribs",
-         "serving": "8.15oz",
-         "cal": 486.0,
-         "p": 25.95,
-         "c": 46.48,
-         "f": 21.59,
          "tags": []
         }
        ]
@@ -3377,13 +3357,13 @@
          "tags": []
         },
         {
-         "id": "3116",
-         "name": "Wild Mushroom Saute",
-         "serving": "2.55oz",
-         "cal": 34.0,
-         "p": 1.47,
-         "c": 3.03,
-         "f": 2.1,
+         "id": "1200",
+         "name": "Roasted Cauliflower",
+         "serving": "3.37oz",
+         "cal": 54.0,
+         "p": 1.82,
+         "c": 4.99,
+         "f": 3.4,
          "tags": []
         },
         {
