@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "updated": "2026-12-05T07:49:17+00:00",
+ "updated": "2026-12-05T21:17:31+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -398,6 +398,28 @@
          "c": 13.25,
          "f": 11.73,
          "tags": []
+        },
+        {
+         "id": "6247",
+         "name": "Chef's Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "6245",
+         "name": "Kitchen Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
         }
        ]
       },
@@ -809,6 +831,36 @@
          "c": 2.3,
          "f": 0.05,
          "tags": []
+        },
+        {
+         "id": "2400",
+         "name": "Larchmont Chicken Salad",
+         "serving": "3oz",
+         "cal": 88.0,
+         "p": 6.11,
+         "c": 3.14,
+         "f": 5.73,
+         "tags": []
+        },
+        {
+         "id": "5612",
+         "name": "Balsamic & Parmesan Broccoli Salad",
+         "serving": "2oz",
+         "cal": 70.0,
+         "p": 3.46,
+         "c": 3.07,
+         "f": 5.2,
+         "tags": []
+        },
+        {
+         "id": "10382",
+         "name": "Chickpea Salad w/ Roasted Chilies",
+         "serving": "2.01oz",
+         "cal": 76.0,
+         "p": 2.78,
+         "c": 7.66,
+         "f": 3.76,
+         "tags": []
         }
        ]
       },
@@ -890,6 +942,28 @@
          "id": "9600",
          "name": "Ice Cream & Frozen Yogurt Bar",
          "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "6245",
+         "name": "Kitchen Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "6247",
+         "name": "Chef's Special",
+         "serving": "4oz",
          "cal": 0,
          "p": 0,
          "c": 0,
@@ -1238,6 +1312,36 @@
          "c": 3.7,
          "f": 0.03,
          "tags": []
+        },
+        {
+         "id": "7941",
+         "name": "Shrimp Ceviche Tostada Bar",
+         "serving": "3.42oz",
+         "cal": 71.0,
+         "p": 12.66,
+         "c": 2.87,
+         "f": 1.25,
+         "tags": []
+        },
+        {
+         "id": "2400",
+         "name": "Larchmont Chicken Salad",
+         "serving": "3oz",
+         "cal": 88.0,
+         "p": 6.11,
+         "c": 3.14,
+         "f": 5.73,
+         "tags": []
+        },
+        {
+         "id": "10382",
+         "name": "Chickpea Salad w/ Roasted Chilies",
+         "serving": "2.01oz",
+         "cal": 76.0,
+         "p": 2.78,
+         "c": 7.66,
+         "f": 3.76,
+         "tags": []
         }
        ]
       },
@@ -1319,6 +1423,28 @@
          "id": "9600",
          "name": "Ice Cream & Frozen Yogurt Bar",
          "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "6247",
+         "name": "Chef's Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "6245",
+         "name": "Kitchen Special",
+         "serving": "4oz",
          "cal": 0,
          "p": 0,
          "c": 0,
@@ -1838,6 +1964,16 @@
          "c": 10.11,
          "f": 9.26,
          "tags": []
+        },
+        {
+         "id": "1791",
+         "name": "Seafood, Leek, & Tomato Chowder",
+         "serving": "17.14oz",
+         "cal": 616.0,
+         "p": 30.56,
+         "c": 111.05,
+         "f": 3.64,
+         "tags": []
         }
        ]
       },
@@ -1933,6 +2069,16 @@
          "p": 1.95,
          "c": 4.1,
          "f": 11.44,
+         "tags": []
+        },
+        {
+         "id": "3907",
+         "name": "Tempeh Enchilada",
+         "serving": "7.99oz",
+         "cal": 233.0,
+         "p": 15.19,
+         "c": 27.12,
+         "f": 7.58,
          "tags": []
         }
        ]
@@ -2127,16 +2273,6 @@
          "tags": []
         },
         {
-         "id": "1205",
-         "name": "Blueberry Compote",
-         "serving": "1.7oz",
-         "cal": 31.0,
-         "p": 0.07,
-         "c": 7.47,
-         "f": 0.11,
-         "tags": []
-        },
-        {
          "id": "2945",
          "name": "Peanut Butter",
          "serving": "1oz",
@@ -2164,6 +2300,26 @@
          "p": 0.21,
          "c": 14.79,
          "f": 0.09,
+         "tags": []
+        },
+        {
+         "id": "1417",
+         "name": "Apricot Almond Bar",
+         "serving": "1.37oz",
+         "cal": 126.0,
+         "p": 2.58,
+         "c": 17.09,
+         "f": 5.62,
+         "tags": []
+        },
+        {
+         "id": "888",
+         "name": "Cacao Butter",
+         "serving": "1.09oz",
+         "cal": 38.0,
+         "p": 0.97,
+         "c": 7.08,
+         "f": 0.69,
          "tags": []
         }
        ]

@@ -52,7 +52,7 @@
   "p": 8.98,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2370": {
   "name": "Cheese Pizza",
@@ -63,7 +63,7 @@
   "p": 7.44,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1882": {
   "name": "Garlic Chicken Pizza",
@@ -85,7 +85,7 @@
   "p": 33.45,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6205": {
   "name": "Bruin Cheeseburger",
@@ -96,7 +96,7 @@
   "p": 36.42,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1922": {
   "name": "LA Hot Chicken Sandwich",
@@ -107,7 +107,7 @@
   "p": 22.72,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1933": {
   "name": "Brunch Burger",
@@ -117,8 +117,8 @@
   "c": 33.53,
   "p": 45.37,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "1798": {
   "name": "D.F.C.",
@@ -129,7 +129,7 @@
   "p": 21.96,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8468": {
   "name": "Beyond Burger",
@@ -140,7 +140,7 @@
   "p": 26.46,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6931": {
   "name": "Sweet Potato Fries",
@@ -152,7 +152,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "6907": {
   "name": "Garlic Marinated Chicken Thigh",
@@ -184,8 +184,8 @@
   "c": 32.43,
   "p": 11.04,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "10041": {
   "name": "Rustic Sausage Potato Kale Soup",
@@ -218,7 +218,7 @@
   "p": 1.85,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2706": {
   "name": "Grilled Tri-color Carrots w/ Peruvian Salsa Verde",
@@ -229,7 +229,7 @@
   "p": 0.92,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-29"
+  "seen": "2026-12-05"
  },
  "7335": {
   "name": "Roasted Broccoli w/ Garlic",
@@ -251,7 +251,7 @@
   "p": 0.71,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3210": {
   "name": "Ranch Dressing",
@@ -262,7 +262,7 @@
   "p": 0.43,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "112": {
   "name": "Caesar Salad Dressing",
@@ -273,7 +273,7 @@
   "p": 1.1,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "142": {
   "name": "Grilled Rosemary Chicken Breast",
@@ -284,7 +284,7 @@
   "p": 26.08,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "465": {
   "name": "Watermelon",
@@ -295,7 +295,7 @@
   "p": 0.17,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "463": {
   "name": "Cantaloupe",
@@ -306,7 +306,7 @@
   "p": 0.24,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "813": {
   "name": "Pineapple",
@@ -317,7 +317,7 @@
   "p": 0.15,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7941": {
   "name": "Shrimp Ceviche Tostada Bar",
@@ -328,7 +328,7 @@
   "p": 12.66,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2400": {
   "name": "Larchmont Chicken Salad",
@@ -339,7 +339,7 @@
   "p": 6.11,
   "tags": [],
   "fetched": "2026-11-08",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5612": {
   "name": "Balsamic & Parmesan Broccoli Salad",
@@ -350,29 +350,29 @@
   "p": 3.46,
   "tags": [],
   "fetched": "2026-11-08",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5432": {
   "name": "Chocolate Ganache Cake",
   "serving": "2.92oz",
-  "cal": 430.0,
+  "cal": 423.0,
   "f": 28.36,
   "c": 42.61,
   "p": 4.94,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "309": {
   "name": "Snickerdoodle Cookies",
   "serving": "1.3oz",
   "cal": 141.0,
   "f": 2.36,
-  "c": 31.26,
+  "c": 31.27,
   "p": 0.86,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "242": {
   "name": "Chocolate Silk Pie",
@@ -382,8 +382,8 @@
   "c": 20.06,
   "p": 2.91,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "297": {
   "name": "Red Velvet Brownie",
@@ -393,19 +393,19 @@
   "c": 36.32,
   "p": 6.58,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "288": {
   "name": "Mixed Berry Crisp",
   "serving": "3.2oz",
   "cal": 150.0,
-  "f": 3.21,
-  "c": 29.65,
-  "p": 1.47,
+  "f": 3.15,
+  "c": 29.93,
+  "p": 1.41,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "4849": {
   "name": "Pumpkin Bake",
@@ -416,7 +416,7 @@
   "p": 5.83,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-11-29"
+  "seen": "2026-12-05"
  },
  "4906": {
   "name": "Magic Bar",
@@ -427,7 +427,7 @@
   "p": 2.89,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1875": {
   "name": "Cheese Ravioli w/ Marinara",
@@ -486,13 +486,13 @@
  "1396": {
   "name": "Greek Style Roasted Carrot & Pepper Saute",
   "serving": "3.36oz",
-  "cal": 85.0,
+  "cal": 80.0,
   "f": 5.83,
-  "c": 7.23,
-  "p": 0.95,
+  "c": 6.82,
+  "p": 0.88,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3586": {
   "name": "Pan Roasted Brussels Sprouts",
@@ -514,7 +514,7 @@
   "p": 0.4,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5077": {
   "name": "Moroccan Couscous Salad",
@@ -525,7 +525,7 @@
   "p": 2.88,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10383": {
   "name": "Bean Salad w/ Sundried Tomato",
@@ -591,7 +591,7 @@
   "p": 3.11,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7936": {
   "name": "Salad Bar Selection",
@@ -603,7 +603,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "300": {
   "name": "Double Chocolate Cookie",
@@ -614,7 +614,7 @@
   "p": 2.04,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "299": {
   "name": "Old-Fashioned Oatmeal Raisin Cookie",
@@ -625,7 +625,7 @@
   "p": 2.11,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4622": {
   "name": "Cannoli",
@@ -648,7 +648,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3652": {
   "name": "Moroccan Spiced Chocolate Mousse",
@@ -716,7 +716,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5986": {
   "name": "Lavash Chips",
@@ -727,7 +727,7 @@
   "p": 2.0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "869": {
   "name": "Garlic Oil",
@@ -738,7 +738,7 @@
   "p": 0.9,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6696": {
   "name": "Parsley Pesto",
@@ -749,7 +749,7 @@
   "p": 4.86,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "173": {
   "name": "Hummus",
@@ -760,7 +760,7 @@
   "p": 0.26,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2748": {
   "name": "Tzatziki",
@@ -771,7 +771,7 @@
   "p": 2.57,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4416": {
   "name": "Baba Ghanoush",
@@ -782,7 +782,7 @@
   "p": 2.1,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6203": {
   "name": "Muhammara (Spicy Roasted Pepper Dip)",
@@ -793,7 +793,7 @@
   "p": 1.68,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1511": {
   "name": "Artichoke Spinach Dip",
@@ -804,7 +804,7 @@
   "p": 2.8,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1105": {
   "name": "Smoked Mozzarella Spread",
@@ -815,7 +815,7 @@
   "p": 3.17,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1277": {
   "name": "Paprika Garlic Spread",
@@ -826,7 +826,7 @@
   "p": 0.09,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1323": {
   "name": "Morrocan Spicy Lentil Dip",
@@ -837,7 +837,7 @@
   "p": 12.44,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1274": {
   "name": "White Bean, Feta, & Za'atar Spread",
@@ -848,7 +848,7 @@
   "p": 1.89,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3043": {
   "name": "Zhug",
@@ -859,7 +859,7 @@
   "p": 0.48,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8142": {
   "name": "Garlic Lebneh",
@@ -870,7 +870,7 @@
   "p": 23.13,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1870": {
   "name": "Htipiti Feta Spread",
@@ -881,7 +881,7 @@
   "p": 2.87,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "9172": {
   "name": "Dolma",
@@ -892,7 +892,7 @@
   "p": 1.88,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1703": {
   "name": "Cheese Pizza",
@@ -903,7 +903,7 @@
   "p": 7.47,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1714": {
   "name": "Pepperoni Pizza",
@@ -914,7 +914,7 @@
   "p": 9.2,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2190": {
   "name": "Mushroom, Pepper, & Onion Pizza",
@@ -936,7 +936,7 @@
   "p": 2.27,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10025": {
   "name": "Prosciutto, Melon & Burrata",
@@ -947,7 +947,7 @@
   "p": 19.92,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10027": {
   "name": "Pastrami French Dip Sandwich",
@@ -958,7 +958,7 @@
   "p": 21.74,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10045": {
   "name": "Buffalo Chicken Wrap",
@@ -969,7 +969,7 @@
   "p": 19.71,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10047": {
   "name": "Cali Turkey Wrap",
@@ -980,7 +980,7 @@
   "p": 47.2,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10051": {
   "name": "Chia Pudding Parfait",
@@ -991,7 +991,7 @@
   "p": 5.65,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1011": {
   "name": "Ham & Swiss Croissant Sandwich",
@@ -1002,7 +1002,7 @@
   "p": 25.88,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1012": {
   "name": "The Study Sandwich",
@@ -1013,7 +1013,7 @@
   "p": 44.51,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10121": {
   "name": "Pumpkin Chia Pudding w/ Cloud Cream",
@@ -1024,7 +1024,7 @@
   "p": 2.24,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10135": {
   "name": "Cobb Salad w/ Chicken",
@@ -1035,7 +1035,7 @@
   "p": 45.04,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10137": {
   "name": "S'mores Tart",
@@ -1046,7 +1046,7 @@
   "p": 4.81,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10153": {
   "name": "Peach Cobbler",
@@ -1057,7 +1057,7 @@
   "p": 3.21,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10289": {
   "name": "Praline Eclair",
@@ -1068,7 +1068,7 @@
   "p": 2.33,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10347": {
   "name": "Maple Pecan Danish",
@@ -1079,7 +1079,7 @@
   "p": 4.8,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1095": {
   "name": "Lamb, Whole Wheat Penne, & Swiss Chard Bowl",
@@ -1101,7 +1101,7 @@
   "p": 0.84,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1135": {
   "name": "Lentil, Beet, Wheat Berry, & Kale Bowl",
@@ -1123,7 +1123,7 @@
   "p": 8.57,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "119": {
   "name": "Balsamic Vinaigrette",
@@ -1134,7 +1134,7 @@
   "p": 0.05,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1192": {
   "name": "Raisin Walnut Bread",
@@ -1145,7 +1145,7 @@
   "p": 2.58,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "123": {
   "name": "Tomatillo Salsa",
@@ -1156,7 +1156,7 @@
   "p": 1.93,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1230": {
   "name": "LA Street Food",
@@ -1168,7 +1168,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "124": {
   "name": "Chicken Noodle Soup",
@@ -1179,7 +1179,7 @@
   "p": 8.82,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "126": {
   "name": "Roasted Tomato Salsa",
@@ -1190,18 +1190,18 @@
   "p": 0.53,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1260": {
   "name": "Spiced Apple Bread",
   "serving": "2.72oz",
-  "cal": 278.0,
+  "cal": 266.0,
   "f": 10.42,
-  "c": 41.38,
+  "c": 41.46,
   "p": 4.2,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "1271": {
   "name": "Chinese Kale w/ Five Spice",
@@ -1212,7 +1212,7 @@
   "p": 0.93,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-22"
+  "seen": "2026-12-05"
  },
  "1273": {
   "name": "Roasted Brussels Sprouts",
@@ -1223,7 +1223,7 @@
   "p": 3.78,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1325": {
   "name": "Green Bean Stir Fry",
@@ -1234,7 +1234,7 @@
   "p": 1.12,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "135": {
   "name": "Cole Slaw",
@@ -1256,7 +1256,7 @@
   "p": 5.04,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1411": {
   "name": "Olive Oil Mocha Bread",
@@ -1278,7 +1278,7 @@
   "p": 4.75,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1475": {
   "name": "French Toast",
@@ -1289,7 +1289,7 @@
   "p": 6.53,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1487": {
   "name": "Oatmeal",
@@ -1300,7 +1300,7 @@
   "p": 2.89,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1501": {
   "name": "Bodega Egg & Bacon Roll",
@@ -1311,7 +1311,7 @@
   "p": 18.88,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1528": {
   "name": "Tarragon Chicken Salad",
@@ -1322,7 +1322,7 @@
   "p": 25.82,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1530": {
   "name": "Vietnamese Pickled Daikon",
@@ -1333,18 +1333,18 @@
   "p": 0.19,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1539": {
   "name": "Sirloin Steak Quesadilla",
   "serving": "12.68oz",
-  "cal": 917.0,
-  "f": 57.4,
-  "c": 46.25,
-  "p": 55.6,
+  "cal": 916.0,
+  "f": 58.73,
+  "c": 46.65,
+  "p": 52.18,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "1544": {
   "name": "Cheese Quesadilla",
@@ -1355,7 +1355,7 @@
   "p": 36.46,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-02"
+  "seen": "2026-12-05"
  },
  "1578": {
   "name": "Tater Tots",
@@ -1366,7 +1366,7 @@
   "p": 2.16,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1624": {
   "name": "Spinach",
@@ -1377,7 +1377,7 @@
   "p": 2.43,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1655": {
   "name": "Romaine Lettuce",
@@ -1388,7 +1388,7 @@
   "p": 1.04,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1667": {
   "name": "Cucumber",
@@ -1399,7 +1399,7 @@
   "p": 0.37,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1676": {
   "name": "Avocado Topping",
@@ -1410,7 +1410,7 @@
   "p": 0.57,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1737": {
   "name": "Avocado Pulp",
@@ -1421,7 +1421,7 @@
   "p": 1.13,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "176": {
   "name": "Whole Wheat Sourdough Bread",
@@ -1432,7 +1432,7 @@
   "p": 5.03,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1932": {
   "name": "Beef & Broccoli",
@@ -1443,7 +1443,7 @@
   "p": 8.52,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "1976": {
   "name": "Chicken Tortilla Soup",
@@ -1454,7 +1454,7 @@
   "p": 9.5,
   "tags": [],
   "fetched": "2026-11-27",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1996": {
   "name": "Power Greens Blend",
@@ -1465,7 +1465,7 @@
   "p": 3.08,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2031": {
   "name": "Pork Sausage",
@@ -1476,7 +1476,7 @@
   "p": 7.84,
   "tags": [],
   "fetched": "2026-11-27",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2034": {
   "name": "Seasoned Blanched Spinach",
@@ -1487,7 +1487,7 @@
   "p": 0.83,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2035": {
   "name": "Red Potato Hash",
@@ -1498,7 +1498,7 @@
   "p": 1.1,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-22"
+  "seen": "2026-12-05"
  },
  "2041": {
   "name": "Salted Cucumber",
@@ -1509,7 +1509,7 @@
   "p": 0.37,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2047": {
   "name": "Orange Chicken",
@@ -1520,7 +1520,7 @@
   "p": 12.34,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "207": {
   "name": "Vegan Caesar Dressing",
@@ -1531,7 +1531,7 @@
   "p": 0.32,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2131": {
   "name": "Baked Purple Potato",
@@ -1564,7 +1564,7 @@
   "p": 6.39,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2200": {
   "name": "Yukon Gold Potato & Celery Root Mash",
@@ -1586,7 +1586,7 @@
   "p": 0.06,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2256": {
   "name": "Almond Butter",
@@ -1597,7 +1597,7 @@
   "p": 5.48,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "234": {
   "name": "Vegan Cranberry Apple Crisp",
@@ -1619,7 +1619,7 @@
   "p": 0.22,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2499": {
   "name": "Roasted Lemongrass-Ginger Chicken",
@@ -1630,7 +1630,7 @@
   "p": 13.42,
   "tags": [],
   "fetched": "2026-11-21",
-  "seen": "2026-11-22"
+  "seen": "2026-12-05"
  },
  "251": {
   "name": "White Hoagie Torpedo Roll",
@@ -1641,7 +1641,7 @@
   "p": 14.55,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "2537": {
   "name": "BBQ Roast Pork",
@@ -1652,7 +1652,7 @@
   "p": 16.39,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "2567": {
   "name": "Cucumber Dill & Salmon Salad",
@@ -1663,7 +1663,7 @@
   "p": 29.3,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2579": {
   "name": "Chicken Caesar Salad",
@@ -1674,7 +1674,7 @@
   "p": 40.61,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "262": {
   "name": "Mini Croissant",
@@ -1685,18 +1685,18 @@
   "p": 2.05,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "266": {
   "name": "Blueberry Muffin",
   "serving": "1.62oz",
-  "cal": 159.0,
-  "f": 10.17,
-  "c": 14.19,
-  "p": 2.2,
+  "cal": 156.0,
+  "f": 10.15,
+  "c": 14.27,
+  "p": 2.18,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "2667": {
   "name": "Red Velvet Cake",
@@ -1707,7 +1707,7 @@
   "p": 9.55,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2733": {
   "name": "Apple & Asian Pear Compote",
@@ -1729,7 +1729,7 @@
   "p": 5.62,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2852": {
   "name": "Thai Tea Boba",
@@ -1741,7 +1741,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2856": {
   "name": "Vietnamese Coffee Boba",
@@ -1753,7 +1753,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2862": {
   "name": "Milk Tea Boba",
@@ -1765,7 +1765,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2867": {
   "name": "Green Milk Tea Boba",
@@ -1776,7 +1776,7 @@
   "p": 0.78,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2880": {
   "name": "Mango Boba",
@@ -1787,7 +1787,7 @@
   "p": 0.11,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2887": {
   "name": "Horchata Boba",
@@ -1798,7 +1798,7 @@
   "p": 0.42,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2892": {
   "name": "Taro Boba",
@@ -1810,7 +1810,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2895": {
   "name": "Cucumber & Lime Fresca Boba",
@@ -1822,7 +1822,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2917": {
   "name": "Pomegranate & Date Compote",
@@ -1833,7 +1833,7 @@
   "p": 0.2,
   "tags": [],
   "fetched": "2026-12-02",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2922": {
   "name": "Espresso Decaf",
@@ -1844,7 +1844,7 @@
   "p": 0.56,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2938": {
   "name": "Kale & Squash Salad w/ Gorgonzola",
@@ -1866,7 +1866,7 @@
   "p": 5.12,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2972": {
   "name": "Caramelized Onion, Gouda & White Bean Flatbread",
@@ -1888,7 +1888,7 @@
   "p": 5.64,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3002": {
   "name": "Roasted Red Breakfast Potato Wedges",
@@ -1899,7 +1899,7 @@
   "p": 1.41,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3003": {
   "name": "Vegan Scrambled Eggs",
@@ -1910,7 +1910,7 @@
   "p": 10.29,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3004": {
   "name": "Waffle",
@@ -1921,7 +1921,7 @@
   "p": 1.49,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3022": {
   "name": "Oatmeal",
@@ -1932,7 +1932,7 @@
   "p": 8.4,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "306": {
   "name": "Fluffy Potato Bun",
@@ -1943,7 +1943,7 @@
   "p": 5.26,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "311": {
   "name": "Pizza Dough",
@@ -1954,7 +1954,7 @@
   "p": 36.28,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "3152": {
   "name": "Chocolate Chip Cream Cheese",
@@ -1965,7 +1965,7 @@
   "p": 3.05,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3156": {
   "name": "Chocolate Peanut Butter",
@@ -1976,7 +1976,7 @@
   "p": 3.59,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3175": {
   "name": "Jalapeño-Lime Slaw",
@@ -1987,7 +1987,7 @@
   "p": 0.65,
   "tags": [],
   "fetched": "2026-11-21",
-  "seen": "2026-11-22"
+  "seen": "2026-12-05"
  },
  "3193": {
   "name": "Mixed Grain Pita",
@@ -2010,7 +2010,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3270": {
   "name": "Pulled Pork Tenderloin Taco",
@@ -2032,7 +2032,7 @@
   "p": 0.45,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3335": {
   "name": "Savory Grits",
@@ -2043,7 +2043,7 @@
   "p": 0.61,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-01"
+  "seen": "2026-12-05"
  },
  "3342": {
   "name": "Tri Tip, Egg White, & Smoked Gouda Sandwich",
@@ -2065,7 +2065,7 @@
   "p": 3.53,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-11-29"
+  "seen": "2026-12-05"
  },
  "3370": {
   "name": "Key Lime Tart",
@@ -2075,8 +2075,8 @@
   "c": 11.54,
   "p": 1.83,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3384": {
   "name": "Nopales & Vanilla Marmalade",
@@ -2086,8 +2086,8 @@
   "c": 15.17,
   "p": 0.51,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3458": {
   "name": "Cucumber Mint Water",
@@ -2097,8 +2097,8 @@
   "c": 0.15,
   "p": 0.03,
   "tags": [],
-  "fetched": "2026-11-02",
-  "seen": "2026-12-01"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3459": {
   "name": "Grilled Eggplant",
@@ -2120,7 +2120,7 @@
   "p": 2.07,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3528": {
   "name": "Mini Almond Bear Claw",
@@ -2130,8 +2130,8 @@
   "c": 13.9,
   "p": 1.93,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3596": {
   "name": "Pumpkin Spiced Charlotte Cake",
@@ -2164,7 +2164,7 @@
   "p": 2.23,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3686": {
   "name": "Chili Tofu Over Quinoa Vegetable Pilaf",
@@ -2187,7 +2187,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "371": {
   "name": "Bruin Fresh Smoothie",
@@ -2199,7 +2199,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3713": {
   "name": "Flaxsnax Breakfast Cookie w/ Pecans",
@@ -2210,7 +2210,7 @@
   "p": 3.05,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3716": {
   "name": "BBQ Chicken Salad",
@@ -2221,7 +2221,7 @@
   "p": 29.77,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "372": {
   "name": "Mango Madness Smoothie",
@@ -2232,7 +2232,7 @@
   "p": 1.25,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "374": {
   "name": "Smoothie #06: Alooooha",
@@ -2244,7 +2244,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3742": {
   "name": "Craft Your Own Salad",
@@ -2256,7 +2256,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3748": {
   "name": "Cherry Compote",
@@ -2279,7 +2279,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "376": {
   "name": "Caribbean Island Smoothie",
@@ -2291,7 +2291,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3773": {
   "name": "Carrot Pancake",
@@ -2324,7 +2324,7 @@
   "p": 10.97,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3825": {
   "name": "Craft Your Own Pizza",
@@ -2336,7 +2336,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "385": {
   "name": "Peanut Butter & Strawberry Preserves Sandwich",
@@ -2347,7 +2347,7 @@
   "p": 17.2,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3885": {
   "name": "Pumpkin Walnut Bread",
@@ -2358,8 +2358,8 @@
   "p": 0,
   "tags": [],
   "nodata": true,
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3891": {
   "name": "Craft Your Own Breakfast Skillet",
@@ -2371,7 +2371,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3896": {
   "name": "Vanilla Glazed Cake Donut",
@@ -2381,8 +2381,8 @@
   "c": 21.45,
   "p": 2.91,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3897": {
   "name": "Craft Your Own Breakfast Sandwich",
@@ -2394,7 +2394,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "394": {
   "name": "BBQ Beef Brisket Sandwich",
@@ -2406,7 +2406,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "396": {
   "name": "Buffalo Chicken Sandwich",
@@ -2418,7 +2418,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "398": {
   "name": "Cheesesteak",
@@ -2430,7 +2430,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3983": {
   "name": "Low Fat Cream Cheese",
@@ -2441,7 +2441,7 @@
   "p": 3.02,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "399": {
   "name": "Chicken Caesar Sandwich",
@@ -2453,7 +2453,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "400": {
   "name": "Chicken Pesto Sandwich",
@@ -2465,7 +2465,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "401": {
   "name": "Chicken Ranch & Swiss Sandwich",
@@ -2477,7 +2477,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "403": {
   "name": "Chipotle BBQ Turkey Sandwich",
@@ -2489,7 +2489,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "404": {
   "name": "Ham & Swiss Sandwich",
@@ -2501,7 +2501,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "407": {
   "name": "Pastrami & Swiss Sandwich",
@@ -2513,7 +2513,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "408": {
   "name": "Roasted Portobello Mushroom Sandwich",
@@ -2525,7 +2525,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "409": {
   "name": "Roasted Kale",
@@ -2548,7 +2548,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4136": {
   "name": "Lemon Muffin",
@@ -2559,7 +2559,7 @@
   "p": 10.44,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "414": {
   "name": "The Cuban Sandwich",
@@ -2571,7 +2571,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "415": {
   "name": "Smoky BBQ Sandwich",
@@ -2583,7 +2583,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "417": {
   "name": "Vegan Chicken Caesar Sandwich",
@@ -2595,7 +2595,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "418": {
   "name": "Chipotle BBQ Sandwich",
@@ -2607,7 +2607,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "419": {
   "name": "Havana Press Sandwich",
@@ -2619,7 +2619,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "421": {
   "name": "Roasted Garden \"Salmon\" Sandwich",
@@ -2631,7 +2631,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "422": {
   "name": "Vegetarian Chicken Ranch & Swiss Sandwich",
@@ -2643,7 +2643,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "423": {
   "name": "Vegetarian Ham & Swiss Sandwich",
@@ -2655,7 +2655,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4236": {
   "name": "Spicy Beef & Eggplant Flatbread",
@@ -2666,7 +2666,7 @@
   "p": 7.3,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "424": {
   "name": "Vegetarian Pastrami & Swiss Sandwich",
@@ -2678,7 +2678,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "433": {
   "name": "Caesar Wrap",
@@ -2689,7 +2689,7 @@
   "p": 22.19,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "439": {
   "name": "Asian Chicken Salad",
@@ -2700,7 +2700,7 @@
   "p": 29.92,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4395": {
   "name": "Grilled Mustard Maple Pork Tenderloin",
@@ -2722,7 +2722,7 @@
   "p": 1.38,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "441": {
   "name": "Asian Wonton Salad",
@@ -2733,7 +2733,7 @@
   "p": 10.51,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "442": {
   "name": "Caesar Salad",
@@ -2744,7 +2744,7 @@
   "p": 47.72,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "443": {
   "name": "Chicken Caesar Salad",
@@ -2755,7 +2755,7 @@
   "p": 46.18,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4430": {
   "name": "Vietnamese Shredded Green Papaya Salad",
@@ -2766,7 +2766,7 @@
   "p": 0.56,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4432": {
   "name": "Green Sriracha",
@@ -2777,7 +2777,7 @@
   "p": 0.39,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4433": {
   "name": "Red Sriracha",
@@ -2788,7 +2788,7 @@
   "p": 0.71,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4435": {
   "name": "Chojang Korean Dipping Sauce",
@@ -2799,7 +2799,7 @@
   "p": 0.11,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4436": {
   "name": "Dumpling Dipping Sauce",
@@ -2810,7 +2810,7 @@
   "p": 0.51,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "444": {
   "name": "Mixed Green Salad",
@@ -2821,7 +2821,7 @@
   "p": 11.77,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "445": {
   "name": "Vegetarian Cobb Salad",
@@ -2832,7 +2832,7 @@
   "p": 15.37,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "447": {
   "name": "Chicken Noodle Soup",
@@ -2843,7 +2843,7 @@
   "p": 9.96,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4480": {
   "name": "Tea Latte",
@@ -2854,7 +2854,7 @@
   "p": 0.9,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "451": {
   "name": "Fuji Apple",
@@ -2865,7 +2865,7 @@
   "p": 0.32,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "452": {
   "name": "Granny Smith Apple",
@@ -2876,7 +2876,7 @@
   "p": 0.8,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4608": {
   "name": "Latin Topping Selections",
@@ -2888,7 +2888,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4644": {
   "name": "Sweet Chili Mayo",
@@ -2899,7 +2899,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4648": {
   "name": "Satay Dipping Sauce",
@@ -2910,7 +2910,7 @@
   "p": 0.6,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "466": {
   "name": "Fresh Fruit Cup",
@@ -2921,7 +2921,7 @@
   "p": 2.58,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "467": {
   "name": "Espresso",
@@ -2932,7 +2932,7 @@
   "p": 0.01,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "468": {
   "name": "Americano",
@@ -2943,7 +2943,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "469": {
   "name": "Brewed Coffee",
@@ -2954,7 +2954,7 @@
   "p": 2.36,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "470": {
   "name": "Café Caramel",
@@ -2965,7 +2965,7 @@
   "p": 2.63,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "471": {
   "name": "Café Latte",
@@ -2976,7 +2976,7 @@
   "p": 11.49,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "472": {
   "name": "Café Mocha",
@@ -2987,7 +2987,7 @@
   "p": 6.82,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "473": {
   "name": "Café Vanilla",
@@ -2998,7 +2998,7 @@
   "p": 2.59,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "474": {
   "name": "Cappuccino",
@@ -3009,7 +3009,7 @@
   "p": 3.89,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "475": {
   "name": "Caramel Latte",
@@ -3020,7 +3020,7 @@
   "p": 7.66,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "477": {
   "name": "Chai Tea Latte",
@@ -3031,7 +3031,7 @@
   "p": 0.95,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "480": {
   "name": "Horchata Latte",
@@ -3042,7 +3042,7 @@
   "p": 0.23,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "481": {
   "name": "Hot Chocolate",
@@ -3053,7 +3053,7 @@
   "p": 16.64,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "482": {
   "name": "Hot Vanilla",
@@ -3064,7 +3064,7 @@
   "p": 12.37,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "483": {
   "name": "Mocha Latte",
@@ -3075,7 +3075,7 @@
   "p": 12.84,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "484": {
   "name": "Vanilla Latte",
@@ -3086,7 +3086,7 @@
   "p": 8.6,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "485": {
   "name": "White Chocolate Latte",
@@ -3097,7 +3097,7 @@
   "p": 13.46,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "487": {
   "name": "Apple Turnover",
@@ -3108,7 +3108,7 @@
   "p": 5.01,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "500": {
   "name": "Chocolate Croissant",
@@ -3119,7 +3119,7 @@
   "p": 7.92,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5036": {
   "name": "Chicken Parmesan Sandwich",
@@ -3131,7 +3131,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "506": {
   "name": "Scrambled Eggs",
@@ -3142,7 +3142,7 @@
   "p": 11.19,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "507": {
   "name": "Sticky Rice",
@@ -3153,7 +3153,7 @@
   "p": 13.29,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5104": {
   "name": "Quinoa Grain Bowl with Chicken",
@@ -3164,7 +3164,7 @@
   "p": 40.28,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5147": {
   "name": "Forbidden Rice Grain Bowl with Shrimp",
@@ -3175,7 +3175,7 @@
   "p": 24.95,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5265": {
   "name": "Cucumber Sunomono Salad",
@@ -3186,7 +3186,7 @@
   "p": 0.18,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5418": {
   "name": "Butter Croissant",
@@ -3197,7 +3197,7 @@
   "p": 8.73,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5419": {
   "name": "Cheese Danish",
@@ -3208,7 +3208,7 @@
   "p": 4.9,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5421": {
   "name": "Blueberry Muffin",
@@ -3219,7 +3219,7 @@
   "p": 9.63,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5422": {
   "name": "Banana Walnut Muffin",
@@ -3230,7 +3230,7 @@
   "p": 14.58,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5427": {
   "name": "Multi-Grain Bread",
@@ -3241,7 +3241,7 @@
   "p": 3.36,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5428": {
   "name": "Chocolate Chip Cookie",
@@ -3252,7 +3252,7 @@
   "p": 7.27,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5429": {
   "name": "Oatmeal Raisin Cookie",
@@ -3263,7 +3263,7 @@
   "p": 7.82,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5601": {
   "name": "Fudge Brownie",
@@ -3285,7 +3285,7 @@
   "p": 10.52,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "5893": {
   "name": "Chopped Mediterranean Salad",
@@ -3296,7 +3296,7 @@
   "p": 10.4,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5894": {
   "name": "Smoothie #15: Chocolate Banana",
@@ -3307,7 +3307,7 @@
   "p": 15.7,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5898": {
   "name": "Chinese Freestyle Bowl",
@@ -3319,7 +3319,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-28",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "5910": {
   "name": "Build-Your-Own Burrito",
@@ -3331,7 +3331,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5915": {
   "name": "Chow Mein Noodles",
@@ -3342,7 +3342,7 @@
   "p": 5.84,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "5918": {
   "name": "Young Chow Vegetable Fried Rice",
@@ -3353,7 +3353,7 @@
   "p": 13.07,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "5920": {
   "name": "Fish w/ Black Bean Sauce",
@@ -3364,7 +3364,7 @@
   "p": 13.88,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "5924": {
   "name": "Eggplant & Tofu w/ Spicy Garlic Sauce",
@@ -3375,7 +3375,7 @@
   "p": 8.66,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "5925": {
   "name": "Chinese Broccoli",
@@ -3386,7 +3386,7 @@
   "p": 1.88,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "5939": {
   "name": "Salad Bar",
@@ -3398,7 +3398,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5942": {
   "name": "Salsa Bar",
@@ -3410,7 +3410,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5988": {
   "name": "Agua de Jamaica",
@@ -3421,7 +3421,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6019": {
   "name": "Passion Fruit Tangerine Kombucha",
@@ -3433,7 +3433,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6024": {
   "name": "Build Your Own Acai Bowl",
@@ -3445,7 +3445,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6120": {
   "name": "Buttery Hash Browns",
@@ -3456,7 +3456,7 @@
   "p": 1.68,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6121": {
   "name": "Fried Eggs",
@@ -3467,7 +3467,7 @@
   "p": 6.25,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6161": {
   "name": "Belgian Waffles",
@@ -3478,7 +3478,7 @@
   "p": 4.37,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6199": {
   "name": "Arugula",
@@ -3489,7 +3489,7 @@
   "p": 1.46,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6209": {
   "name": "Spring Mix",
@@ -3500,7 +3500,7 @@
   "p": 1.15,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "628": {
   "name": "Roasted Turkey & Provolone Sandwich",
@@ -3512,7 +3512,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6308": {
   "name": "Kimchi",
@@ -3523,7 +3523,7 @@
   "p": 1.01,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6309": {
   "name": "Edamame",
@@ -3534,7 +3534,7 @@
   "p": 3.16,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6310": {
   "name": "Seaweed Salad",
@@ -3545,7 +3545,7 @@
   "p": 0.28,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6322": {
   "name": "Build-Your-Own Tacos",
@@ -3557,7 +3557,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6324": {
   "name": "Build-Your-Own Taco Salad",
@@ -3569,7 +3569,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6328": {
   "name": "Build-Your-Own Burrito Bowl",
@@ -3581,7 +3581,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6434": {
   "name": "Apple",
@@ -3592,7 +3592,7 @@
   "p": 0.37,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6437": {
   "name": "Banana",
@@ -3603,7 +3603,7 @@
   "p": 1.54,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6438": {
   "name": "Oranges",
@@ -3614,7 +3614,7 @@
   "p": 1.33,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6440": {
   "name": "Pineapple",
@@ -3625,7 +3625,7 @@
   "p": 0.46,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6442": {
   "name": "Kiwi",
@@ -3636,7 +3636,7 @@
   "p": 0.77,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6443": {
   "name": "Watermelon",
@@ -3647,7 +3647,7 @@
   "p": 0.86,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6445": {
   "name": "Cantaloupe",
@@ -3658,7 +3658,7 @@
   "p": 0.24,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6448": {
   "name": "Red Grapes",
@@ -3669,7 +3669,7 @@
   "p": 0.2,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6449": {
   "name": "Green Grapes",
@@ -3680,7 +3680,7 @@
   "p": 0.2,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6472": {
   "name": "Everything Bagels",
@@ -3691,7 +3691,7 @@
   "p": 3.98,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6497": {
   "name": "Plain Bagel",
@@ -3702,7 +3702,7 @@
   "p": 12.0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6498": {
   "name": "Everything Bagel",
@@ -3713,7 +3713,7 @@
   "p": 12.0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6513": {
   "name": "Grapefruit",
@@ -3724,7 +3724,7 @@
   "p": 0.44,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6514": {
   "name": "Cheese Whipped Creamy Spread",
@@ -3735,7 +3735,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6515": {
   "name": "Lowfat Cottage Cheese",
@@ -3746,7 +3746,7 @@
   "p": 3.24,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6516": {
   "name": "Lowfat Greek Yogurt",
@@ -3757,7 +3757,7 @@
   "p": 2.87,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6517": {
   "name": "Vegan Vanilla Coconut Yogurt",
@@ -3768,7 +3768,7 @@
   "p": 0.2,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6518": {
   "name": "Wild Blueberries",
@@ -3779,7 +3779,7 @@
   "p": 0.12,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6519": {
   "name": "Mango",
@@ -3790,7 +3790,7 @@
   "p": 0.23,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6520": {
   "name": "Strawberry Yogurt",
@@ -3801,7 +3801,7 @@
   "p": 1.0,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6542": {
   "name": "Scrambled Eggs",
@@ -3812,7 +3812,7 @@
   "p": 11.18,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6545": {
   "name": "Nanami Togarashi Spice",
@@ -3824,7 +3824,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6546": {
   "name": "Fried Shallots",
@@ -3835,7 +3835,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6547": {
   "name": "Fried Garlic",
@@ -3846,7 +3846,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6549": {
   "name": "Low Fat Greek Yogurt",
@@ -3857,7 +3857,7 @@
   "p": 11.55,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6557": {
   "name": "Sea Salt Kettle Chips",
@@ -3868,7 +3868,7 @@
   "p": 3.0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6558": {
   "name": "BBQ Kettle Chips",
@@ -3879,7 +3879,7 @@
   "p": 3.03,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6560": {
   "name": "Jalapeno Kettle Chips",
@@ -3890,7 +3890,7 @@
   "p": 3.03,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6563": {
   "name": "Smartfood White Cheddar Popcorn",
@@ -3901,7 +3901,7 @@
   "p": 4.54,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6567": {
   "name": "Apple Juice",
@@ -3912,7 +3912,7 @@
   "p": 0.23,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6568": {
   "name": "Orange Juice",
@@ -3923,7 +3923,7 @@
   "p": 2.13,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6569": {
   "name": "Nonfat Milk",
@@ -3934,7 +3934,7 @@
   "p": 7.64,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6570": {
   "name": "Lowfat Milk",
@@ -3945,7 +3945,7 @@
   "p": 7.64,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6571": {
   "name": "Chocolate Milk",
@@ -3956,7 +3956,7 @@
   "p": 10.38,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6572": {
   "name": "Soy Milk",
@@ -3967,7 +3967,7 @@
   "p": 6.66,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6581": {
   "name": "Create Your Own Breakfast Croissant",
@@ -3979,7 +3979,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6582": {
   "name": "Cream Cheese",
@@ -3990,7 +3990,7 @@
   "p": 4.04,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6619": {
   "name": "Turkey & Provolone Sandwich",
@@ -4001,7 +4001,7 @@
   "p": 33.01,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6622": {
   "name": "Ham & Swiss Sandwich",
@@ -4012,7 +4012,7 @@
   "p": 39.29,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6634": {
   "name": "Tuna Salad Croissant Sandwich",
@@ -4023,7 +4023,7 @@
   "p": 38.24,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6675": {
   "name": "Sweet Chili Mae Ploy Sauce",
@@ -4034,7 +4034,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6676": {
   "name": "Sweet and Sour Sauce",
@@ -4045,7 +4045,7 @@
   "p": 0.08,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6677": {
   "name": "Plain Bagel",
@@ -4056,7 +4056,7 @@
   "p": 3.98,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6755": {
   "name": "Dole Whip Bowl",
@@ -4068,7 +4068,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6787": {
   "name": "Onion Bagel",
@@ -4079,7 +4079,7 @@
   "p": 12.0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6791": {
   "name": "Whole Wheat Bagel",
@@ -4090,7 +4090,7 @@
   "p": 8.99,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "680": {
   "name": "Chicken Salad Sandwich",
@@ -4101,7 +4101,7 @@
   "p": 24.06,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6807": {
   "name": "Parfait Oatmeal Blueberry & Apple",
@@ -4112,7 +4112,7 @@
   "p": 14.7,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "684": {
   "name": "Egg Salad Sandwich",
@@ -4123,7 +4123,7 @@
   "p": 19.39,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "686": {
   "name": "Peanut Butter & Strawberry Preserves Sandwich",
@@ -4134,7 +4134,7 @@
   "p": 11.44,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "689": {
   "name": "Ultimate BLT Sandwich",
@@ -4145,7 +4145,7 @@
   "p": 53.45,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6903": {
   "name": "Pan Roasted Mushrooms with Onions",
@@ -4178,7 +4178,7 @@
   "p": 39.52,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6937": {
   "name": "Italian Sandwich",
@@ -4189,7 +4189,7 @@
   "p": 52.29,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6938": {
   "name": "Parfait Fresh Berry",
@@ -4200,7 +4200,7 @@
   "p": 13.06,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6981": {
   "name": "Cinnamon Raisin Bagel",
@@ -4211,7 +4211,7 @@
   "p": 10.66,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7006": {
   "name": "Peanut Butter and Egg Protein Box",
@@ -4222,7 +4222,7 @@
   "p": 28.18,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "702": {
   "name": "Louie Shrimp & Avocado Salad",
@@ -4233,7 +4233,7 @@
   "p": 26.24,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "704": {
   "name": "Bircher Muesli w/ Nuts",
@@ -4244,7 +4244,7 @@
   "p": 20.34,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7041": {
   "name": "Cottage Cheese",
@@ -4255,7 +4255,7 @@
   "p": 3.24,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "705": {
   "name": "Blueberry Strudel Parfait",
@@ -4266,7 +4266,7 @@
   "p": 21.71,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "708": {
   "name": "Caprese Sandwich",
@@ -4277,7 +4277,7 @@
   "p": 35.95,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "709": {
   "name": "Chipotle Turkey Club Sandwich",
@@ -4288,7 +4288,7 @@
   "p": 48.99,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7095": {
   "name": "Crudite Box",
@@ -4300,7 +4300,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "711": {
   "name": "Pepper Steak Salad",
@@ -4311,7 +4311,7 @@
   "p": 51.26,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7110": {
   "name": "Maple Flavored Syrup",
@@ -4322,7 +4322,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7126": {
   "name": "Capers",
@@ -4334,7 +4334,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7128": {
   "name": "Sliced Tomatoes",
@@ -4345,7 +4345,7 @@
   "p": 0.5,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7129": {
   "name": "Sliced Swiss Cheese",
@@ -4356,7 +4356,7 @@
   "p": 8.06,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7130": {
   "name": "Julienne Red Onion",
@@ -4367,7 +4367,7 @@
   "p": 0.31,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "716": {
   "name": "Cheese & Cracker Protein Box",
@@ -4378,7 +4378,7 @@
   "p": 30.58,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "719": {
   "name": "Fresh Fruit Cup",
@@ -4389,7 +4389,7 @@
   "p": 2.18,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "720": {
   "name": "Spiced Apple Caramel Parfait",
@@ -4400,7 +4400,7 @@
   "p": 21.6,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "722": {
   "name": "Vegan Muesli",
@@ -4411,7 +4411,7 @@
   "p": 10.2,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "727": {
   "name": "Pink Lady Apple Kombucha",
@@ -4423,7 +4423,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "728": {
   "name": "Pomegranate Kombucha",
@@ -4435,7 +4435,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7378": {
   "name": "Roasted Vegetable & Ricotta Cheese Wrap",
@@ -4446,7 +4446,7 @@
   "p": 10.05,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "740": {
   "name": "Bavarian Pretzel and Sausage Platter",
@@ -4457,7 +4457,7 @@
   "p": 33.57,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "744": {
   "name": "French Fries",
@@ -4468,7 +4468,7 @@
   "p": 2.7,
   "tags": [],
   "fetched": "2026-11-27",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7457": {
   "name": "Cinnamon Raisin Bagel",
@@ -4479,7 +4479,7 @@
   "p": 10.66,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7530": {
   "name": "Assorted Cereal Cups",
@@ -4490,7 +4490,7 @@
   "p": 3.43,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7531": {
   "name": "Original Lays Baked Chips",
@@ -4501,7 +4501,7 @@
   "p": 1.99,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7539": {
   "name": "Chicken Caesar Wrap",
@@ -4512,7 +4512,7 @@
   "p": 40.18,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7584": {
   "name": "Halal Lemon Oregano Chicken Thigh",
@@ -4534,7 +4534,7 @@
   "p": 6.97,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "763": {
   "name": "Swiss Fondue Frites",
@@ -4545,7 +4545,7 @@
   "p": 12.0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "764": {
   "name": "Fondue Frites w/ Rasher",
@@ -4556,7 +4556,7 @@
   "p": 23.21,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7644": {
   "name": "Kickin' Mayo",
@@ -4567,7 +4567,7 @@
   "p": 0.55,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "765": {
   "name": "Chocolate-Hazelnut & Seasonal Fresh Fruit Crepe",
@@ -4578,7 +4578,7 @@
   "p": 8.83,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "767": {
   "name": "Croque Madame",
@@ -4589,7 +4589,7 @@
   "p": 39.29,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "768": {
   "name": "Croque Monsieur",
@@ -4600,7 +4600,7 @@
   "p": 35.18,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "771": {
   "name": "Chocolate-Hazelnut & Seasonal Fresh Fruit Belgian Waffle",
@@ -4611,7 +4611,7 @@
   "p": 17.47,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "773": {
   "name": "Whipped Cream & Seasonal Fresh Fruit Belgian Waffle",
@@ -4622,7 +4622,7 @@
   "p": 15.12,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "775": {
   "name": "Brewed Tea",
@@ -4634,7 +4634,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "776": {
   "name": "Iced Brewed Coffee",
@@ -4645,7 +4645,7 @@
   "p": 7.07,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "777": {
   "name": "Nitro Cold Coffee",
@@ -4656,7 +4656,7 @@
   "p": 14.19,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7937": {
   "name": "Salad Bar Selection",
@@ -4668,7 +4668,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "798": {
   "name": "Avocado BLT Sandwich",
@@ -4679,7 +4679,7 @@
   "p": 8.03,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "799": {
   "name": "Apple & Peanut Butter Box",
@@ -4690,7 +4690,7 @@
   "p": 14.24,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8005": {
   "name": "Late Night Chicken Tenders Combo",
@@ -4723,7 +4723,7 @@
   "p": 7.54,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8041": {
   "name": "Gluten Free Italian Sandwich",
@@ -4734,7 +4734,7 @@
   "p": 45.07,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8042": {
   "name": "Gluten Free Avocado BLT Sandwich",
@@ -4745,7 +4745,7 @@
   "p": 6.65,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8063": {
   "name": "1/2 Turkey & Provolone Sandwich",
@@ -4756,7 +4756,7 @@
   "p": 20.36,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8064": {
   "name": "1/2 Ham & Swiss Sandwich",
@@ -4767,7 +4767,7 @@
   "p": 22.19,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8081": {
   "name": "Nut Free Asian Wonton Salad",
@@ -4778,7 +4778,7 @@
   "p": 7.69,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8122": {
   "name": "Frozen Yogurt Bar",
@@ -4801,7 +4801,7 @@
   "p": 2.79,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "829": {
   "name": "Farro",
@@ -4812,7 +4812,7 @@
   "p": 5.75,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8295": {
   "name": "Pesto Turkey Bacon Wrap",
@@ -4823,7 +4823,7 @@
   "p": 29.91,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8296": {
   "name": "Vegan Chicken Caesar Wrap",
@@ -4834,7 +4834,7 @@
   "p": 26.26,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8383": {
   "name": "Cranberry Spritzer",
@@ -4845,7 +4845,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8384": {
   "name": "Apple Spritzer",
@@ -4856,7 +4856,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8385": {
   "name": "Orange Spritzer",
@@ -4867,7 +4867,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "846": {
   "name": "Panini Roll",
@@ -4879,7 +4879,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "8470": {
   "name": "Waffle with Caramel & Seasonal Fresh Fruit",
@@ -4890,7 +4890,7 @@
   "p": 14.89,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8471": {
   "name": "Vegan Chicken Caesar Salad",
@@ -4901,7 +4901,7 @@
   "p": 19.04,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8473": {
   "name": "Strawberry Hibiscus Lemonade",
@@ -4912,7 +4912,7 @@
   "p": 1.47,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8475": {
   "name": "Mango Mint",
@@ -4923,7 +4923,7 @@
   "p": 3.21,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8544": {
   "name": "Create-Your-Own Omelet Bar",
@@ -4935,7 +4935,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8573": {
   "name": "Beef Chili Fondue Fries",
@@ -4946,7 +4946,7 @@
   "p": 21.63,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8580": {
   "name": "Zatar Chicken & Yam Soup",
@@ -4957,7 +4957,7 @@
   "p": 5.4,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-11-26"
+  "seen": "2026-12-05"
  },
  "8598": {
   "name": "Turkey Bacon",
@@ -4968,7 +4968,7 @@
   "p": 5.24,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8832": {
   "name": "Build and Go Frozen Yogurt",
@@ -4980,7 +4980,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "884": {
   "name": "Whole Grain Banana Waffle",
@@ -4991,7 +4991,7 @@
   "p": 2.22,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8840": {
   "name": "BUILD AND GO BREAKFAST YOGURT",
@@ -5003,7 +5003,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "886": {
   "name": "Oven Roasted Red Beets",
@@ -5014,7 +5014,7 @@
   "p": 1.37,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "888": {
   "name": "Cacao Butter",
@@ -5025,7 +5025,7 @@
   "p": 0.97,
   "tags": [],
   "fetched": "2026-11-27",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8950": {
   "name": "Late Night Spicy Nashville Chicken Tenders Combo",
@@ -5047,7 +5047,7 @@
   "p": 24.99,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "901": {
   "name": "Brown Rice",
@@ -5058,7 +5058,7 @@
   "p": 3.34,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "908": {
   "name": "Brown Jasmine Rice",
@@ -5091,7 +5091,7 @@
   "p": 5.1,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "930": {
   "name": "Tuna Salad Croissant Sandwich",
@@ -5102,7 +5102,7 @@
   "p": 45.86,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "946": {
   "name": "Roasted Cauliflower",
@@ -5113,7 +5113,7 @@
   "p": 1.65,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "9516": {
   "name": "Chive Cream Cheese",
@@ -5124,7 +5124,7 @@
   "p": 2.84,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "956": {
   "name": "Brown Calrose Rice",
@@ -5135,7 +5135,7 @@
   "p": 2.16,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "957": {
   "name": "Roasted Butternut Squash",
@@ -5146,7 +5146,7 @@
   "p": 1.13,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "9599": {
   "name": "Yogurt Bar",
@@ -5158,7 +5158,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "9600": {
   "name": "Ice Cream & Frozen Yogurt Bar",
@@ -5170,7 +5170,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "961": {
   "name": "Marinated Roma Tomato Pizza",
@@ -5192,7 +5192,7 @@
   "p": 1.19,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "9742": {
   "name": "Scrambled Egg Whites",
@@ -5203,7 +5203,7 @@
   "p": 9.24,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "984": {
   "name": "Roasted Broccoli",
@@ -5214,7 +5214,7 @@
   "p": 2.54,
   "tags": [],
   "fetched": "2026-11-27",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "985": {
   "name": "Sauteed Kale",
@@ -5225,7 +5225,7 @@
   "p": 2.57,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "989": {
   "name": "Scrambled Egg Whites",
@@ -5236,7 +5236,7 @@
   "p": 9.25,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "994": {
   "name": "Pear-Pineapple Compote",
@@ -5247,7 +5247,7 @@
   "p": 0.3,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-11-30"
+  "seen": "2026-12-05"
  },
  "10056": {
   "name": "Turkey, Sausage, & Egg English Muffin Sandwich",
@@ -5401,7 +5401,7 @@
   "p": 1.58,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1114": {
   "name": "Grilled Chicken",
@@ -5501,7 +5501,7 @@
   "p": 0.31,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1341": {
   "name": "Chicken",
@@ -5546,7 +5546,7 @@
   "p": 4.66,
   "tags": [],
   "fetched": "2026-11-27",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1569": {
   "name": "Tunisian Vegetable Dip",
@@ -5557,7 +5557,7 @@
   "p": 0.44,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1616": {
   "name": "Egg Benedict Sandwich",
@@ -5778,8 +5778,8 @@
   "c": 25.17,
   "p": 6.44,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-23"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "2142": {
   "name": "Baked Russet Potato",
@@ -5790,7 +5790,7 @@
   "p": 2.02,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2184": {
   "name": "Olivada Fettuccine",
@@ -5806,13 +5806,13 @@
  "2221": {
   "name": "BBQ Pork Tortilla Pizza",
   "serving": "2.46oz",
-  "cal": 101.0,
-  "f": 3.57,
-  "c": 9.66,
-  "p": 7.48,
+  "cal": 102.0,
+  "f": 3.3,
+  "c": 10.31,
+  "p": 7.55,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "2273": {
   "name": "Kale Caesar Pita",
@@ -5828,13 +5828,13 @@
  "2274": {
   "name": "Pan Roasted Mushrooms w/ Onions",
   "serving": "2.81oz",
-  "cal": 35.0,
-  "f": 1.46,
-  "c": 4.42,
-  "p": 2.08,
+  "cal": 176.0,
+  "f": 17.01,
+  "c": 4.27,
+  "p": 2.04,
   "tags": [],
-  "fetched": "2026-10-29",
-  "seen": "2026-11-23"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "228": {
   "name": "Dutch Apple Pie",
@@ -5977,7 +5977,7 @@
   "p": 1.5,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2582": {
   "name": "Louie Shrimp & Avocado Salad",
@@ -6054,7 +6054,7 @@
   "p": 9.51,
   "tags": [],
   "fetched": "2026-11-08",
-  "seen": "2026-11-30"
+  "seen": "2026-12-05"
  },
  "2644": {
   "name": "Santa Maria Rubbed Tri Tip",
@@ -6219,7 +6219,7 @@
   "p": 3.81,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "295": {
   "name": "Mini Maple Pecan Danish",
@@ -6285,7 +6285,7 @@
   "p": 3.06,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-11-30"
+  "seen": "2026-12-05"
  },
  "3049": {
   "name": "Caramelized Eggplant",
@@ -6630,7 +6630,7 @@
   "p": 0.88,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3865": {
   "name": "Egg & Sweet Potato Burrito w/ Green Chile Salsa",
@@ -6734,13 +6734,13 @@
  "4256": {
   "name": "Hawaiian Macadamia Pesto, Goat Cheese, & Peppadew Flatbread",
   "serving": "1.94oz",
-  "cal": 151.0,
-  "f": 8.16,
-  "c": 16.27,
-  "p": 4.18,
+  "cal": 155.0,
+  "f": 8.53,
+  "c": 16.02,
+  "p": 4.33,
   "tags": [],
-  "fetched": "2026-10-31",
-  "seen": "2026-11-29"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "4397": {
   "name": "Pasta Autunnale",
@@ -7206,7 +7206,7 @@
   "p": 7.47,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "6126": {
   "name": "Pork Riblets",
@@ -7496,7 +7496,7 @@
   "p": 0,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6559": {
   "name": "Kimchi",
@@ -7562,7 +7562,7 @@
   "p": 2.06,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "664": {
   "name": "Pollo Parma",
@@ -7650,7 +7650,7 @@
   "p": 9.4,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7108": {
   "name": "Potato O'Brien",
@@ -7883,7 +7883,7 @@
   "p": 1.82,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7345": {
   "name": "Oven Roasted Herb Potatoes",
@@ -8183,7 +8183,7 @@
   "p": 1.29,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "7560": {
   "name": "Diced Tofu",
@@ -8372,7 +8372,7 @@
   "p": 1.95,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8937": {
   "name": "Chimichanga Steak",
@@ -8781,7 +8781,7 @@
   "p": 11.22,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1456": {
   "name": "Japanese Curry",
@@ -8792,7 +8792,7 @@
   "p": 0.89,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1458": {
   "name": "Stuffed Shells w/ Marinara",
@@ -8814,7 +8814,7 @@
   "p": 5.81,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1589": {
   "name": "Vegetarian Nachos",
@@ -8836,7 +8836,7 @@
   "p": 20.3,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1634": {
   "name": "Roasted Marinated Cherry Tomatoes",
@@ -8902,7 +8902,7 @@
   "p": 0.46,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1705": {
   "name": "Pork Gyoza Dumpling",
@@ -9279,7 +9279,7 @@
   "p": 2.69,
   "tags": [],
   "fetched": "2026-11-27",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2864": {
   "name": "Chocolate Cake Donut",
@@ -9372,13 +9372,13 @@
  "3259": {
   "name": "Apple, Pear & Cranberry Compote",
   "serving": "1.73oz",
-  "cal": 33.0,
-  "f": 0.28,
-  "c": 7.6,
+  "cal": 56.0,
+  "f": 2.91,
+  "c": 7.58,
   "p": 0.21,
   "tags": [],
-  "fetched": "2026-11-02",
-  "seen": "2026-12-01"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3286": {
   "name": "Roasted Carrots w/ Smoked Jalapeño Butter",
@@ -9620,7 +9620,7 @@
   "p": 17.33,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5439": {
   "name": "Lentil Ragu, Egg, & Swiss Chard Bowl w/ Toast",
@@ -9654,7 +9654,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6008": {
   "name": "Bacon, Spinach & Onion Pizza",
@@ -9676,7 +9676,7 @@
   "p": 13.45,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6173": {
   "name": "Arrabbiata Sauce",
@@ -9874,7 +9874,7 @@
   "p": 2.63,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7609": {
   "name": "Green Onion Pancake",
@@ -10017,7 +10017,7 @@
   "p": 3.58,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "912": {
   "name": "Chipotle BBQ Grilled Chicken Thigh",
@@ -10028,7 +10028,7 @@
   "p": 7.63,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-10"
+  "seen": "2026-12-05"
  },
  "9296": {
   "name": "Korean Egg Sandwich",
@@ -10094,7 +10094,7 @@
   "p": 0.75,
   "tags": [],
   "fetched": "2026-12-02",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "9871": {
   "name": "Chimichurri Shrimp",
@@ -10127,7 +10127,7 @@
   "p": 40.25,
   "tags": [],
   "fetched": "2026-11-27",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10382": {
   "name": "Chickpea Salad w/ Roasted Chilies",
@@ -10138,7 +10138,7 @@
   "p": 2.78,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10501": {
   "name": "Speical K Berry",
@@ -10262,7 +10262,7 @@
   "p": 0.07,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1302": {
   "name": "Grilled Kennebec Potato",
@@ -10429,7 +10429,7 @@
   "p": 9.53,
   "tags": [],
   "fetched": "2026-12-01",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1222": {
   "name": "Beef, Beet, & Farro Salad Wrap",
@@ -10612,13 +10612,13 @@
  "1999": {
   "name": "Housemade Steak Sauce",
   "serving": "1.96oz",
-  "cal": 204.0,
-  "f": 15.92,
+  "cal": 71.0,
+  "f": 1.19,
   "c": 15.19,
   "p": 0.67,
   "tags": [],
-  "fetched": "2026-11-03",
-  "seen": "2026-12-02"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "2013": {
   "name": "Spanish Style Grilled Pork Chop",
@@ -10717,7 +10717,7 @@
   "p": 3.13,
   "tags": [],
   "fetched": "2026-12-01",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "2516": {
   "name": "Grilled Santa Maria Tri-Tip",
@@ -10953,13 +10953,13 @@
  "3157": {
   "name": "Tri-Color Cauliflower Flatbread",
   "serving": "2.3oz",
-  "cal": 126.0,
-  "f": 3.89,
-  "c": 17.58,
-  "p": 5.56,
+  "cal": 131.0,
+  "f": 4.38,
+  "c": 17.76,
+  "p": 5.55,
   "tags": [],
-  "fetched": "2026-11-01",
-  "seen": "2026-11-30"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3160": {
   "name": "Plantain Butter",
@@ -10992,7 +10992,7 @@
   "p": 21.14,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-08"
+  "seen": "2026-12-05"
  },
  "3322": {
   "name": "Portobello, Quinoa, & Arugula Stack",
@@ -11014,7 +11014,7 @@
   "p": 0.19,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3431": {
   "name": "Spinach & Bulgur Quesadilla",
@@ -11151,13 +11151,13 @@
  "4371": {
   "name": "Armenian Lamb Flatbread",
   "serving": "2.22oz",
-  "cal": 112.0,
-  "f": 3.32,
-  "c": 15.67,
+  "cal": 114.0,
+  "f": 3.35,
+  "c": 15.89,
   "p": 4.94,
   "tags": [],
-  "fetched": "2026-11-01",
-  "seen": "2026-11-30"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "4411": {
   "name": "Mashed Potatoes w/ Kale",
@@ -11389,7 +11389,7 @@
   "p": 2.03,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6914": {
   "name": "Spicy Braised Lentils with Potato",
@@ -11554,7 +11554,7 @@
   "p": 3.69,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "9398": {
   "name": "Thai Coconut Chicken Soup",
@@ -12536,7 +12536,7 @@
   "p": 18.45,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-03"
+  "seen": "2026-12-05"
  },
  "6192": {
   "name": "Cream of Rice Cereal",
@@ -12547,7 +12547,7 @@
   "p": 1.38,
   "tags": [],
   "fetched": "2026-12-02",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "6210": {
   "name": "Mushroom & Mozzarella Stromboli",
@@ -13146,7 +13146,7 @@
   "p": 2.58,
   "tags": [],
   "fetched": "2026-12-03",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1421": {
   "name": "Stewed Cannellini Beans w/ Tomatoes",
@@ -13564,7 +13564,7 @@
   "p": 8.12,
   "tags": [],
   "fetched": "2026-11-12",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3996": {
   "name": "Roasted Summer Squash w/ Caramelized Onions",
@@ -14104,7 +14104,7 @@
   "p": 15.22,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1415": {
   "name": "Carrot Zucchini Bread",
@@ -14116,7 +14116,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1465": {
   "name": "BBQ Chicken Quesadilla",
@@ -14127,7 +14127,7 @@
   "p": 59.88,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1486": {
   "name": "Smoky Chick'n Quesadilla",
@@ -14138,7 +14138,7 @@
   "p": 22.35,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1971": {
   "name": "Black Eyed Peas & Collard Greens",
@@ -14215,7 +14215,7 @@
   "p": 9.51,
   "tags": [],
   "fetched": "2026-11-13",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2377": {
   "name": "Maple Bacon Breakfast Burger",
@@ -14226,7 +14226,7 @@
   "p": 37.74,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2385": {
   "name": "Honey Lime Chicken Thighs",
@@ -14237,7 +14237,7 @@
   "p": 15.56,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "244": {
   "name": "Banana Cream Pie",
@@ -14248,7 +14248,7 @@
   "p": 3.19,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "247": {
   "name": "Banana Bread Pudding",
@@ -14259,7 +14259,7 @@
   "p": 8.01,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "269": {
   "name": "Banana Walnut Muffin",
@@ -14270,7 +14270,7 @@
   "p": 2.9,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2795": {
   "name": "Chocolate Chip Pancakes",
@@ -14281,7 +14281,7 @@
   "p": 9.57,
   "tags": [],
   "fetched": "2026-11-13",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2816": {
   "name": "Beef Picadillo Flatbread",
@@ -14292,7 +14292,7 @@
   "p": 6.85,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "283": {
   "name": "Red Velvet Cupcake",
@@ -14303,7 +14303,7 @@
   "p": 5.82,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2831": {
   "name": "Grilled Flank Steak Taco w/ Jicama-Chipotle Salsa",
@@ -14336,7 +14336,7 @@
   "p": 0.1,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3143": {
   "name": "Roasted Pork, Sorrel, & Goat Cheese Pizza",
@@ -14358,7 +14358,7 @@
   "p": 4.65,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3198": {
   "name": "Seitan, Brown Rice, Kale, & Carrot Bowl",
@@ -14391,7 +14391,7 @@
   "p": 3.06,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3815": {
   "name": "Margherita Pizza",
@@ -14402,7 +14402,7 @@
   "p": 7.87,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4020": {
   "name": "Grilled Ginger Miso Tofu",
@@ -14424,7 +14424,7 @@
   "p": 4.72,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4425": {
   "name": "Chile Roasted Turkey w/ Jalapeno-Lime Slaw",
@@ -14457,7 +14457,7 @@
   "p": 3.9,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4782": {
   "name": "Protein Yeast Donut Sweetened",
@@ -14468,7 +14468,7 @@
   "p": 3.59,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4881": {
   "name": "Salvadorian Coffee Cake",
@@ -14479,7 +14479,7 @@
   "p": 3.58,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5595": {
   "name": "Apple Quickbread",
@@ -14490,7 +14490,7 @@
   "p": 2.35,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5951": {
   "name": "Freshly Bowled Special",
@@ -14513,7 +14513,7 @@
   "p": 1.84,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7343": {
   "name": "Country Fried Beef Steak",
@@ -14569,7 +14569,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4814": {
   "name": "Raspberry Princess Bar",
@@ -14625,7 +14625,7 @@
   "p": 7.32,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1555": {
   "name": "Baked Cod w/ Tarragon Dijon Sauce",
@@ -14647,7 +14647,7 @@
   "p": 12.46,
   "tags": [],
   "fetched": "2026-11-14",
-  "seen": "2026-11-29"
+  "seen": "2026-12-05"
  },
  "2092": {
   "name": "Tortellini w/ Spinach & Mornay Sauce",
@@ -14911,7 +14911,7 @@
   "p": 15.06,
   "tags": [],
   "fetched": "2026-11-14",
-  "seen": "2026-11-15"
+  "seen": "2026-12-05"
  },
  "7300": {
   "name": "Buttermilk Pancakes",
@@ -14922,7 +14922,7 @@
   "p": 8.22,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-29"
+  "seen": "2026-12-05"
  },
  "7341": {
   "name": "Steamed Rice",
@@ -14932,8 +14932,8 @@
   "c": 68.62,
   "p": 6.37,
   "tags": [],
-  "fetched": "2026-11-04",
-  "seen": "2026-11-26"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "7588": {
   "name": "Halal Sage Chicken Thigh",
@@ -14966,7 +14966,7 @@
   "p": 21.11,
   "tags": [],
   "fetched": "2026-11-14",
-  "seen": "2026-11-15"
+  "seen": "2026-12-05"
  },
  "6956": {
   "name": "Lemon Poppy Quickbread",
@@ -15001,7 +15001,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-10",
-  "seen": "2026-11-30"
+  "seen": "2026-12-05"
  },
  "7580": {
   "name": "Halal Chipotle BBQ Chicken Thigh",
@@ -15012,7 +15012,7 @@
   "p": 7.78,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1133": {
   "name": "Cuban Red Beans & Rice",
@@ -15321,7 +15321,7 @@
   "p": 4.42,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-30"
+  "seen": "2026-12-05"
  },
  "2525": {
   "name": "Roasted Cauliflower & Turnip Greens w/ Spaghetti",
@@ -15475,7 +15475,7 @@
   "p": 8.62,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-30"
+  "seen": "2026-12-05"
  },
  "4191": {
   "name": "Grilled Santa Maria Boneless Pork Chop",
@@ -15728,7 +15728,7 @@
   "p": 1.16,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-30"
+  "seen": "2026-12-05"
  },
  "9299": {
   "name": "Grilled Lemongrass Chili Chicken",
@@ -15893,7 +15893,7 @@
   "p": 3.53,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1848": {
   "name": "Moroccan-Style Roasted Potatoes",
@@ -15959,7 +15959,7 @@
   "p": 3.49,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5473": {
   "name": "Sliced Raisin Bread",
@@ -15970,7 +15970,7 @@
   "p": 2.68,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "5954": {
   "name": "Stone Oven Special",
@@ -16314,7 +16314,7 @@
   "p": 6.03,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-12-01"
+  "seen": "2026-12-05"
  },
  "3297": {
   "name": "Roasted Leg of Lamb",
@@ -16336,7 +16336,7 @@
   "p": 0.06,
   "tags": [],
   "fetched": "2026-11-16",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3503": {
   "name": "Seared Red Snapper",
@@ -16821,7 +16821,7 @@
   "p": 2.68,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-12-02"
+  "seen": "2026-12-05"
  },
  "2287": {
   "name": "Wisconsin Beer Brats",
@@ -17041,7 +17041,7 @@
   "p": 4.34,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4055": {
   "name": "Baby Arugula, Chickpea & Avocado Salad",
@@ -17129,7 +17129,7 @@
   "p": 8.02,
   "tags": [],
   "fetched": "2026-11-16",
-  "seen": "2026-12-02"
+  "seen": "2026-12-05"
  },
  "5901": {
   "name": "Hawaiian Freestyle Bowl",
@@ -18067,7 +18067,7 @@
   "p": 3.1,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-22"
+  "seen": "2026-12-05"
  },
  "10202": {
   "name": "Braised Pork Tenderloin",
@@ -18122,7 +18122,7 @@
   "p": 0.36,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3432": {
   "name": "Seven Vegetable Tagine",
@@ -18133,7 +18133,7 @@
   "p": 2.3,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-13"
+  "seen": "2026-12-05"
  },
  "4894": {
   "name": "Sweet Potato Fries",
@@ -18354,7 +18354,7 @@
   "p": 15.19,
   "tags": [],
   "fetched": "2026-12-03",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4121": {
   "name": "Tri-Tip, Cardamom Brown Rice, & Poached Egg Bowl",
@@ -18596,7 +18596,7 @@
   "p": 4.19,
   "tags": [],
   "fetched": "2026-11-17",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "923": {
   "name": "Pebre-Marinated Flank Steak & Guacamole Bowl",
@@ -18707,7 +18707,7 @@
   "p": 55.33,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8880": {
   "name": "Hibernation Habanero: Wake Up Your Taste Buds Within",
@@ -18740,7 +18740,7 @@
   "p": 1.57,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2099": {
   "name": "Grilled Honey Balsamic Flank Steak",
@@ -18751,7 +18751,7 @@
   "p": 12.99,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2726": {
   "name": "Pork Patty w/ Rice & Egg",
@@ -18762,7 +18762,7 @@
   "p": 15.0,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2989": {
   "name": "Chicken & Waffles with Onion Bacon Jam",
@@ -18784,7 +18784,7 @@
   "p": 12.48,
   "tags": [],
   "fetched": "2026-11-20",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3280": {
   "name": "Cilantro Lime Marmalade",
@@ -18795,7 +18795,7 @@
   "p": 0.21,
   "tags": [],
   "fetched": "2026-11-20",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3581": {
   "name": "Soba Noodle Salad w/ Chicken & Asian Vegetables",
@@ -18806,7 +18806,7 @@
   "p": 8.55,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3674": {
   "name": "Fennel Pork Meatball w/ Whole Wheat Spaghetti & Tomato",
@@ -18817,7 +18817,7 @@
   "p": 9.14,
   "tags": [],
   "fetched": "2026-11-20",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3963": {
   "name": "Buffalo Chicken Pizza",
@@ -18850,7 +18850,7 @@
   "p": 0.45,
   "tags": [],
   "fetched": "2026-11-11",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4370": {
   "name": "Ginger Maple Seitan w/ Potato Celeriac Puree & Spinach Bowl",
@@ -18861,7 +18861,7 @@
   "p": 10.02,
   "tags": [],
   "fetched": "2026-11-20",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "7587": {
   "name": "Halal Pineapple Chicken Thigh",
@@ -18872,7 +18872,7 @@
   "p": 7.73,
   "tags": [],
   "fetched": "2026-11-20",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "8967": {
   "name": "S'Mores French Toast",
@@ -18894,7 +18894,7 @@
   "p": 4.64,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "383": {
   "name": "Honey Mustard Dressing",
@@ -18938,7 +18938,7 @@
   "p": 1.22,
   "tags": [],
   "fetched": "2026-11-09",
-  "seen": "2026-11-15"
+  "seen": "2026-12-05"
  },
  "1148": {
   "name": "Chocolate & Caramel Cream Cake",
@@ -18949,7 +18949,7 @@
   "p": 2.39,
   "tags": [],
   "fetched": "2026-11-09",
-  "seen": "2026-11-13"
+  "seen": "2026-12-05"
  },
  "2182": {
   "name": "Banana Pecan Buckwheat Pancake",
@@ -18960,18 +18960,18 @@
   "p": 4.28,
   "tags": [],
   "fetched": "2026-12-03",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2244": {
   "name": "Cheese Ravioli w/ Mushroom Sauce",
   "serving": "8.44oz",
-  "cal": 261.0,
-  "f": 11.91,
-  "c": 29.83,
-  "p": 9.47,
+  "cal": 266.0,
+  "f": 12.53,
+  "c": 29.85,
+  "p": 9.59,
   "tags": [],
-  "fetched": "2026-10-10",
-  "seen": "2026-11-08"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "2640": {
   "name": "Ravioli Primavera",
@@ -18981,8 +18981,8 @@
   "c": 24.64,
   "p": 8.4,
   "tags": [],
-  "fetched": "2026-10-10",
-  "seen": "2026-11-08"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3016": {
   "name": "Crispy Brussel Sprouts",
@@ -18992,8 +18992,8 @@
   "c": 2.89,
   "p": 1.09,
   "tags": [],
-  "fetched": "2026-10-10",
-  "seen": "2026-11-08"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3018": {
   "name": "Al Pastor Pork Street Tacos",
@@ -19036,8 +19036,8 @@
   "c": 0.18,
   "p": 13.23,
   "tags": [],
-  "fetched": "2026-10-10",
-  "seen": "2026-11-08"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3506": {
   "name": "Steak, Horseradish Goat Cheese, & Beet Stacker",
@@ -19047,8 +19047,8 @@
   "c": 19.31,
   "p": 9.37,
   "tags": [],
-  "fetched": "2026-10-10",
-  "seen": "2026-11-08"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3640": {
   "name": "Pumpkin Seed Crusted Tofu over Chickpea & Artichoke Salad",
@@ -19058,8 +19058,8 @@
   "c": 25.49,
   "p": 12.3,
   "tags": [],
-  "fetched": "2026-10-10",
-  "seen": "2026-11-08"
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  },
  "3743": {
   "name": "Espresso Panna Cotta",
@@ -19070,7 +19070,7 @@
   "p": 1.33,
   "tags": [],
   "fetched": "2026-11-09",
-  "seen": "2026-11-16"
+  "seen": "2026-12-05"
  },
  "4174": {
   "name": "Aromatic Spiced Chicken",
@@ -19103,7 +19103,7 @@
   "p": 24.18,
   "tags": [],
   "fetched": "2026-11-09",
-  "seen": "2026-11-09"
+  "seen": "2026-12-05"
  },
  "6239": {
   "name": "Pescado a la Veracruzana",
@@ -19136,7 +19136,7 @@
   "p": 4.08,
   "tags": [],
   "fetched": "2026-11-21",
-  "seen": "2026-11-22"
+  "seen": "2026-12-05"
  },
  "3690": {
   "name": "Roasted Vegetables",
@@ -20853,7 +20853,7 @@
   "p": 13.61,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1407": {
   "name": "Sauteed Mushrooms",
@@ -23671,7 +23671,7 @@
   "p": 11.09,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2089": {
   "name": "Crispy Quinoa-Coated Chicken Breast w/ Dandelion Greens",
@@ -23693,7 +23693,7 @@
   "p": 32.23,
   "tags": [],
   "fetched": "2026-12-04",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "3634": {
   "name": "Golden Chickpea & Artichoke Salad",
@@ -23961,7 +23961,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-26",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "1936": {
   "name": "Roasted Red Potato Wedges",
@@ -24331,7 +24331,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-29",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "4048": {
   "name": "Lemon Ginger Tofu",
@@ -24679,7 +24679,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-05",
-  "seen": "2026-11-14"
+  "seen": "2026-12-05"
  },
  "8876": {
   "name": "BBQ Pork Ribs",
@@ -24712,7 +24712,7 @@
   "p": 12.26,
   "tags": [],
   "fetched": "2026-11-06",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "2325": {
   "name": "Pebre-Marinated Flank Steak",
@@ -24745,7 +24745,7 @@
   "p": 15.97,
   "tags": [],
   "fetched": "2026-11-07",
-  "seen": "2026-11-08"
+  "seen": "2026-12-05"
  },
  "8087": {
   "name": "Wild Rice",
@@ -24978,7 +24978,7 @@
   "p": 10.33,
   "tags": [],
   "fetched": "2026-11-12",
-  "seen": "2026-12-04"
+  "seen": "2026-12-05"
  },
  "10720": {
   "name": "Braised Lamb Roll",
@@ -25623,5 +25623,16 @@
   "tags": [],
   "fetched": "2026-12-04",
   "seen": "2026-12-04"
+ },
+ "1791": {
+  "name": "Seafood, Leek, & Tomato Chowder",
+  "serving": "17.14oz",
+  "cal": 616.0,
+  "f": 3.64,
+  "c": 111.05,
+  "p": 30.56,
+  "tags": [],
+  "fetched": "2026-12-05",
+  "seen": "2026-12-05"
  }
 }
