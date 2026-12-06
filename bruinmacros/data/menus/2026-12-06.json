@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated": "2026-12-05T21:18:25+00:00",
+ "updated": "2026-12-06T02:25:51+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -666,16 +666,6 @@
          "tags": []
         },
         {
-         "id": "7435",
-         "name": "De la Olla Beans",
-         "serving": "2oz",
-         "cal": 192.0,
-         "p": 11.04,
-         "c": 32.43,
-         "f": 1.89,
-         "tags": []
-        },
-        {
          "id": "1976",
          "name": "Chicken Tortilla Soup",
          "serving": "6.05oz",
@@ -693,6 +683,16 @@
          "p": 1.29,
          "c": 6.12,
          "f": 0.65,
+         "tags": []
+        },
+        {
+         "id": "6916",
+         "name": "Spicy Black Beans",
+         "serving": "2.03oz",
+         "cal": 32.0,
+         "p": 1.62,
+         "c": 5.15,
+         "f": 0.46,
          "tags": []
         }
        ]
