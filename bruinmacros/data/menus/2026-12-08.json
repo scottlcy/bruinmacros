@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated": "2026-12-08T10:57:11+00:00",
+ "updated": "2026-12-09T00:06:13+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -10,6 +10,22 @@
     {
      "name": "Breakfast",
      "stations": [
+      {
+       "name": "The Front Burner",
+       "items": [
+        {
+         "id": "10797",
+         "name": "Create-Your-Own Omelet Bar",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
       {
        "name": "The Kitchen",
        "items": [
@@ -781,6 +797,47 @@
          "c": 2.3,
          "f": 0.05,
          "tags": []
+        },
+        {
+         "id": "9799",
+         "name": "Shrimp Aguachile Tostada Bar",
+         "serving": "4.2oz",
+         "cal": 106.0,
+         "p": 7.87,
+         "c": 8.4,
+         "f": 4.36,
+         "tags": []
+        },
+        {
+         "id": "133",
+         "name": "Golden Beet & Greens Salad w/ Blood Orange Mint Vinaigrette",
+         "serving": "2oz",
+         "cal": 40.0,
+         "p": 0.92,
+         "c": 6.67,
+         "f": 1.38,
+         "tags": []
+        },
+        {
+         "id": "10626",
+         "name": "Three-Bean Salad",
+         "serving": "160oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "9349",
+         "name": "Sonoma Chicken Walnut Salad",
+         "serving": "3.28oz",
+         "cal": 247.0,
+         "p": 10.0,
+         "c": 5.28,
+         "f": 20.19,
+         "tags": []
         }
        ]
       },
@@ -868,6 +925,16 @@
          "f": 0,
          "tags": [],
          "nodata": true
+        },
+        {
+         "id": "270",
+         "name": "Chocolate Muffin",
+         "serving": "1.59oz",
+         "cal": 170.0,
+         "p": 2.3,
+         "c": 20.89,
+         "f": 9.16,
+         "tags": []
         }
        ]
       }
@@ -1551,16 +1618,6 @@
        "name": "Sweet Bites",
        "items": [
         {
-         "id": "5427",
-         "name": "Multi-Grain Bread",
-         "serving": "1.48oz",
-         "cal": 97.0,
-         "p": 3.36,
-         "c": 18.72,
-         "f": 1.03,
-         "tags": []
-        },
-        {
          "id": "1192",
          "name": "Raisin Walnut Bread",
          "serving": "1.75oz",
@@ -1601,43 +1658,43 @@
          "tags": []
         },
         {
-         "id": "2256",
-         "name": "Almond Butter",
-         "serving": "1.08oz",
-         "cal": 195.0,
-         "p": 5.48,
-         "c": 5.49,
-         "f": 17.92,
+         "id": "2939",
+         "name": "Almond Cashew Butter",
+         "serving": "1oz",
+         "cal": 167.0,
+         "p": 5.12,
+         "c": 7.24,
+         "f": 14.09,
          "tags": []
         },
         {
-         "id": "888",
-         "name": "Cacao Butter",
-         "serving": "1.09oz",
-         "cal": 38.0,
-         "p": 0.97,
-         "c": 7.08,
-         "f": 0.69,
+         "id": "2945",
+         "name": "Peanut Butter",
+         "serving": "1oz",
+         "cal": 91.0,
+         "p": 3.81,
+         "c": 6.0,
+         "f": 6.21,
          "tags": []
         },
         {
-         "id": "3156",
-         "name": "Chocolate Peanut Butter",
-         "serving": "1.03oz",
-         "cal": 99.0,
-         "p": 3.59,
-         "c": 8.0,
-         "f": 6.54,
+         "id": "994",
+         "name": "Pear-Pineapple Compote",
+         "serving": "1.76oz",
+         "cal": 48.0,
+         "p": 0.3,
+         "c": 11.92,
+         "f": 0.06,
          "tags": []
         },
         {
-         "id": "3259",
-         "name": "Apple, Pear & Cranberry Compote",
-         "serving": "1.73oz",
-         "cal": 56.0,
-         "p": 0.21,
-         "c": 7.58,
-         "f": 2.91,
+         "id": "2179",
+         "name": "Pineapple Compote",
+         "serving": "1.02oz",
+         "cal": 35.0,
+         "p": 0.13,
+         "c": 8.97,
+         "f": 0.03,
          "tags": []
         }
        ]
@@ -1676,13 +1733,13 @@
          "tags": []
         },
         {
-         "id": "6662",
-         "name": "Blueberry Yogurt",
+         "id": "6520",
+         "name": "Strawberry Yogurt",
          "serving": "1oz",
-         "cal": 27.0,
-         "p": 0.87,
-         "c": 4.97,
-         "f": 0.25,
+         "cal": 21.0,
+         "p": 1.0,
+         "c": 3.98,
+         "f": 0,
          "tags": []
         },
         {
@@ -2547,13 +2604,23 @@
          "tags": []
         },
         {
-         "id": "902",
-         "name": "Wheat Berry",
-         "serving": "2.01oz",
-         "cal": 93.0,
-         "p": 3.58,
-         "c": 20.19,
-         "f": 0.44,
+         "id": "2253",
+         "name": "Roasted Yams",
+         "serving": "1.16oz",
+         "cal": 41.0,
+         "p": 0.5,
+         "c": 9.08,
+         "f": 0.28,
+         "tags": []
+        },
+        {
+         "id": "829",
+         "name": "Farro",
+         "serving": "3.22oz",
+         "cal": 134.0,
+         "p": 5.75,
+         "c": 27.67,
+         "f": 0.43,
          "tags": []
         },
         {
@@ -3353,6 +3420,26 @@
        "name": "Mezze",
        "items": [
         {
+         "id": "6298",
+         "name": "Chicken & Sweet Tomato Saute",
+         "serving": "5.02oz",
+         "cal": 166.0,
+         "p": 18.05,
+         "c": 5.97,
+         "f": 7.24,
+         "tags": []
+        },
+        {
+         "id": "1515",
+         "name": "Citrus Basmati Rice",
+         "serving": "3.96oz",
+         "cal": 428.0,
+         "p": 7.32,
+         "c": 76.87,
+         "f": 9.36,
+         "tags": []
+        },
+        {
          "id": "5476",
          "name": "Focaccia",
          "serving": "80.45oz",
@@ -3424,16 +3511,6 @@
          "tags": []
         },
         {
-         "id": "4416",
-         "name": "Baba Ghanoush",
-         "serving": "4.64oz",
-         "cal": 73.0,
-         "p": 2.1,
-         "c": 8.55,
-         "f": 4.05,
-         "tags": []
-        },
-        {
          "id": "6203",
          "name": "Muhammara (Spicy Roasted Pepper Dip)",
          "serving": "1.99oz",
@@ -3451,16 +3528,6 @@
          "p": 2.8,
          "c": 4.48,
          "f": 10.3,
-         "tags": []
-        },
-        {
-         "id": "2565",
-         "name": "Cauliflower Skordalia Spread",
-         "serving": "1.21oz",
-         "cal": 49.0,
-         "p": 1.5,
-         "c": 3.73,
-         "f": 3.33,
          "tags": []
         },
         {
@@ -3514,26 +3581,6 @@
          "tags": []
         },
         {
-         "id": "3043",
-         "name": "Zhug",
-         "serving": "1.08oz",
-         "cal": 1797.0,
-         "p": 0.48,
-         "c": 1.73,
-         "f": 198.1,
-         "tags": []
-        },
-        {
-         "id": "8142",
-         "name": "Garlic Lebneh",
-         "serving": "8.64oz",
-         "cal": 142.0,
-         "p": 23.13,
-         "c": 9.57,
-         "f": 0.88,
-         "tags": []
-        },
-        {
          "id": "1870",
          "name": "Htipiti Feta Spread",
          "serving": "1oz",
@@ -3544,36 +3591,6 @@
          "tags": []
         },
         {
-         "id": "3852",
-         "name": "Marinated Red Grape Tomatoes",
-         "serving": "4.7oz",
-         "cal": 307.0,
-         "p": 0.88,
-         "c": 4.34,
-         "f": 30.93,
-         "tags": []
-        },
-        {
-         "id": "6553",
-         "name": "Pitted Kalamata Olives",
-         "serving": "1oz",
-         "cal": 237.0,
-         "p": 0,
-         "c": 9.4,
-         "f": 28.2,
-         "tags": []
-        },
-        {
-         "id": "1267",
-         "name": "Pickled Vegetables",
-         "serving": "2.05oz",
-         "cal": 15.0,
-         "p": 0.31,
-         "c": 2.44,
-         "f": 0.06,
-         "tags": []
-        },
-        {
          "id": "9172",
          "name": "Dolma",
          "serving": "2.65oz",
@@ -3581,16 +3598,6 @@
          "p": 1.88,
          "c": 14.06,
          "f": 3.75,
-         "tags": []
-        },
-        {
-         "id": "7054",
-         "name": "Grated Parmesan Cheese",
-         "serving": "1oz",
-         "cal": 95.0,
-         "p": 9.4,
-         "c": 0,
-         "f": 4.7,
          "tags": []
         }
        ]
@@ -3811,13 +3818,13 @@
          "tags": []
         },
         {
-         "id": "4258",
-         "name": "Parmesan Tempeh w/ Yukon-Cauliflower Mash & Turnips",
-         "serving": "4.8oz",
-         "cal": 254.0,
-         "p": 14.29,
-         "c": 12.44,
-         "f": 17.87,
+         "id": "6623",
+         "name": "Mediterranean Roasted Tofu",
+         "serving": "7.07oz",
+         "cal": 246.0,
+         "p": 21.03,
+         "c": 9.59,
+         "f": 15.16,
          "tags": []
         },
         {
@@ -3922,6 +3929,36 @@
       {
        "name": "Mezze",
        "items": [
+        {
+         "id": "3663",
+         "name": "Lamb, Rice, & Swiss Chard Sauté",
+         "serving": "2.06oz",
+         "cal": 64.0,
+         "p": 2.72,
+         "c": 3.31,
+         "f": 4.2,
+         "tags": []
+        },
+        {
+         "id": "2495",
+         "name": "Lebanese Rice",
+         "serving": "3.93oz",
+         "cal": 172.0,
+         "p": 3.13,
+         "c": 35.62,
+         "f": 1.62,
+         "tags": []
+        },
+        {
+         "id": "7570",
+         "name": "Roasted Moroccan Carrots",
+         "serving": "3.9oz",
+         "cal": 69.0,
+         "p": 1.01,
+         "c": 10.33,
+         "f": 2.85,
+         "tags": []
+        },
         {
          "id": "5476",
          "name": "Focaccia",
@@ -4778,185 +4815,6 @@
     {
      "name": "All Day",
      "stations": [
-      {
-       "name": "BREAKFAST SPECIALS",
-       "items": [
-        {
-         "id": "6321",
-         "name": "Build-Your-Own Breakfast Bowl",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "6323",
-         "name": "Build-Your-Own Breakfast Burrito",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "3746",
-         "name": "Bruin Waffle Plate",
-         "serving": "8.58oz",
-         "cal": 476.0,
-         "p": 28.27,
-         "c": 62.62,
-         "f": 39.16,
-         "tags": []
-        },
-        {
-         "id": "6938",
-         "name": "Parfait Fresh Berry",
-         "serving": "10oz",
-         "cal": 138.0,
-         "p": 13.06,
-         "c": 20.83,
-         "f": 1.11,
-         "tags": []
-        },
-        {
-         "id": "6807",
-         "name": "Parfait Oatmeal Blueberry & Apple",
-         "serving": "11.5oz",
-         "cal": 455.0,
-         "p": 14.7,
-         "c": 75.67,
-         "f": 11.83,
-         "tags": []
-        },
-        {
-         "id": "466",
-         "name": "Fresh Fruit Cup",
-         "serving": "14oz",
-         "cal": 167.0,
-         "p": 2.58,
-         "c": 42.54,
-         "f": 0.6,
-         "tags": []
-        },
-        {
-         "id": "6620",
-         "name": "Steel Cut Oatmeal",
-         "serving": "7.8oz",
-         "cal": 236.0,
-         "p": 6.92,
-         "c": 44.33,
-         "f": 3.47,
-         "tags": []
-        },
-        {
-         "id": "7204",
-         "name": "Oatmeal",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "5889",
-         "name": "General Mills Cereal",
-         "serving": "16oz",
-         "cal": 199.0,
-         "p": 3.54,
-         "c": 48.16,
-         "f": 1.09,
-         "tags": []
-        },
-        {
-         "id": "7392",
-         "name": "Multi Grain Cheerios",
-         "serving": "2oz",
-         "cal": 210.0,
-         "p": 4.7,
-         "c": 46.07,
-         "f": 2.31,
-         "tags": []
-        },
-        {
-         "id": "7037",
-         "name": "Cheerios Cereal",
-         "serving": "1.5oz",
-         "cal": 153.0,
-         "p": 5.44,
-         "c": 31.53,
-         "f": 2.72,
-         "tags": []
-        },
-        {
-         "id": "7159",
-         "name": "Honey Nut Cheerios Cereal",
-         "serving": "1.5oz",
-         "cal": 161.0,
-         "p": 3.44,
-         "c": 34.38,
-         "f": 2.29,
-         "tags": []
-        },
-        {
-         "id": "7393",
-         "name": "Lucky Charms Cereal",
-         "serving": "1oz",
-         "cal": 108.0,
-         "p": 2.16,
-         "c": 22.81,
-         "f": 1.42,
-         "tags": []
-        },
-        {
-         "id": "7160",
-         "name": "Cinnamon Toast Crunch Cereal",
-         "serving": "1.5oz",
-         "cal": 187.0,
-         "p": 2.07,
-         "c": 34.13,
-         "f": 4.14,
-         "tags": []
-        },
-        {
-         "id": "7394",
-         "name": "Cocoa Puffs",
-         "serving": "1oz",
-         "cal": 109.0,
-         "p": 1.58,
-         "c": 23.6,
-         "f": 1.47,
-         "tags": []
-        },
-        {
-         "id": "7395",
-         "name": "Trix Cereal",
-         "serving": "1oz",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "7398",
-         "name": "Rice Chex Cereal",
-         "serving": "1oz",
-         "cal": 114.0,
-         "p": 2.12,
-         "c": 24.68,
-         "f": 0.71,
-         "tags": []
-        }
-       ]
-      },
       {
        "name": "DAILY SPECIALS",
        "items": [

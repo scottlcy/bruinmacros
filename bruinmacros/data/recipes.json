@@ -1553,7 +1553,7 @@
   "p": 0.13,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-06"
+  "seen": "2026-12-08"
  },
  "2193": {
   "name": "Green Lentils",
@@ -3801,7 +3801,7 @@
   "p": 1.0,
   "tags": [],
   "fetched": "2026-11-29",
-  "seen": "2026-12-07"
+  "seen": "2026-12-08"
  },
  "6542": {
   "name": "Scrambled Eggs",
@@ -4811,8 +4811,8 @@
   "c": 27.67,
   "p": 5.75,
   "tags": [],
-  "fetched": "2026-11-06",
-  "seen": "2026-12-05"
+  "fetched": "2026-12-08",
+  "seen": "2026-12-08"
  },
  "8295": {
   "name": "Pesto Turkey Bacon Wrap",
@@ -5247,7 +5247,7 @@
   "p": 0.3,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-06"
+  "seen": "2026-12-08"
  },
  "10056": {
   "name": "Turkey, Sausage, & Egg English Muffin Sandwich",
@@ -10717,7 +10717,7 @@
   "p": 3.13,
   "tags": [],
   "fetched": "2026-12-01",
-  "seen": "2026-12-07"
+  "seen": "2026-12-08"
  },
  "2516": {
   "name": "Grilled Santa Maria Tri-Tip",
@@ -12647,7 +12647,7 @@
   "p": 21.03,
   "tags": [],
   "fetched": "2026-11-25",
-  "seen": "2026-11-26"
+  "seen": "2026-12-08"
  },
  "6810": {
   "name": "Vegetable Egg Roll",
@@ -14619,13 +14619,13 @@
  "1515": {
   "name": "Citrus Basmati Rice",
   "serving": "3.96oz",
-  "cal": 431.0,
+  "cal": 428.0,
   "f": 9.36,
   "c": 76.87,
   "p": 7.32,
   "tags": [],
-  "fetched": "2026-11-07",
-  "seen": "2026-12-06"
+  "fetched": "2026-12-08",
+  "seen": "2026-12-08"
  },
  "1555": {
   "name": "Baked Cod w/ Tarragon Dijon Sauce",
@@ -15034,7 +15034,7 @@
   "p": 0.92,
   "tags": [],
   "fetched": "2026-11-19",
-  "seen": "2026-12-07"
+  "seen": "2026-12-08"
  },
  "7086": {
   "name": "Sonoma Walnut Chicken Salad",
@@ -15849,7 +15849,7 @@
   "p": 7.87,
   "tags": [],
   "fetched": "2026-11-15",
-  "seen": "2026-12-07"
+  "seen": "2026-12-08"
  },
  "287": {
   "name": "Cranberry Apple Crisp",
@@ -17207,7 +17207,7 @@
   "p": 18.05,
   "tags": [],
   "fetched": "2026-12-01",
-  "seen": "2026-12-02"
+  "seen": "2026-12-08"
  },
  "6408": {
   "name": "St. Louis Style Pork Ribs",
@@ -17505,7 +17505,7 @@
   "c": 37.19,
   "p": 3.53,
   "tags": [],
-  "fetched": "2026-11-08",
+  "fetched": "2026-12-08",
   "seen": "2026-12-08"
  },
  "2117": {
@@ -19136,7 +19136,7 @@
   "p": 4.08,
   "tags": [],
   "fetched": "2026-11-21",
-  "seen": "2026-12-06"
+  "seen": "2026-12-08"
  },
  "3690": {
   "name": "Roasted Vegetables",
@@ -20897,7 +20897,7 @@
   "p": 0.5,
   "tags": [],
   "fetched": "2026-11-16",
-  "seen": "2026-11-21"
+  "seen": "2026-12-08"
  },
  "1036": {
   "name": "Italian Sausage & Fig Focaccia Sandwich",
@@ -23892,8 +23892,8 @@
   "c": 5.28,
   "p": 10.0,
   "tags": [],
-  "fetched": "2026-10-26",
-  "seen": "2026-11-21"
+  "fetched": "2026-12-08",
+  "seen": "2026-12-08"
  },
  "1858": {
   "name": "Izmir Kofte (Turkish Lamb Meatball)",
@@ -24081,8 +24081,8 @@
   "c": 10.33,
   "p": 1.01,
   "tags": [],
-  "fetched": "2026-10-28",
-  "seen": "2026-10-28"
+  "fetched": "2026-12-08",
+  "seen": "2026-12-08"
  },
  "998": {
   "name": "Barbecue Shrimp",
@@ -25689,5 +25689,17 @@
   "tags": [],
   "fetched": "2026-12-07",
   "seen": "2026-12-07"
+ },
+ "10797": {
+  "name": "Create-Your-Own Omelet Bar",
+  "serving": "",
+  "cal": 0,
+  "f": 0,
+  "c": 0,
+  "p": 0,
+  "tags": [],
+  "nodata": true,
+  "fetched": "2026-12-08",
+  "seen": "2026-12-08"
  }
 }
