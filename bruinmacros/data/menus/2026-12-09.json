@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updated": "2026-12-09T11:25:16+00:00",
+ "updated": "2026-12-10T04:09:11+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -391,13 +391,13 @@
          "tags": []
         },
         {
-         "id": "261",
-         "name": "Chocolate Cinnamon Cream Cheese Coffee Cake",
-         "serving": "2.67oz",
-         "cal": 281.0,
-         "p": 3.52,
-         "c": 33.76,
-         "f": 14.82,
+         "id": "270",
+         "name": "Chocolate Muffin",
+         "serving": "1.59oz",
+         "cal": 170.0,
+         "p": 2.3,
+         "c": 20.89,
+         "f": 9.16,
          "tags": []
         }
        ]
@@ -497,33 +497,43 @@
        "name": "The Kitchen",
        "items": [
         {
-         "id": "2287",
-         "name": "Wisconsin Beer Brats",
-         "serving": "8.65oz",
-         "cal": 810.0,
-         "p": 29.17,
-         "c": 81.32,
-         "f": 40.37,
+         "id": "6188",
+         "name": "Beyond Chicken Tenders",
+         "serving": "4oz",
+         "cal": 303.0,
+         "p": 18.45,
+         "c": 18.45,
+         "f": 15.81,
          "tags": []
         },
         {
-         "id": "7775",
-         "name": "Meatless Bratwurst Sandwich",
-         "serving": "8.15oz",
-         "cal": 506.0,
-         "p": 10.94,
-         "c": 78.28,
-         "f": 16.09,
+         "id": "7343",
+         "name": "Country Fried Beef Steak",
+         "serving": "4oz",
+         "cal": 556.0,
+         "p": 16.67,
+         "c": 29.99,
+         "f": 15.33,
          "tags": []
         },
         {
-         "id": "2001",
-         "name": "House-Made Potato Chippers",
-         "serving": "0.83oz",
-         "cal": 45.0,
-         "p": 0.55,
-         "c": 5.23,
-         "f": 1.93,
+         "id": "8962",
+         "name": "Country-Style Gravy",
+         "serving": "2.1oz",
+         "cal": 41.0,
+         "p": 0,
+         "c": 5.43,
+         "f": 1.81,
+         "tags": []
+        },
+        {
+         "id": "2665",
+         "name": "Steak Cut Fries",
+         "serving": "3.02oz",
+         "cal": 200.0,
+         "p": 3.98,
+         "c": 31.81,
+         "f": 4.97,
          "tags": []
         }
        ]
@@ -806,6 +816,47 @@
          "c": 2.3,
          "f": 0.05,
          "tags": []
+        },
+        {
+         "id": "9349",
+         "name": "Sonoma Chicken Walnut Salad",
+         "serving": "3.28oz",
+         "cal": 247.0,
+         "p": 10.0,
+         "c": 5.28,
+         "f": 20.19,
+         "tags": []
+        },
+        {
+         "id": "133",
+         "name": "Golden Beet & Greens Salad w/ Blood Orange Mint Vinaigrette",
+         "serving": "2oz",
+         "cal": 40.0,
+         "p": 0.92,
+         "c": 6.67,
+         "f": 1.38,
+         "tags": []
+        },
+        {
+         "id": "10626",
+         "name": "Three-Bean Salad",
+         "serving": "160oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "9799",
+         "name": "Shrimp Aguachile Tostada Bar",
+         "serving": "4.2oz",
+         "cal": 106.0,
+         "p": 7.87,
+         "c": 8.4,
+         "f": 4.36,
+         "tags": []
         }
        ]
       },
@@ -833,16 +884,6 @@
          "tags": []
         },
         {
-         "id": "4041",
-         "name": "Pumpkin Pie",
-         "serving": "2.37oz",
-         "cal": 123.0,
-         "p": 2.8,
-         "c": 22.32,
-         "f": 2.7,
-         "tags": []
-        },
-        {
          "id": "255",
          "name": "Blondie w/ Walnuts",
          "serving": "1.6oz",
@@ -850,26 +891,6 @@
          "p": 2.18,
          "c": 24.31,
          "f": 9.64,
-         "tags": []
-        },
-        {
-         "id": "4923",
-         "name": "Pumpkin Mousse",
-         "serving": "3.68oz",
-         "cal": 271.0,
-         "p": 1.2,
-         "c": 25.54,
-         "f": 16.84,
-         "tags": []
-        },
-        {
-         "id": "229",
-         "name": "Deep Dish Blackout Cake",
-         "serving": "3.42oz",
-         "cal": 282.0,
-         "p": 4.9,
-         "c": 37.65,
-         "f": 18.21,
          "tags": []
         },
         {
@@ -893,6 +914,56 @@
          "f": 0,
          "tags": [],
          "nodata": true
+        },
+        {
+         "id": "1088",
+         "name": "Pecan Pie",
+         "serving": "4.5oz",
+         "cal": 508.0,
+         "p": 3.99,
+         "c": 65.74,
+         "f": 25.9,
+         "tags": []
+        },
+        {
+         "id": "3541",
+         "name": "Strawberry Mousse",
+         "serving": "1.34oz",
+         "cal": 133.0,
+         "p": 0.7,
+         "c": 5.56,
+         "f": 10.7,
+         "tags": []
+        },
+        {
+         "id": "4849",
+         "name": "Pumpkin Bake",
+         "serving": "5.2oz",
+         "cal": 327.0,
+         "p": 5.83,
+         "c": 41.29,
+         "f": 16.23,
+         "tags": []
+        },
+        {
+         "id": "238",
+         "name": "Mexican Wedding Cookie",
+         "serving": "1.51oz",
+         "cal": 240.0,
+         "p": 2.52,
+         "c": 18.92,
+         "f": 17.54,
+         "tags": []
+        },
+        {
+         "id": "3958",
+         "name": "Cranberry Crunch Bar",
+         "serving": "1.92oz",
+         "cal": 213.0,
+         "p": 2.8,
+         "c": 29.91,
+         "f": 9.39,
+         "tags": []
         }
        ]
       }
@@ -921,23 +992,23 @@
        "name": "The Front Burner",
        "items": [
         {
-         "id": "1761",
-         "name": "Honey BBQ Salmon",
-         "serving": "4.9oz",
-         "cal": 246.0,
-         "p": 15.16,
-         "c": 18.78,
-         "f": 11.92,
+         "id": "6166",
+         "name": "Midwest Pepper Steak",
+         "serving": "3.7oz",
+         "cal": 310.0,
+         "p": 8.21,
+         "c": 3.54,
+         "f": 28.34,
          "tags": []
         },
         {
-         "id": "6855",
-         "name": "Corn & Lima Bean Succotash",
-         "serving": "2.09oz",
-         "cal": 63.0,
-         "p": 2.21,
-         "c": 10.24,
-         "f": 1.41,
+         "id": "3272",
+         "name": "Steamed Rice",
+         "serving": "3oz",
+         "cal": 318.0,
+         "p": 6.37,
+         "c": 68.62,
+         "f": 0.87,
          "tags": []
         },
         {
@@ -1131,16 +1202,6 @@
          "tags": []
         },
         {
-         "id": "124",
-         "name": "Chicken Noodle Soup",
-         "serving": "6.01oz",
-         "cal": 178.0,
-         "p": 8.82,
-         "c": 27.04,
-         "f": 4.29,
-         "tags": []
-        },
-        {
          "id": "152",
          "name": "Creamy Tomato Basil Soup",
          "serving": "6.05oz",
@@ -1148,6 +1209,16 @@
          "p": 1.85,
          "c": 10.11,
          "f": 9.26,
+         "tags": []
+        },
+        {
+         "id": "1976",
+         "name": "Chicken Tortilla Soup",
+         "serving": "6.05oz",
+         "cal": 182.0,
+         "p": 9.5,
+         "c": 25.74,
+         "f": 4.85,
          "tags": []
         }
        ]
@@ -1237,16 +1308,6 @@
        "name": "Market Salads & Fruit",
        "items": [
         {
-         "id": "465",
-         "name": "Watermelon",
-         "serving": "1oz",
-         "cal": 9.0,
-         "p": 0.17,
-         "c": 2.13,
-         "f": 0.04,
-         "tags": []
-        },
-        {
          "id": "463",
          "name": "Cantaloupe",
          "serving": "1oz",
@@ -1265,6 +1326,47 @@
          "c": 3.7,
          "f": 0.03,
          "tags": []
+        },
+        {
+         "id": "9799",
+         "name": "Shrimp Aguachile Tostada Bar",
+         "serving": "4.2oz",
+         "cal": 106.0,
+         "p": 7.87,
+         "c": 8.4,
+         "f": 4.36,
+         "tags": []
+        },
+        {
+         "id": "133",
+         "name": "Golden Beet & Greens Salad w/ Blood Orange Mint Vinaigrette",
+         "serving": "2oz",
+         "cal": 40.0,
+         "p": 0.92,
+         "c": 6.67,
+         "f": 1.38,
+         "tags": []
+        },
+        {
+         "id": "2400",
+         "name": "Larchmont Chicken Salad",
+         "serving": "3oz",
+         "cal": 88.0,
+         "p": 6.11,
+         "c": 3.14,
+         "f": 5.73,
+         "tags": []
+        },
+        {
+         "id": "10626",
+         "name": "Three-Bean Salad",
+         "serving": "160oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
         }
        ]
       },
@@ -1292,16 +1394,6 @@
          "tags": []
         },
         {
-         "id": "4041",
-         "name": "Pumpkin Pie",
-         "serving": "2.37oz",
-         "cal": 123.0,
-         "p": 2.8,
-         "c": 22.32,
-         "f": 2.7,
-         "tags": []
-        },
-        {
          "id": "255",
          "name": "Blondie w/ Walnuts",
          "serving": "1.6oz",
@@ -1309,16 +1401,6 @@
          "p": 2.18,
          "c": 24.31,
          "f": 9.64,
-         "tags": []
-        },
-        {
-         "id": "4923",
-         "name": "Pumpkin Mousse",
-         "serving": "3.68oz",
-         "cal": 271.0,
-         "p": 1.2,
-         "c": 25.54,
-         "f": 16.84,
          "tags": []
         },
         {
@@ -1352,6 +1434,26 @@
          "f": 0,
          "tags": [],
          "nodata": true
+        },
+        {
+         "id": "1088",
+         "name": "Pecan Pie",
+         "serving": "4.5oz",
+         "cal": 508.0,
+         "p": 3.99,
+         "c": 65.74,
+         "f": 25.9,
+         "tags": []
+        },
+        {
+         "id": "3541",
+         "name": "Strawberry Mousse",
+         "serving": "1.34oz",
+         "cal": 133.0,
+         "p": 0.7,
+         "c": 5.56,
+         "f": 10.7,
+         "tags": []
         }
        ]
       }
@@ -1873,6 +1975,26 @@
          "c": 6.12,
          "f": 0.65,
          "tags": []
+        },
+        {
+         "id": "1976",
+         "name": "Chicken Tortilla Soup",
+         "serving": "6.05oz",
+         "cal": 182.0,
+         "p": 9.5,
+         "c": 25.74,
+         "f": 4.85,
+         "tags": []
+        },
+        {
+         "id": "152",
+         "name": "Creamy Tomato Basil Soup",
+         "serving": "6.05oz",
+         "cal": 133.0,
+         "p": 1.85,
+         "c": 10.11,
+         "f": 9.26,
+         "tags": []
         }
        ]
       },
@@ -1940,26 +2062,6 @@
          "tags": []
         },
         {
-         "id": "956",
-         "name": "Brown Calrose Rice",
-         "serving": "2.03oz",
-         "cal": 105.0,
-         "p": 2.16,
-         "c": 21.89,
-         "f": 0.77,
-         "tags": []
-        },
-        {
-         "id": "955",
-         "name": "Barley Pilaf",
-         "serving": "2.38oz",
-         "cal": 97.0,
-         "p": 2.57,
-         "c": 19.84,
-         "f": 1.06,
-         "tags": []
-        },
-        {
          "id": "2687",
          "name": "Roasted Yams",
          "serving": "2.68oz",
@@ -1970,13 +2072,33 @@
          "tags": []
         },
         {
-         "id": "985",
-         "name": "Sauteed Kale",
-         "serving": "2.33oz",
-         "cal": 239.0,
-         "p": 2.57,
-         "c": 5.96,
-         "f": 23.43,
+         "id": "908",
+         "name": "Brown Jasmine Rice",
+         "serving": "3.47oz",
+         "cal": 209.0,
+         "p": 4.28,
+         "c": 43.23,
+         "f": 1.82,
+         "tags": []
+        },
+        {
+         "id": "2428",
+         "name": "Roasted Parsnips, Carrots, & Onions",
+         "serving": "2.13oz",
+         "cal": 137.0,
+         "p": 0.61,
+         "c": 6.8,
+         "f": 12.04,
+         "tags": []
+        },
+        {
+         "id": "3787",
+         "name": "Mashed Cauliflower",
+         "serving": "2.1oz",
+         "cal": 31.0,
+         "p": 1.18,
+         "c": 4.54,
+         "f": 1.17,
          "tags": []
         }
        ]
@@ -2100,46 +2222,6 @@
        "name": "Sweet Bites",
        "items": [
         {
-         "id": "5427",
-         "name": "Multi-Grain Bread",
-         "serving": "1.48oz",
-         "cal": 97.0,
-         "p": 3.36,
-         "c": 18.72,
-         "f": 1.03,
-         "tags": []
-        },
-        {
-         "id": "1192",
-         "name": "Raisin Walnut Bread",
-         "serving": "1.75oz",
-         "cal": 86.0,
-         "p": 2.58,
-         "c": 18.57,
-         "f": 0.4,
-         "tags": []
-        },
-        {
-         "id": "176",
-         "name": "Whole Wheat Sourdough Bread",
-         "serving": "2.49oz",
-         "cal": 148.0,
-         "p": 5.03,
-         "c": 30.18,
-         "f": 0.8,
-         "tags": []
-        },
-        {
-         "id": "5607",
-         "name": "Olive Oil Mocha Quickbread",
-         "serving": "2.06oz",
-         "cal": 208.0,
-         "p": 3.0,
-         "c": 18.05,
-         "f": 13.97,
-         "tags": []
-        },
-        {
          "id": "3046",
          "name": "Banana Walnut Bread",
          "serving": "2.69oz",
@@ -2147,16 +2229,6 @@
          "p": 4.89,
          "c": 37.04,
          "f": 13.24,
-         "tags": []
-        },
-        {
-         "id": "3040",
-         "name": "Zucchini Chocolate Bar",
-         "serving": "2.82oz",
-         "cal": 195.0,
-         "p": 3.77,
-         "c": 37.02,
-         "f": 5.8,
          "tags": []
         },
         {
@@ -2170,16 +2242,6 @@
          "tags": []
         },
         {
-         "id": "888",
-         "name": "Cacao Butter",
-         "serving": "1.09oz",
-         "cal": 38.0,
-         "p": 0.97,
-         "c": 7.08,
-         "f": 0.69,
-         "tags": []
-        },
-        {
          "id": "2945",
          "name": "Peanut Butter",
          "serving": "1oz",
@@ -2190,16 +2252,6 @@
          "tags": []
         },
         {
-         "id": "3444",
-         "name": "Pear Fennel Butter",
-         "serving": "2.78oz",
-         "cal": 62.0,
-         "p": 0.49,
-         "c": 15.51,
-         "f": 0.12,
-         "tags": []
-        },
-        {
          "id": "3160",
          "name": "Plantain Butter",
          "serving": "1.19oz",
@@ -2207,6 +2259,66 @@
          "p": 0.37,
          "c": 12.79,
          "f": 0.93,
+         "tags": []
+        },
+        {
+         "id": "3402",
+         "name": "Pistachio Bread",
+         "serving": "2.31oz",
+         "cal": 251.0,
+         "p": 5.73,
+         "c": 26.55,
+         "f": 14.07,
+         "tags": []
+        },
+        {
+         "id": "1395",
+         "name": "Lemon Blueberry Bread",
+         "serving": "2.21oz",
+         "cal": 206.0,
+         "p": 2.87,
+         "c": 18.45,
+         "f": 13.56,
+         "tags": []
+        },
+        {
+         "id": "5473",
+         "name": "Sliced Raisin Bread",
+         "serving": "1.47oz",
+         "cal": 119.0,
+         "p": 2.68,
+         "c": 22.45,
+         "f": 2.19,
+         "tags": []
+        },
+        {
+         "id": "2917",
+         "name": "Pomegranate & Date Compote",
+         "serving": "1.36oz",
+         "cal": 52.0,
+         "p": 0.2,
+         "c": 13.56,
+         "f": 0.09,
+         "tags": []
+        },
+        {
+         "id": "2733",
+         "name": "Apple & Asian Pear Compote",
+         "serving": "1.34oz",
+         "cal": 25.0,
+         "p": 0.18,
+         "c": 5.53,
+         "f": 0.29,
+         "tags": []
+        },
+        {
+         "id": "2179",
+         "name": "Pineapple Compote",
+         "serving": "1.02oz",
+         "cal": 35.0,
+         "p": 0.13,
+         "c": 8.97,
+         "f": 0.03,
          "tags": []
         }
        ]
@@ -2621,16 +2733,6 @@
        "name": "Simply Grilled",
        "items": [
         {
-         "id": "2607",
-         "name": "Grilled Tri Tip Persian Style",
-         "serving": "1.57oz",
-         "cal": 69.0,
-         "p": 9.35,
-         "c": 0.08,
-         "f": 3.11,
-         "tags": []
-        },
-        {
          "id": "2274",
          "name": "Pan Roasted Mushrooms w/ Onions",
          "serving": "2.81oz",
@@ -2658,6 +2760,16 @@
          "p": 1.14,
          "c": 9.56,
          "f": 37.67,
+         "tags": []
+        },
+        {
+         "id": "5341",
+         "name": "Braised Lamb",
+         "serving": "2.31oz",
+         "cal": 76.0,
+         "p": 5.62,
+         "c": 3.64,
+         "f": 4.17,
          "tags": []
         }
        ]
@@ -2714,22 +2826,22 @@
          "c": 9.95,
          "f": 0.35,
          "tags": []
+        },
+        {
+         "id": "6438",
+         "name": "Oranges",
+         "serving": "5oz",
+         "cal": 67.0,
+         "p": 1.33,
+         "c": 16.64,
+         "f": 0.17,
+         "tags": []
         }
        ]
       },
       {
        "name": "Sweet Bites",
        "items": [
-        {
-         "id": "5427",
-         "name": "Multi-Grain Bread",
-         "serving": "1.48oz",
-         "cal": 97.0,
-         "p": 3.36,
-         "c": 18.72,
-         "f": 1.03,
-         "tags": []
-        },
         {
          "id": "1192",
          "name": "Raisin Walnut Bread",
@@ -2738,16 +2850,6 @@
          "p": 2.58,
          "c": 18.57,
          "f": 0.4,
-         "tags": []
-        },
-        {
-         "id": "176",
-         "name": "Whole Wheat Sourdough Bread",
-         "serving": "2.49oz",
-         "cal": 148.0,
-         "p": 5.03,
-         "c": 30.18,
-         "f": 0.8,
          "tags": []
         },
         {
@@ -2808,26 +2910,6 @@
          "p": 0.97,
          "c": 7.08,
          "f": 0.69,
-         "tags": []
-        },
-        {
-         "id": "2945",
-         "name": "Peanut Butter",
-         "serving": "1oz",
-         "cal": 91.0,
-         "p": 3.81,
-         "c": 6.0,
-         "f": 6.21,
-         "tags": []
-        },
-        {
-         "id": "3444",
-         "name": "Pear Fennel Butter",
-         "serving": "2.78oz",
-         "cal": 62.0,
-         "p": 0.49,
-         "c": 15.51,
-         "f": 0.12,
          "tags": []
         },
         {
@@ -3190,23 +3272,23 @@
          "tags": []
         },
         {
-         "id": "3586",
-         "name": "Pan Roasted Brussels Sprouts",
-         "serving": "1.45oz",
-         "cal": 28.0,
-         "p": 1.21,
-         "c": 3.89,
-         "f": 1.24,
+         "id": "6170",
+         "name": "Roasted Broccolini",
+         "serving": "4.02oz",
+         "cal": 26.0,
+         "p": 3.6,
+         "c": 3.25,
+         "f": 0.56,
          "tags": []
         },
         {
          "id": "1771",
          "name": "Dukkah Spiced Butternut Squash",
          "serving": "3.49oz",
-         "cal": 65.0,
-         "p": 1.63,
-         "c": 11.99,
-         "f": 2.03,
+         "cal": 66.0,
+         "p": 1.66,
+         "c": 12.03,
+         "f": 2.07,
          "tags": []
         },
         {
@@ -3345,7 +3427,7 @@
          "id": "1148",
          "name": "Chocolate & Caramel Cream Cake",
          "serving": "1.53oz",
-         "cal": 213.0,
+         "cal": 209.0,
          "p": 2.39,
          "c": 20.65,
          "f": 15.06,
@@ -3377,6 +3459,37 @@
       {
        "name": "Mezze",
        "items": [
+        {
+         "id": "5962",
+         "name": "Mezze Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "7974",
+         "name": "Rosemary Chicken",
+         "serving": "4.32oz",
+         "cal": 141.0,
+         "p": 22.37,
+         "c": 0.4,
+         "f": 4.86,
+         "tags": []
+        },
+        {
+         "id": "4492",
+         "name": "Barley Pilaf",
+         "serving": "4.31oz",
+         "cal": 178.0,
+         "p": 4.86,
+         "c": 37.72,
+         "f": 1.32,
+         "tags": []
+        },
         {
          "id": "5476",
          "name": "Focaccia",
@@ -3449,16 +3562,6 @@
          "tags": []
         },
         {
-         "id": "4416",
-         "name": "Baba Ghanoush",
-         "serving": "4.64oz",
-         "cal": 73.0,
-         "p": 2.1,
-         "c": 8.55,
-         "f": 4.05,
-         "tags": []
-        },
-        {
          "id": "6203",
          "name": "Muhammara (Spicy Roasted Pepper Dip)",
          "serving": "1.99oz",
@@ -3476,16 +3579,6 @@
          "p": 2.8,
          "c": 4.48,
          "f": 10.3,
-         "tags": []
-        },
-        {
-         "id": "2565",
-         "name": "Cauliflower Skordalia Spread",
-         "serving": "1.21oz",
-         "cal": 49.0,
-         "p": 1.5,
-         "c": 3.73,
-         "f": 3.33,
          "tags": []
         },
         {
@@ -3539,26 +3632,6 @@
          "tags": []
         },
         {
-         "id": "3043",
-         "name": "Zhug",
-         "serving": "1.08oz",
-         "cal": 1797.0,
-         "p": 0.48,
-         "c": 1.73,
-         "f": 198.1,
-         "tags": []
-        },
-        {
-         "id": "8142",
-         "name": "Garlic Lebneh",
-         "serving": "8.64oz",
-         "cal": 142.0,
-         "p": 23.13,
-         "c": 9.57,
-         "f": 0.88,
-         "tags": []
-        },
-        {
          "id": "1870",
          "name": "Htipiti Feta Spread",
          "serving": "1oz",
@@ -3569,36 +3642,6 @@
          "tags": []
         },
         {
-         "id": "3852",
-         "name": "Marinated Red Grape Tomatoes",
-         "serving": "4.7oz",
-         "cal": 307.0,
-         "p": 0.88,
-         "c": 4.34,
-         "f": 30.93,
-         "tags": []
-        },
-        {
-         "id": "6553",
-         "name": "Pitted Kalamata Olives",
-         "serving": "1oz",
-         "cal": 237.0,
-         "p": 0,
-         "c": 9.4,
-         "f": 28.2,
-         "tags": []
-        },
-        {
-         "id": "1267",
-         "name": "Pickled Vegetables",
-         "serving": "2.05oz",
-         "cal": 15.0,
-         "p": 0.31,
-         "c": 2.44,
-         "f": 0.06,
-         "tags": []
-        },
-        {
          "id": "9172",
          "name": "Dolma",
          "serving": "2.65oz",
@@ -3606,16 +3649,6 @@
          "p": 1.88,
          "c": 14.06,
          "f": 3.75,
-         "tags": []
-        },
-        {
-         "id": "7054",
-         "name": "Grated Parmesan Cheese",
-         "serving": "1oz",
-         "cal": 95.0,
-         "p": 9.4,
-         "c": 0,
-         "f": 4.7,
          "tags": []
         }
        ]
@@ -3846,13 +3879,13 @@
          "tags": []
         },
         {
-         "id": "8581",
-         "name": "Beef Barley Soup",
-         "serving": "4oz",
-         "cal": 49.0,
-         "p": 3.68,
-         "c": 6.24,
-         "f": 1.12,
+         "id": "8580",
+         "name": "Zatar Chicken & Yam Soup",
+         "serving": "5.95oz",
+         "cal": 66.0,
+         "p": 5.4,
+         "c": 7.57,
+         "f": 1.6,
          "tags": []
         },
         {
@@ -3915,7 +3948,7 @@
          "id": "1148",
          "name": "Chocolate & Caramel Cream Cake",
          "serving": "1.53oz",
-         "cal": 213.0,
+         "cal": 209.0,
          "p": 2.39,
          "c": 20.65,
          "f": 15.06,
@@ -3947,6 +3980,37 @@
       {
        "name": "Mezze",
        "items": [
+        {
+         "id": "5962",
+         "name": "Mezze Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "6167",
+         "name": "Seasoned Lentils",
+         "serving": "3.25oz",
+         "cal": 138.0,
+         "p": 9.49,
+         "c": 24.86,
+         "f": 0.53,
+         "tags": []
+        },
+        {
+         "id": "829",
+         "name": "Farro",
+         "serving": "3.22oz",
+         "cal": 134.0,
+         "p": 5.75,
+         "c": 27.67,
+         "f": 0.43,
+         "tags": []
+        },
         {
          "id": "5476",
          "name": "Focaccia",
@@ -4193,6 +4257,16 @@
       {
        "name": "Capri Pizza",
        "items": [
+        {
+         "id": "1887",
+         "name": "Seafood Marinara Pizza",
+         "serving": "4.52oz",
+         "cal": 291.0,
+         "p": 11.79,
+         "c": 26.73,
+         "f": 15.37,
+         "tags": []
+        },
         {
          "id": "1703",
          "name": "Cheese Pizza",
@@ -4614,16 +4688,6 @@
          "c": 9.33,
          "f": 14.45,
          "tags": []
-        },
-        {
-         "id": "9604",
-         "name": "Naan Bread",
-         "serving": "1.2oz",
-         "cal": 98.0,
-         "p": 3.23,
-         "c": 16.14,
-         "f": 2.42,
-         "tags": []
         }
        ]
       },
@@ -4844,185 +4908,6 @@
     {
      "name": "All Day",
      "stations": [
-      {
-       "name": "BREAKFAST SPECIALS",
-       "items": [
-        {
-         "id": "6321",
-         "name": "Build-Your-Own Breakfast Bowl",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "6323",
-         "name": "Build-Your-Own Breakfast Burrito",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "3746",
-         "name": "Bruin Waffle Plate",
-         "serving": "8.58oz",
-         "cal": 476.0,
-         "p": 28.27,
-         "c": 62.62,
-         "f": 39.16,
-         "tags": []
-        },
-        {
-         "id": "6938",
-         "name": "Parfait Fresh Berry",
-         "serving": "10oz",
-         "cal": 138.0,
-         "p": 13.06,
-         "c": 20.83,
-         "f": 1.11,
-         "tags": []
-        },
-        {
-         "id": "6807",
-         "name": "Parfait Oatmeal Blueberry & Apple",
-         "serving": "11.5oz",
-         "cal": 455.0,
-         "p": 14.7,
-         "c": 75.67,
-         "f": 11.83,
-         "tags": []
-        },
-        {
-         "id": "466",
-         "name": "Fresh Fruit Cup",
-         "serving": "14oz",
-         "cal": 167.0,
-         "p": 2.58,
-         "c": 42.54,
-         "f": 0.6,
-         "tags": []
-        },
-        {
-         "id": "6620",
-         "name": "Steel Cut Oatmeal",
-         "serving": "7.8oz",
-         "cal": 236.0,
-         "p": 6.92,
-         "c": 44.33,
-         "f": 3.47,
-         "tags": []
-        },
-        {
-         "id": "7204",
-         "name": "Oatmeal",
-         "serving": "",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        },
-        {
-         "id": "5889",
-         "name": "General Mills Cereal",
-         "serving": "16oz",
-         "cal": 199.0,
-         "p": 3.54,
-         "c": 48.16,
-         "f": 1.09,
-         "tags": []
-        },
-        {
-         "id": "7398",
-         "name": "Rice Chex Cereal",
-         "serving": "1oz",
-         "cal": 114.0,
-         "p": 2.12,
-         "c": 24.68,
-         "f": 0.71,
-         "tags": []
-        },
-        {
-         "id": "7392",
-         "name": "Multi Grain Cheerios",
-         "serving": "2oz",
-         "cal": 210.0,
-         "p": 4.7,
-         "c": 46.07,
-         "f": 2.31,
-         "tags": []
-        },
-        {
-         "id": "7037",
-         "name": "Cheerios Cereal",
-         "serving": "1.5oz",
-         "cal": 153.0,
-         "p": 5.44,
-         "c": 31.53,
-         "f": 2.72,
-         "tags": []
-        },
-        {
-         "id": "7159",
-         "name": "Honey Nut Cheerios Cereal",
-         "serving": "1.5oz",
-         "cal": 161.0,
-         "p": 3.44,
-         "c": 34.38,
-         "f": 2.29,
-         "tags": []
-        },
-        {
-         "id": "7393",
-         "name": "Lucky Charms Cereal",
-         "serving": "1oz",
-         "cal": 108.0,
-         "p": 2.16,
-         "c": 22.81,
-         "f": 1.42,
-         "tags": []
-        },
-        {
-         "id": "7160",
-         "name": "Cinnamon Toast Crunch Cereal",
-         "serving": "1.5oz",
-         "cal": 187.0,
-         "p": 2.07,
-         "c": 34.13,
-         "f": 4.14,
-         "tags": []
-        },
-        {
-         "id": "7394",
-         "name": "Cocoa Puffs",
-         "serving": "1oz",
-         "cal": 109.0,
-         "p": 1.58,
-         "c": 23.6,
-         "f": 1.47,
-         "tags": []
-        },
-        {
-         "id": "7395",
-         "name": "Trix Cereal",
-         "serving": "1oz",
-         "cal": 0,
-         "p": 0,
-         "c": 0,
-         "f": 0,
-         "tags": [],
-         "nodata": true
-        }
-       ]
-      },
       {
        "name": "DAILY SPECIALS",
        "items": [
