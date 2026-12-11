@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated": "2026-12-10T14:30:51+00:00",
+ "updated": "2026-12-11T06:36:15+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -1850,16 +1850,6 @@
        "name": "Freshly Bowled",
        "items": [
         {
-         "id": "910",
-         "name": "Lamb Meatball w/ Spaghetti Squash & Zaatar Pesto",
-         "serving": "3.93oz",
-         "cal": 159.0,
-         "p": 7.07,
-         "c": 6.79,
-         "f": 11.68,
-         "tags": []
-        },
-        {
          "id": "911",
          "name": "Sesame Tofu, Volcano Rice & Mixed Cabbage Bowl",
          "serving": "3.71oz",
@@ -1868,6 +1858,17 @@
          "c": 26.49,
          "f": 16.97,
          "tags": []
+        },
+        {
+         "id": "5951",
+         "name": "Freshly Bowled Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
         }
        ]
       },
@@ -1997,16 +1998,6 @@
          "p": 7.67,
          "c": 1.26,
          "f": 2.01,
-         "tags": []
-        },
-        {
-         "id": "3508",
-         "name": "Thai Tofu Stacker",
-         "serving": "2.1oz",
-         "cal": 78.0,
-         "p": 3.64,
-         "c": 10.03,
-         "f": 2.56,
          "tags": []
         },
         {
