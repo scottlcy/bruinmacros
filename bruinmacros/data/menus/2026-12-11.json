@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated": "2026-12-11T06:36:15+00:00",
+ "updated": "2026-12-11T15:08:55+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -1355,16 +1355,6 @@
        "name": "Harvest",
        "items": [
         {
-         "id": "3511",
-         "name": "Chicken, Mushroom, Barley, & Swiss Chard Hash w/ Avocado",
-         "serving": "4.42oz",
-         "cal": 478.0,
-         "p": 8.54,
-         "c": 14.9,
-         "f": 43.07,
-         "tags": []
-        },
-        {
          "id": "506",
          "name": "Scrambled Eggs",
          "serving": "3.29oz",
@@ -1413,6 +1403,17 @@
          "c": 1.89,
          "f": 7.86,
          "tags": []
+        },
+        {
+         "id": "5957",
+         "name": "Harvest Special",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
         }
        ]
       },
@@ -1430,16 +1431,6 @@
          "tags": []
         },
         {
-         "id": "888",
-         "name": "Cacao Butter",
-         "serving": "1.09oz",
-         "cal": 38.0,
-         "p": 0.97,
-         "c": 7.08,
-         "f": 0.69,
-         "tags": []
-        },
-        {
          "id": "3004",
          "name": "Waffle",
          "serving": "1.25oz",
@@ -1447,6 +1438,16 @@
          "p": 1.49,
          "c": 12.43,
          "f": 1.49,
+         "tags": []
+        },
+        {
+         "id": "2836",
+         "name": "Tangerine Marmalade",
+         "serving": "1.26oz",
+         "cal": 25.0,
+         "p": 0.36,
+         "c": 6.19,
+         "f": 0.14,
          "tags": []
         }
        ]
@@ -1565,26 +1566,6 @@
          "tags": []
         },
         {
-         "id": "1192",
-         "name": "Raisin Walnut Bread",
-         "serving": "1.75oz",
-         "cal": 86.0,
-         "p": 2.58,
-         "c": 18.57,
-         "f": 0.4,
-         "tags": []
-        },
-        {
-         "id": "176",
-         "name": "Whole Wheat Sourdough Bread",
-         "serving": "2.49oz",
-         "cal": 148.0,
-         "p": 5.03,
-         "c": 30.18,
-         "f": 0.8,
-         "tags": []
-        },
-        {
          "id": "1392",
          "name": "Lemon Poppy Bread",
          "serving": "2.05oz",
@@ -1605,26 +1586,6 @@
          "tags": []
         },
         {
-         "id": "2256",
-         "name": "Almond Butter",
-         "serving": "1.08oz",
-         "cal": 195.0,
-         "p": 5.48,
-         "c": 5.49,
-         "f": 17.92,
-         "tags": []
-        },
-        {
-         "id": "888",
-         "name": "Cacao Butter",
-         "serving": "1.09oz",
-         "cal": 38.0,
-         "p": 0.97,
-         "c": 7.08,
-         "f": 0.69,
-         "tags": []
-        },
-        {
          "id": "2945",
          "name": "Peanut Butter",
          "serving": "1oz",
@@ -1635,13 +1596,43 @@
          "tags": []
         },
         {
-         "id": "3464",
-         "name": "Kumquat Compote",
+         "id": "5529",
+         "name": "Peach Ginger Quickbread",
+         "serving": "2.79oz",
+         "cal": 250.0,
+         "p": 2.47,
+         "c": 38.52,
+         "f": 10.01,
+         "tags": []
+        },
+        {
+         "id": "5607",
+         "name": "Olive Oil Mocha Quickbread",
+         "serving": "2.06oz",
+         "cal": 208.0,
+         "p": 3.0,
+         "c": 18.05,
+         "f": 13.97,
+         "tags": []
+        },
+        {
+         "id": "3855",
+         "name": "Mango Blueberry Compote",
          "serving": "1.27oz",
-         "cal": 44.0,
-         "p": 0.41,
-         "c": 11.04,
-         "f": 0.14,
+         "cal": 32.0,
+         "p": 0.26,
+         "c": 7.97,
+         "f": 0.12,
+         "tags": []
+        },
+        {
+         "id": "2179",
+         "name": "Pineapple Compote",
+         "serving": "1.02oz",
+         "cal": 35.0,
+         "p": 0.13,
+         "c": 8.97,
+         "f": 0.03,
          "tags": []
         }
        ]
@@ -1715,13 +1706,13 @@
        "name": "Beverage Special",
        "items": [
         {
-         "id": "3386",
-         "name": "Passion Fruit & Orange Water",
-         "serving": "10.42oz",
-         "cal": 14.0,
-         "p": 0.27,
-         "c": 3.1,
-         "f": 0,
+         "id": "3163",
+         "name": "Pineapple Water",
+         "serving": "11.01oz",
+         "cal": 9.0,
+         "p": 0.09,
+         "c": 2.15,
+         "f": 0.03,
          "tags": []
         }
        ]
