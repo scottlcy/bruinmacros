@@ -1,0 +1,1160 @@
+{
+ "date": "2026-12-13",
+ "updated": "2026-12-12T14:49:49+00:00",
+ "source": "https://dining.ucla.edu",
+ "locations": [
+  {
+   "name": "The Study at Hedrick",
+   "url": "https://dining.ucla.edu/the-study-at-hedrick/",
+   "meals": [
+    {
+     "name": "All Day",
+     "stations": [
+      {
+       "name": "DAILY SPECIALS",
+       "items": [
+        {
+         "id": "10737",
+         "name": "Pumpkin Spice Waffle w/ Spiced Whip",
+         "serving": "8.62oz",
+         "cal": 720.0,
+         "p": 12.26,
+         "c": 73.68,
+         "f": 41.63,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Craft-Your-Own Breakfast Skillet",
+       "items": [
+        {
+         "id": "3891",
+         "name": "Craft Your Own Breakfast Skillet",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "Tartines",
+       "items": [
+        {
+         "id": "768",
+         "name": "Croque Monsieur",
+         "serving": "12.81oz",
+         "cal": 705.0,
+         "p": 35.18,
+         "c": 72.22,
+         "f": 30.97,
+         "tags": []
+        },
+        {
+         "id": "767",
+         "name": "Croque Madame",
+         "serving": "13.85oz",
+         "cal": 750.0,
+         "p": 39.29,
+         "c": 68.1,
+         "f": 35.64,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Crêpes",
+       "items": [
+        {
+         "id": "765",
+         "name": "Chocolate-Hazelnut & Seasonal Fresh Fruit Crepe",
+         "serving": "7.93oz",
+         "cal": 351.0,
+         "p": 8.83,
+         "c": 55.37,
+         "f": 10.58,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Waffles",
+       "items": [
+        {
+         "id": "773",
+         "name": "Whipped Cream & Seasonal Fresh Fruit Belgian Waffle",
+         "serving": "7.24oz",
+         "cal": 866.0,
+         "p": 15.12,
+         "c": 96.75,
+         "f": 43.87,
+         "tags": []
+        },
+        {
+         "id": "771",
+         "name": "Chocolate-Hazelnut & Seasonal Fresh Fruit Belgian Waffle",
+         "serving": "7.62oz",
+         "cal": 948.0,
+         "p": 17.47,
+         "c": 118.29,
+         "f": 44.91,
+         "tags": []
+        },
+        {
+         "id": "8470",
+         "name": "Waffle with Caramel & Seasonal Fresh Fruit",
+         "serving": "7.14oz",
+         "cal": 839.0,
+         "p": 14.89,
+         "c": 112.9,
+         "f": 34.88,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Bagel & Croissant Bar",
+       "items": [
+        {
+         "id": "3897",
+         "name": "Craft Your Own Breakfast Sandwich",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "6581",
+         "name": "Create Your Own Breakfast Croissant",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "Coffee & Tea",
+       "items": [
+        {
+         "id": "775",
+         "name": "Brewed Tea",
+         "serving": "16.16oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "481",
+         "name": "Hot Chocolate",
+         "serving": "15.21oz",
+         "cal": 379.0,
+         "p": 16.64,
+         "c": 71.61,
+         "f": 2.85,
+         "tags": []
+        },
+        {
+         "id": "469",
+         "name": "Brewed Coffee",
+         "serving": "17.38oz",
+         "cal": 70.0,
+         "p": 2.36,
+         "c": 14.73,
+         "f": 0.1,
+         "tags": []
+        },
+        {
+         "id": "2922",
+         "name": "Espresso Decaf",
+         "serving": "2.25oz",
+         "cal": 17.0,
+         "p": 0.56,
+         "c": 3.66,
+         "f": 0.01,
+         "tags": []
+        },
+        {
+         "id": "776",
+         "name": "Iced Brewed Coffee",
+         "serving": "16oz",
+         "cal": 107.0,
+         "p": 7.07,
+         "c": 21.27,
+         "f": 0,
+         "tags": []
+        },
+        {
+         "id": "777",
+         "name": "Nitro Cold Coffee",
+         "serving": "16oz",
+         "cal": 214.0,
+         "p": 14.19,
+         "c": 42.54,
+         "f": 0,
+         "tags": []
+        },
+        {
+         "id": "477",
+         "name": "Chai Tea Latte",
+         "serving": "15.24oz",
+         "cal": 307.0,
+         "p": 0.95,
+         "c": 60.94,
+         "f": 0.04,
+         "tags": []
+        },
+        {
+         "id": "9205",
+         "name": "Horchata Latte",
+         "serving": "14.5oz",
+         "cal": 480.0,
+         "p": 5.1,
+         "c": 43.94,
+         "f": 28.65,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Espresso / Nitro",
+       "items": [
+        {
+         "id": "468",
+         "name": "Americano",
+         "serving": "16.48oz",
+         "cal": 1.0,
+         "p": 0,
+         "c": 0.14,
+         "f": 0,
+         "tags": []
+        },
+        {
+         "id": "474",
+         "name": "Cappuccino",
+         "serving": "8.64oz",
+         "cal": 61.0,
+         "p": 3.89,
+         "c": 5.83,
+         "f": 2.35,
+         "tags": []
+        },
+        {
+         "id": "471",
+         "name": "Café Latte",
+         "serving": "16.48oz",
+         "cal": 117.0,
+         "p": 11.49,
+         "c": 17.05,
+         "f": 0.28,
+         "tags": []
+        },
+        {
+         "id": "475",
+         "name": "Caramel Latte",
+         "serving": "15.72oz",
+         "cal": 500.0,
+         "p": 7.66,
+         "c": 94.65,
+         "f": 3.52,
+         "tags": []
+        },
+        {
+         "id": "467",
+         "name": "Espresso",
+         "serving": "2.25oz",
+         "cal": 1.0,
+         "p": 0.01,
+         "c": 0.08,
+         "f": 0.01,
+         "tags": []
+        },
+        {
+         "id": "483",
+         "name": "Mocha Latte",
+         "serving": "15.73oz",
+         "cal": 342.0,
+         "p": 12.84,
+         "c": 66.2,
+         "f": 2.76,
+         "tags": []
+        },
+        {
+         "id": "484",
+         "name": "Vanilla Latte",
+         "serving": "15.73oz",
+         "cal": 378.0,
+         "p": 8.6,
+         "c": 70.79,
+         "f": 0.22,
+         "tags": []
+        },
+        {
+         "id": "485",
+         "name": "White Chocolate Latte",
+         "serving": "14.13oz",
+         "cal": 307.0,
+         "p": 13.46,
+         "c": 65.84,
+         "f": 0.2,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "CAKES & TARTS",
+       "items": [
+        {
+         "id": "5429",
+         "name": "Oatmeal Raisin Cookie",
+         "serving": "4.14oz",
+         "cal": 470.0,
+         "p": 7.82,
+         "c": 70.97,
+         "f": 18.01,
+         "tags": []
+        },
+        {
+         "id": "5428",
+         "name": "Chocolate Chip Cookie",
+         "serving": "4oz",
+         "cal": 483.0,
+         "p": 7.27,
+         "c": 46.82,
+         "f": 23.08,
+         "tags": []
+        },
+        {
+         "id": "10137",
+         "name": "S'mores Tart",
+         "serving": "3.62oz",
+         "cal": 364.0,
+         "p": 4.81,
+         "c": 44.8,
+         "f": 23.51,
+         "tags": []
+        },
+        {
+         "id": "821",
+         "name": "Fudgy Brownie",
+         "serving": "1.83oz",
+         "cal": 196.0,
+         "p": 2.79,
+         "c": 22.32,
+         "f": 10.91,
+         "tags": []
+        },
+        {
+         "id": "2667",
+         "name": "Red Velvet Cake",
+         "serving": "6.06oz",
+         "cal": 898.0,
+         "p": 9.55,
+         "c": 84.65,
+         "f": 55.87,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "PASTRIES & VERRINES",
+       "items": [
+        {
+         "id": "500",
+         "name": "Chocolate Croissant",
+         "serving": "2.89oz",
+         "cal": 344.0,
+         "p": 7.92,
+         "c": 36.94,
+         "f": 18.47,
+         "tags": []
+        },
+        {
+         "id": "7605",
+         "name": "Croissant",
+         "serving": "2.99oz",
+         "cal": 262.0,
+         "p": 6.97,
+         "c": 43.51,
+         "f": 6.5,
+         "tags": []
+        },
+        {
+         "id": "6472",
+         "name": "Everything Bagels",
+         "serving": "1.33oz",
+         "cal": 111.0,
+         "p": 3.98,
+         "c": 21.23,
+         "f": 1.11,
+         "tags": []
+        },
+        {
+         "id": "5422",
+         "name": "Banana Walnut Muffin",
+         "serving": "7.35oz",
+         "cal": 817.0,
+         "p": 14.58,
+         "c": 60.99,
+         "f": 57.68,
+         "tags": []
+        },
+        {
+         "id": "5421",
+         "name": "Blueberry Muffin",
+         "serving": "7.2oz",
+         "cal": 698.0,
+         "p": 9.63,
+         "c": 60.57,
+         "f": 45.82,
+         "tags": []
+        },
+        {
+         "id": "4136",
+         "name": "Lemon Muffin",
+         "serving": "7.03oz",
+         "cal": 724.0,
+         "p": 10.44,
+         "c": 61.15,
+         "f": 48.15,
+         "tags": []
+        },
+        {
+         "id": "2667",
+         "name": "Red Velvet Cake",
+         "serving": "6.06oz",
+         "cal": 898.0,
+         "p": 9.55,
+         "c": 84.65,
+         "f": 55.87,
+         "tags": []
+        },
+        {
+         "id": "10347",
+         "name": "Maple Pecan Danish",
+         "serving": "3.3oz",
+         "cal": 433.0,
+         "p": 4.8,
+         "c": 40.76,
+         "f": 27.57,
+         "tags": []
+        },
+        {
+         "id": "10289",
+         "name": "Praline Eclair",
+         "serving": "3.26oz",
+         "cal": 196.0,
+         "p": 2.33,
+         "c": 18.95,
+         "f": 17.17,
+         "tags": []
+        },
+        {
+         "id": "487",
+         "name": "Apple Turnover",
+         "serving": "4oz",
+         "cal": 292.0,
+         "p": 5.01,
+         "c": 37.09,
+         "f": 14.04,
+         "tags": []
+        },
+        {
+         "id": "10153",
+         "name": "Peach Cobbler",
+         "serving": "7.08oz",
+         "cal": 260.0,
+         "p": 3.21,
+         "c": 58.05,
+         "f": 9.23,
+         "tags": []
+        },
+        {
+         "id": "10121",
+         "name": "Pumpkin Chia Pudding w/ Cloud Cream",
+         "serving": "6.22oz",
+         "cal": 238.0,
+         "p": 2.24,
+         "c": 25.99,
+         "f": 14.34,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Handcraft Beverages",
+       "items": [
+        {
+         "id": "8473",
+         "name": "Strawberry Hibiscus Lemonade",
+         "serving": "20oz",
+         "cal": 312.0,
+         "p": 1.47,
+         "c": 81.58,
+         "f": 0.62,
+         "tags": []
+        },
+        {
+         "id": "8475",
+         "name": "Mango Mint",
+         "serving": "18.29oz",
+         "cal": 350.0,
+         "p": 3.21,
+         "c": 89.68,
+         "f": 0.98,
+         "tags": []
+        },
+        {
+         "id": "9628",
+         "name": "Vitamin C Booster",
+         "serving": "6.09oz",
+         "cal": 76.0,
+         "p": 1.19,
+         "c": 19.13,
+         "f": 0.31,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Kombucha on Tap",
+       "items": [
+        {
+         "id": "727",
+         "name": "Pink Lady Apple Kombucha",
+         "serving": "16.68oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "728",
+         "name": "Pomegranate Kombucha",
+         "serving": "16oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "6019",
+         "name": "Passion Fruit Tangerine Kombucha",
+         "serving": "16oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "BUILD AND GO BREAKFAST YOGURT",
+       "items": [
+        {
+         "id": "8840",
+         "name": "BUILD AND GO BREAKFAST YOGURT",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "BUILD AND GO FROZEN YOGURT",
+       "items": [
+        {
+         "id": "8832",
+         "name": "Build and Go Frozen Yogurt",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "CRAFT-YOUR-OWN",
+       "items": [
+        {
+         "id": "3742",
+         "name": "Craft Your Own Salad",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "3825",
+         "name": "Craft Your Own Pizza",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "3689",
+         "name": "Create Your Own Sandwich",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "Fries",
+       "items": [
+        {
+         "id": "763",
+         "name": "Swiss Fondue Frites",
+         "serving": "13.15oz",
+         "cal": 690.0,
+         "p": 12.0,
+         "c": 76.03,
+         "f": 34.47,
+         "tags": []
+        },
+        {
+         "id": "764",
+         "name": "Fondue Frites w/ Rasher",
+         "serving": "18.44oz",
+         "cal": 1015.0,
+         "p": 23.21,
+         "c": 83.16,
+         "f": 61.99,
+         "tags": []
+        },
+        {
+         "id": "8573",
+         "name": "Beef Chili Fondue Fries",
+         "serving": "16.1oz",
+         "cal": 865.0,
+         "p": 21.63,
+         "c": 74.79,
+         "f": 49.92,
+         "tags": []
+        },
+        {
+         "id": "8951",
+         "name": "Fish & Chips",
+         "serving": "16oz",
+         "cal": 1134.0,
+         "p": 24.99,
+         "c": 73.56,
+         "f": 81.4,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Plates",
+       "items": [
+        {
+         "id": "740",
+         "name": "Bavarian Pretzel and Sausage Platter",
+         "serving": "13.68oz",
+         "cal": 1329.0,
+         "p": 33.57,
+         "c": 84.83,
+         "f": 89.64,
+         "tags": []
+        },
+        {
+         "id": "10027",
+         "name": "Pastrami French Dip Sandwich",
+         "serving": "12.68oz",
+         "cal": 776.0,
+         "p": 21.74,
+         "c": 99.16,
+         "f": 30.55,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Soup Salad Combo",
+       "items": [
+        {
+         "id": "116",
+         "name": "Broccoli Cheddar Soup",
+         "serving": "6oz",
+         "cal": 385.0,
+         "p": 8.57,
+         "c": 11.03,
+         "f": 31.72,
+         "tags": []
+        },
+        {
+         "id": "124",
+         "name": "Chicken Noodle Soup",
+         "serving": "6.01oz",
+         "cal": 178.0,
+         "p": 8.82,
+         "c": 27.04,
+         "f": 4.29,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Market Entrées",
+       "items": [
+        {
+         "id": "719",
+         "name": "Fresh Fruit Cup",
+         "serving": "11oz",
+         "cal": 139.0,
+         "p": 2.18,
+         "c": 34.88,
+         "f": 0.62,
+         "tags": []
+        },
+        {
+         "id": "722",
+         "name": "Vegan Muesli",
+         "serving": "12.72oz",
+         "cal": 730.0,
+         "p": 10.2,
+         "c": 94.99,
+         "f": 36.23,
+         "tags": []
+        },
+        {
+         "id": "704",
+         "name": "Bircher Muesli w/ Nuts",
+         "serving": "8.86oz",
+         "cal": 543.0,
+         "p": 20.34,
+         "c": 87.51,
+         "f": 14.66,
+         "tags": []
+        },
+        {
+         "id": "720",
+         "name": "Spiced Apple Caramel Parfait",
+         "serving": "15.12oz",
+         "cal": 867.0,
+         "p": 21.6,
+         "c": 140.85,
+         "f": 24.68,
+         "tags": []
+        },
+        {
+         "id": "705",
+         "name": "Blueberry Strudel Parfait",
+         "serving": "12.08oz",
+         "cal": 463.0,
+         "p": 21.71,
+         "c": 61.97,
+         "f": 14.93,
+         "tags": []
+        },
+        {
+         "id": "716",
+         "name": "Cheese & Cracker Protein Box",
+         "serving": "11.6oz",
+         "cal": 831.0,
+         "p": 30.58,
+         "c": 70.76,
+         "f": 49.65,
+         "tags": []
+        },
+        {
+         "id": "799",
+         "name": "Apple & Peanut Butter Box",
+         "serving": "9.66oz",
+         "cal": 480.0,
+         "p": 14.24,
+         "c": 36.36,
+         "f": 32.12,
+         "tags": []
+        },
+        {
+         "id": "10051",
+         "name": "Chia Pudding Parfait",
+         "serving": "14.13oz",
+         "cal": 717.0,
+         "p": 5.65,
+         "c": 56.91,
+         "f": 52.15,
+         "tags": []
+        },
+        {
+         "id": "10025",
+         "name": "Prosciutto, Melon & Burrata",
+         "serving": "12.53oz",
+         "cal": 398.0,
+         "p": 19.92,
+         "c": 29.33,
+         "f": 23.44,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Market Sandwiches",
+       "items": [
+        {
+         "id": "686",
+         "name": "Peanut Butter & Strawberry Preserves Sandwich",
+         "serving": "6oz",
+         "cal": 493.0,
+         "p": 11.44,
+         "c": 56.17,
+         "f": 25.4,
+         "tags": []
+        },
+        {
+         "id": "708",
+         "name": "Caprese Sandwich",
+         "serving": "14.14oz",
+         "cal": 852.0,
+         "p": 35.95,
+         "c": 107.09,
+         "f": 30.02,
+         "tags": []
+        },
+        {
+         "id": "684",
+         "name": "Egg Salad Sandwich",
+         "serving": "12oz",
+         "cal": 523.0,
+         "p": 19.39,
+         "c": 48.36,
+         "f": 27.72,
+         "tags": []
+        },
+        {
+         "id": "680",
+         "name": "Chicken Salad Sandwich",
+         "serving": "11oz",
+         "cal": 478.0,
+         "p": 24.06,
+         "c": 50.81,
+         "f": 18.33,
+         "tags": []
+        },
+        {
+         "id": "709",
+         "name": "Chipotle Turkey Club Sandwich",
+         "serving": "15.46oz",
+         "cal": 1256.0,
+         "p": 48.99,
+         "c": 107.32,
+         "f": 69.24,
+         "tags": []
+        },
+        {
+         "id": "689",
+         "name": "Ultimate BLT Sandwich",
+         "serving": "11.75oz",
+         "cal": 1027.0,
+         "p": 53.45,
+         "c": 59.21,
+         "f": 62.84,
+         "tags": []
+        },
+        {
+         "id": "1012",
+         "name": "The Study Sandwich",
+         "serving": "13.48oz",
+         "cal": 791.0,
+         "p": 44.51,
+         "c": 101.56,
+         "f": 22.09,
+         "tags": []
+        },
+        {
+         "id": "930",
+         "name": "Tuna Salad Croissant Sandwich",
+         "serving": "11.95oz",
+         "cal": 679.0,
+         "p": 45.86,
+         "c": 51.38,
+         "f": 30.52,
+         "tags": []
+        },
+        {
+         "id": "1011",
+         "name": "Ham & Swiss Croissant Sandwich",
+         "serving": "8.91oz",
+         "cal": 647.0,
+         "p": 25.88,
+         "c": 46.41,
+         "f": 40.8,
+         "tags": []
+        },
+        {
+         "id": "8295",
+         "name": "Pesto Turkey Bacon Wrap",
+         "serving": "11.52oz",
+         "cal": 755.0,
+         "p": 29.91,
+         "c": 46.72,
+         "f": 51.0,
+         "tags": []
+        },
+        {
+         "id": "8296",
+         "name": "Vegan Chicken Caesar Wrap",
+         "serving": "11.18oz",
+         "cal": 753.0,
+         "p": 26.26,
+         "c": 68.14,
+         "f": 43.18,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Market Salads",
+       "items": [
+        {
+         "id": "2579",
+         "name": "Chicken Caesar Salad",
+         "serving": "11oz",
+         "cal": 1023.0,
+         "p": 40.61,
+         "c": 10.69,
+         "f": 88.96,
+         "tags": []
+        },
+        {
+         "id": "1528",
+         "name": "Tarragon Chicken Salad",
+         "serving": "9.51oz",
+         "cal": 416.0,
+         "p": 25.82,
+         "c": 28.89,
+         "f": 21.37,
+         "tags": []
+        },
+        {
+         "id": "702",
+         "name": "Louie Shrimp & Avocado Salad",
+         "serving": "14.72oz",
+         "cal": 757.0,
+         "p": 26.24,
+         "c": 32.29,
+         "f": 60.41,
+         "tags": []
+        },
+        {
+         "id": "2567",
+         "name": "Cucumber Dill & Salmon Salad",
+         "serving": "16oz",
+         "cal": 680.0,
+         "p": 29.3,
+         "c": 15.06,
+         "f": 53.6,
+         "tags": []
+        },
+        {
+         "id": "692",
+         "name": "Tuna Salad",
+         "serving": "8.21oz",
+         "cal": 424.0,
+         "p": 39.52,
+         "c": 7.26,
+         "f": 24.59,
+         "tags": []
+        },
+        {
+         "id": "8471",
+         "name": "Vegan Chicken Caesar Salad",
+         "serving": "13.07oz",
+         "cal": 561.0,
+         "p": 19.04,
+         "c": 22.74,
+         "f": 39.04,
+         "tags": []
+        },
+        {
+         "id": "711",
+         "name": "Pepper Steak Salad",
+         "serving": "12.8oz",
+         "cal": 824.0,
+         "p": 51.26,
+         "c": 28.99,
+         "f": 56.27,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Sides",
+       "items": [
+        {
+         "id": "6557",
+         "name": "Sea Salt Kettle Chips",
+         "serving": "1.52oz",
+         "cal": 231.0,
+         "p": 3.0,
+         "c": 25.0,
+         "f": 13.0,
+         "tags": []
+        },
+        {
+         "id": "6558",
+         "name": "BBQ Kettle Chips",
+         "serving": "1.5oz",
+         "cal": 213.0,
+         "p": 3.03,
+         "c": 25.74,
+         "f": 12.11,
+         "tags": []
+        },
+        {
+         "id": "6563",
+         "name": "Smartfood White Cheddar Popcorn",
+         "serving": "1.5oz",
+         "cal": 243.0,
+         "p": 4.54,
+         "c": 22.71,
+         "f": 15.14,
+         "tags": []
+        },
+        {
+         "id": "6434",
+         "name": "Apple",
+         "serving": "5oz",
+         "cal": 74.0,
+         "p": 0.37,
+         "c": 19.55,
+         "f": 0.24,
+         "tags": []
+        },
+        {
+         "id": "6437",
+         "name": "Banana",
+         "serving": "5oz",
+         "cal": 126.0,
+         "p": 1.54,
+         "c": 32.34,
+         "f": 0.47,
+         "tags": []
+        },
+        {
+         "id": "6438",
+         "name": "Oranges",
+         "serving": "5oz",
+         "cal": 67.0,
+         "p": 1.33,
+         "c": 16.64,
+         "f": 0.17,
+         "tags": []
+        },
+        {
+         "id": "6568",
+         "name": "Orange Juice",
+         "serving": "8oz",
+         "cal": 107.0,
+         "p": 2.13,
+         "c": 26.64,
+         "f": 0.27,
+         "tags": []
+        },
+        {
+         "id": "6567",
+         "name": "Apple Juice",
+         "serving": "8oz",
+         "cal": 104.0,
+         "p": 0.23,
+         "c": 25.62,
+         "f": 0.29,
+         "tags": []
+        },
+        {
+         "id": "6570",
+         "name": "Lowfat Milk",
+         "serving": "8oz",
+         "cal": 96.0,
+         "p": 7.64,
+         "c": 11.31,
+         "f": 2.2,
+         "tags": []
+        },
+        {
+         "id": "6571",
+         "name": "Chocolate Milk",
+         "serving": "8oz",
+         "cal": 171.0,
+         "p": 10.38,
+         "c": 27.43,
+         "f": 2.36,
+         "tags": []
+        },
+        {
+         "id": "6569",
+         "name": "Nonfat Milk",
+         "serving": "8oz",
+         "cal": 77.0,
+         "p": 7.64,
+         "c": 11.24,
+         "f": 0.18,
+         "tags": []
+        },
+        {
+         "id": "6572",
+         "name": "Soy Milk",
+         "serving": "8oz",
+         "cal": 103.0,
+         "p": 6.66,
+         "c": 7.82,
+         "f": 4.51,
+         "tags": []
+        },
+        {
+         "id": "7530",
+         "name": "Assorted Cereal Cups",
+         "serving": "1.94oz",
+         "cal": 193.0,
+         "p": 3.43,
+         "c": 46.67,
+         "f": 1.03,
+         "tags": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
