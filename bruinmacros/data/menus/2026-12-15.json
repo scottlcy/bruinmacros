@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated": "2026-12-15T10:48:38+00:00",
+ "updated": "2026-12-15T19:33:38+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -1164,6 +1164,22 @@
      "name": "All Day",
      "stations": [
       {
+       "name": "Breakfast Specials",
+       "items": [
+        {
+         "id": "10799",
+         "name": "Breakfast Bowl",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
        "name": "TOASTED SANDWICHES",
        "items": [
         {
@@ -1470,16 +1486,6 @@
       {
        "name": "DOLCI",
        "items": [
-        {
-         "id": "8417",
-         "name": "Tuesday - Tiramisu",
-         "serving": "9.97oz",
-         "cal": 1011.0,
-         "p": 23.48,
-         "c": 66.87,
-         "f": 80.99,
-         "tags": []
-        },
         {
          "id": "734",
          "name": "Breyers® Chocolate Ice Cream",
