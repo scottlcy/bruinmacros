@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated": "2026-12-14T14:09:02+00:00",
+ "updated": "2026-12-15T10:48:38+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -1148,6 +1148,557 @@
          "p": 3.43,
          "c": 46.67,
          "f": 1.03,
+         "tags": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Café 1919",
+   "url": "https://dining.ucla.edu/cafe-1919/",
+   "meals": [
+    {
+     "name": "All Day",
+     "stations": [
+      {
+       "name": "TOASTED SANDWICHES",
+       "items": [
+        {
+         "id": "404",
+         "name": "Ham & Swiss Sandwich",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "628",
+         "name": "Roasted Turkey & Provolone Sandwich",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "400",
+         "name": "Chicken Pesto Sandwich",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "GRAB & GO",
+       "items": [
+        {
+         "id": "6938",
+         "name": "Parfait Fresh Berry",
+         "serving": "10oz",
+         "cal": 138.0,
+         "p": 13.06,
+         "c": 20.83,
+         "f": 1.11,
+         "tags": []
+        },
+        {
+         "id": "5061",
+         "name": "Overnight Oats",
+         "serving": "4oz",
+         "cal": 252.0,
+         "p": 8.13,
+         "c": 45.26,
+         "f": 5.28,
+         "tags": []
+        },
+        {
+         "id": "7006",
+         "name": "Peanut Butter and Egg Protein Box",
+         "serving": "10.5oz",
+         "cal": 570.0,
+         "p": 28.18,
+         "c": 30.38,
+         "f": 38.63,
+         "tags": []
+        },
+        {
+         "id": "7095",
+         "name": "Crudite Box",
+         "serving": "23.19oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "GRAB & GO SANDWICHES",
+       "items": [
+        {
+         "id": "6937",
+         "name": "Italian Sandwich",
+         "serving": "15oz",
+         "cal": 1144.0,
+         "p": 52.29,
+         "c": 48.42,
+         "f": 87.91,
+         "tags": []
+        },
+        {
+         "id": "798",
+         "name": "Avocado BLT Sandwich",
+         "serving": "9.9oz",
+         "cal": 733.0,
+         "p": 8.03,
+         "c": 33.39,
+         "f": 63.39,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "INSALATE",
+       "items": [
+        {
+         "id": "6540",
+         "name": "Caesar",
+         "serving": "7oz",
+         "cal": 143.0,
+         "p": 24.75,
+         "c": 5.59,
+         "f": 6.17,
+         "tags": []
+        },
+        {
+         "id": "634",
+         "name": "Chicken Caesar",
+         "serving": "8oz",
+         "cal": 257.0,
+         "p": 43.64,
+         "c": 3.94,
+         "f": 8.52,
+         "tags": []
+        },
+        {
+         "id": "633",
+         "name": "Gamberetti",
+         "serving": "9oz",
+         "cal": 424.0,
+         "p": 35.9,
+         "c": 5.81,
+         "f": 31.03,
+         "tags": []
+        },
+        {
+         "id": "636",
+         "name": "Mediterranean Salad",
+         "serving": "12.01oz",
+         "cal": 459.0,
+         "p": 6.74,
+         "c": 35.2,
+         "f": 43.57,
+         "tags": []
+        },
+        {
+         "id": "7890",
+         "name": "Insalata Di Salmone",
+         "serving": "11.51oz",
+         "cal": 254.0,
+         "p": 23.98,
+         "c": 8.81,
+         "f": 13.9,
+         "tags": []
+        },
+        {
+         "id": "646",
+         "name": "Pollo Verdura",
+         "serving": "12.81oz",
+         "cal": 340.0,
+         "p": 31.59,
+         "c": 21.46,
+         "f": 12.45,
+         "tags": []
+        },
+        {
+         "id": "439",
+         "name": "Asian Chicken Salad",
+         "serving": "10.2oz",
+         "cal": 464.0,
+         "p": 29.92,
+         "c": 27.35,
+         "f": 24.63,
+         "tags": []
+        },
+        {
+         "id": "3716",
+         "name": "BBQ Chicken Salad",
+         "serving": "11.72oz",
+         "cal": 978.0,
+         "p": 29.77,
+         "c": 34.85,
+         "f": 79.69,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "PANINI",
+       "items": [
+        {
+         "id": "664",
+         "name": "Pollo Parma",
+         "serving": "11.78oz",
+         "cal": 681.0,
+         "p": 51.59,
+         "c": 48.92,
+         "f": 29.75,
+         "tags": []
+        },
+        {
+         "id": "666",
+         "name": "Florentino",
+         "serving": "12.25oz",
+         "cal": 888.0,
+         "p": 43.12,
+         "c": 46.28,
+         "f": 55.34,
+         "tags": []
+        },
+        {
+         "id": "5276",
+         "name": "Tacchino",
+         "serving": "15.75oz",
+         "cal": 955.0,
+         "p": 50.31,
+         "c": 53.52,
+         "f": 60.31,
+         "tags": []
+        },
+        {
+         "id": "5913",
+         "name": "Campania",
+         "serving": "10.84oz",
+         "cal": 394.0,
+         "p": 21.23,
+         "c": 51.95,
+         "f": 11.09,
+         "tags": []
+        },
+        {
+         "id": "6537",
+         "name": "Heirloom Tomato Caprese",
+         "serving": "7.18oz",
+         "cal": 346.0,
+         "p": 15.28,
+         "c": 49.18,
+         "f": 9.17,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "PIZZETTE",
+       "items": [
+        {
+         "id": "5907",
+         "name": "Pepperoni",
+         "serving": "12oz",
+         "cal": 1031.0,
+         "p": 42.41,
+         "c": 70.23,
+         "f": 64.04,
+         "tags": []
+        },
+        {
+         "id": "5896",
+         "name": "Formaggi",
+         "serving": "10.75oz",
+         "cal": 820.0,
+         "p": 35.07,
+         "c": 70.42,
+         "f": 44.36,
+         "tags": []
+        },
+        {
+         "id": "5897",
+         "name": "Genova",
+         "serving": "12.5oz",
+         "cal": 862.0,
+         "p": 58.28,
+         "c": 71.04,
+         "f": 37.52,
+         "tags": []
+        },
+        {
+         "id": "5906",
+         "name": "Margherita",
+         "serving": "12.05oz",
+         "cal": 826.0,
+         "p": 35.24,
+         "c": 71.89,
+         "f": 44.4,
+         "tags": []
+        },
+        {
+         "id": "5905",
+         "name": "Carnivora",
+         "serving": "13oz",
+         "cal": 915.0,
+         "p": 39.79,
+         "c": 75.26,
+         "f": 48.67,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "DOLCI",
+       "items": [
+        {
+         "id": "8417",
+         "name": "Tuesday - Tiramisu",
+         "serving": "9.97oz",
+         "cal": 1011.0,
+         "p": 23.48,
+         "c": 66.87,
+         "f": 80.99,
+         "tags": []
+        },
+        {
+         "id": "734",
+         "name": "Breyers® Chocolate Ice Cream",
+         "serving": "4oz",
+         "cal": 225.0,
+         "p": 3.95,
+         "c": 27.67,
+         "f": 11.86,
+         "tags": []
+        },
+        {
+         "id": "735",
+         "name": "Breyers® Cookies N Cream Ice Cream",
+         "serving": "16oz",
+         "cal": 1080.0,
+         "p": 17.01,
+         "c": 136.55,
+         "f": 34.01,
+         "tags": []
+        },
+        {
+         "id": "736",
+         "name": "ICE CREAM BREYERS REESES PINT",
+         "serving": "16oz",
+         "cal": 1007.0,
+         "p": 10.07,
+         "c": 95.73,
+         "f": 65.49,
+         "tags": []
+        },
+        {
+         "id": "737",
+         "name": "Breyers® Snickers Ice Cream",
+         "serving": "5.12oz",
+         "cal": 349.0,
+         "p": 5.8,
+         "c": 49.3,
+         "f": 14.5,
+         "tags": []
+        },
+        {
+         "id": "738",
+         "name": "Breyers® TWIX Ice Cream",
+         "serving": "5.12oz",
+         "cal": 330.0,
+         "p": 5.0,
+         "c": 47.84,
+         "f": 13.46,
+         "tags": []
+        },
+        {
+         "id": "739",
+         "name": "Breyers® Vanilla Ice Cream",
+         "serving": "32oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "SALAD DRESSINGS",
+       "items": [
+        {
+         "id": "113",
+         "name": "Ranch Dressing",
+         "serving": "1.96oz",
+         "cal": 232.0,
+         "p": 0.84,
+         "c": 1.22,
+         "f": 24.59,
+         "tags": []
+        },
+        {
+         "id": "207",
+         "name": "Vegan Caesar Dressing",
+         "serving": "2.16oz",
+         "cal": 180.0,
+         "p": 0.32,
+         "c": 5.25,
+         "f": 20.06,
+         "tags": []
+        },
+        {
+         "id": "119",
+         "name": "Balsamic Vinaigrette",
+         "serving": "2.05oz",
+         "cal": 373.0,
+         "p": 0.05,
+         "c": 1.23,
+         "f": 39.36,
+         "tags": []
+        },
+        {
+         "id": "2215",
+         "name": "Red Wine Vinaigrette",
+         "serving": "2.02oz",
+         "cal": 326.0,
+         "p": 0.06,
+         "c": 0.35,
+         "f": 34.64,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "SIDES",
+       "items": [
+        {
+         "id": "5428",
+         "name": "Chocolate Chip Cookie",
+         "serving": "4oz",
+         "cal": 483.0,
+         "p": 7.27,
+         "c": 46.82,
+         "f": 23.08,
+         "tags": []
+        },
+        {
+         "id": "5429",
+         "name": "Oatmeal Raisin Cookie",
+         "serving": "4.14oz",
+         "cal": 470.0,
+         "p": 7.82,
+         "c": 70.97,
+         "f": 18.01,
+         "tags": []
+        },
+        {
+         "id": "6557",
+         "name": "Sea Salt Kettle Chips",
+         "serving": "1.52oz",
+         "cal": 231.0,
+         "p": 3.0,
+         "c": 25.0,
+         "f": 13.0,
+         "tags": []
+        },
+        {
+         "id": "6558",
+         "name": "BBQ Kettle Chips",
+         "serving": "1.5oz",
+         "cal": 213.0,
+         "p": 3.03,
+         "c": 25.74,
+         "f": 12.11,
+         "tags": []
+        },
+        {
+         "id": "6563",
+         "name": "Smartfood White Cheddar Popcorn",
+         "serving": "1.5oz",
+         "cal": 243.0,
+         "p": 4.54,
+         "c": 22.71,
+         "f": 15.14,
+         "tags": []
+        },
+        {
+         "id": "457",
+         "name": "Baked Lays Potato Chips",
+         "serving": "1.13oz",
+         "cal": 140.0,
+         "p": 1.99,
+         "c": 23.93,
+         "f": 3.99,
+         "tags": []
+        },
+        {
+         "id": "6560",
+         "name": "Jalapeno Kettle Chips",
+         "serving": "1.5oz",
+         "cal": 319.0,
+         "p": 3.03,
+         "c": 24.23,
+         "f": 10.6,
+         "tags": []
+        },
+        {
+         "id": "6437",
+         "name": "Banana",
+         "serving": "5oz",
+         "cal": 126.0,
+         "p": 1.54,
+         "c": 32.34,
+         "f": 0.47,
+         "tags": []
+        },
+        {
+         "id": "6438",
+         "name": "Oranges",
+         "serving": "5oz",
+         "cal": 67.0,
+         "p": 1.33,
+         "c": 16.64,
+         "f": 0.17,
+         "tags": []
+        },
+        {
+         "id": "451",
+         "name": "Fuji Apple",
+         "serving": "5.66oz",
+         "cal": 102.0,
+         "p": 0.32,
+         "c": 24.41,
+         "f": 0.29,
+         "tags": []
+        },
+        {
+         "id": "452",
+         "name": "Granny Smith Apple",
+         "serving": "6.4oz",
+         "cal": 105.0,
+         "p": 0.8,
+         "c": 24.67,
+         "f": 0.34,
          "tags": []
         }
        ]
