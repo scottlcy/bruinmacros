@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "updated": "2026-12-16T11:45:25+00:00",
+ "updated": "2026-12-16T21:43:30+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -1163,6 +1163,21 @@
     {
      "name": "All Day",
      "stations": [
+      {
+       "name": "Breakfast Specials",
+       "items": [
+        {
+         "id": "3746",
+         "name": "Bruin Waffle Plate",
+         "serving": "8.58oz",
+         "cal": 476.0,
+         "p": 28.27,
+         "c": 62.62,
+         "f": 39.16,
+         "tags": []
+        }
+       ]
+      },
       {
        "name": "TOASTED SANDWICHES",
        "items": [

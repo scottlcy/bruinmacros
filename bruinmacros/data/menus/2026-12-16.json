@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16T11:45:08+00:00",
+ "updated": "2026-12-16T21:43:10+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -1163,6 +1163,21 @@
     {
      "name": "All Day",
      "stations": [
+      {
+       "name": "Breakfast Specials",
+       "items": [
+        {
+         "id": "3600",
+         "name": "The Griddler",
+         "serving": "8.72oz",
+         "cal": 279.0,
+         "p": 14.08,
+         "c": 14.01,
+         "f": 47.05,
+         "tags": []
+        }
+       ]
+      },
       {
        "name": "TOASTED SANDWICHES",
        "items": [
