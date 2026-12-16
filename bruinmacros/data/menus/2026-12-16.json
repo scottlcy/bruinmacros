@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-15T19:33:59+00:00",
+ "updated": "2026-12-16T06:33:40+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -1470,16 +1470,6 @@
       {
        "name": "DOLCI",
        "items": [
-        {
-         "id": "8417",
-         "name": "Tuesday - Tiramisu",
-         "serving": "9.97oz",
-         "cal": 1011.0,
-         "p": 23.48,
-         "c": 66.87,
-         "f": 80.99,
-         "tags": []
-        },
         {
          "id": "734",
          "name": "Breyers® Chocolate Ice Cream",
