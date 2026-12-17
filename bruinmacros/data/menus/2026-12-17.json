@@ -1,8 +1,474 @@
 {
  "date": "2026-12-17",
- "updated": "2026-12-17T18:25:53+00:00",
+ "updated": "2026-12-17T22:48:42+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
+  {
+   "name": "De Neve",
+   "url": "https://dining.ucla.edu/de-neve-dining/",
+   "meals": [
+    {
+     "name": "Lunch",
+     "stations": [
+      {
+       "name": "Theme of the Day",
+       "items": [
+        {
+         "id": "1250",
+         "name": "Caribbean",
+         "serving": "0.1oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "The Front Burner",
+       "items": [
+        {
+         "id": "6267",
+         "name": "Camarones Guisados",
+         "serving": "4.46oz",
+         "cal": 216.0,
+         "p": 9.16,
+         "c": 5.67,
+         "f": 16.41,
+         "tags": []
+        },
+        {
+         "id": "7341",
+         "name": "Steamed Rice",
+         "serving": "3oz",
+         "cal": 318.0,
+         "p": 6.37,
+         "c": 68.62,
+         "f": 0.87,
+         "tags": []
+        },
+        {
+         "id": "6268",
+         "name": "Hearty Vegetable Stew",
+         "serving": "5.24oz",
+         "cal": 65.0,
+         "p": 2.63,
+         "c": 10.63,
+         "f": 1.6,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "The Kitchen",
+       "items": [
+        {
+         "id": "3228",
+         "name": "Oven Roasted Mojito Chicken",
+         "serving": "9.12oz",
+         "cal": 368.0,
+         "p": 26.64,
+         "c": 16.59,
+         "f": 22.4,
+         "tags": []
+        },
+        {
+         "id": "3233",
+         "name": "Fried Yuca",
+         "serving": "3oz",
+         "cal": 187.0,
+         "p": 0.53,
+         "c": 28.99,
+         "f": 7.35,
+         "tags": []
+        },
+        {
+         "id": "3245",
+         "name": "Cuban-Style Tofu Escabeche",
+         "serving": "2.45oz",
+         "cal": 98.0,
+         "p": 3.57,
+         "c": 4.65,
+         "f": 7.38,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "The Pizzeria",
+       "items": [
+        {
+         "id": "3359",
+         "name": "Jerk Shrimp Pizza",
+         "serving": "3.74oz",
+         "cal": 291.0,
+         "p": 10.26,
+         "c": 23.41,
+         "f": 16.7,
+         "tags": []
+        },
+        {
+         "id": "2370",
+         "name": "Cheese Pizza",
+         "serving": "3.24oz",
+         "cal": 280.0,
+         "p": 7.44,
+         "c": 23.33,
+         "f": 16.83,
+         "tags": []
+        },
+        {
+         "id": "3801",
+         "name": "Pepperoni Pizza",
+         "serving": "3.55oz",
+         "cal": 324.0,
+         "p": 8.98,
+         "c": 23.35,
+         "f": 20.84,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "The Grill",
+       "items": [
+        {
+         "id": "6204",
+         "name": "Bruin Burger",
+         "serving": "8.61oz",
+         "cal": 440.0,
+         "p": 33.45,
+         "c": 35.5,
+         "f": 18.79,
+         "tags": []
+        },
+        {
+         "id": "6205",
+         "name": "Bruin Cheeseburger",
+         "serving": "9.14oz",
+         "cal": 492.0,
+         "p": 36.42,
+         "c": 36.23,
+         "f": 23.23,
+         "tags": []
+        },
+        {
+         "id": "1922",
+         "name": "LA Hot Chicken Sandwich",
+         "serving": "9.16oz",
+         "cal": 561.0,
+         "p": 22.72,
+         "c": 62.49,
+         "f": 24.95,
+         "tags": []
+        },
+        {
+         "id": "7091",
+         "name": "Turkey Bacon Avocado Burger",
+         "serving": "11.57oz",
+         "cal": 643.0,
+         "p": 30.3,
+         "c": 32.53,
+         "f": 42.82,
+         "tags": []
+        },
+        {
+         "id": "7180",
+         "name": "Honey Habanero Pulled Pork Sandwich",
+         "serving": "7.44oz",
+         "cal": 389.0,
+         "p": 15.87,
+         "c": 40.92,
+         "f": 18.09,
+         "tags": []
+        },
+        {
+         "id": "8468",
+         "name": "Beyond Burger",
+         "serving": "7.63oz",
+         "cal": 394.0,
+         "p": 26.46,
+         "c": 39.35,
+         "f": 16.32,
+         "tags": []
+        },
+        {
+         "id": "6931",
+         "name": "Sweet Potato Fries",
+         "serving": "4oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "Harvest Kitchen",
+       "items": [
+        {
+         "id": "9522",
+         "name": "Spicy Caribbean Mahi Mahi",
+         "serving": "6.36oz",
+         "cal": 195.0,
+         "p": 18.18,
+         "c": 13.12,
+         "f": 7.44,
+         "tags": []
+        },
+        {
+         "id": "7327",
+         "name": "Cilantro Rice",
+         "serving": "3.68oz",
+         "cal": 124.0,
+         "p": 2.1,
+         "c": 21.92,
+         "f": 2.66,
+         "tags": []
+        },
+        {
+         "id": "7344",
+         "name": "Cuban Black Beans",
+         "serving": "7.78oz",
+         "cal": 165.0,
+         "p": 7.65,
+         "c": 26.26,
+         "f": 3.51,
+         "tags": []
+        },
+        {
+         "id": "10041",
+         "name": "Rustic Sausage Potato Kale Soup",
+         "serving": "5.98oz",
+         "cal": 63.0,
+         "p": 3.22,
+         "c": 8.88,
+         "f": 1.9,
+         "tags": []
+        },
+        {
+         "id": "10040",
+         "name": "Potato Dumpling Soup",
+         "serving": "6oz",
+         "cal": 149.0,
+         "p": 3.11,
+         "c": 13.19,
+         "f": 9.49,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Seasonal Sides",
+       "items": [
+        {
+         "id": "6904",
+         "name": "Garlicky Green Beans",
+         "serving": "2.22oz",
+         "cal": 29.0,
+         "p": 1.4,
+         "c": 5.85,
+         "f": 0.38,
+         "tags": []
+        },
+        {
+         "id": "3286",
+         "name": "Roasted Carrots w/ Smoked Jalapeño Butter",
+         "serving": "3.38oz",
+         "cal": 108.0,
+         "p": 0.83,
+         "c": 8.25,
+         "f": 9.78,
+         "tags": []
+        },
+        {
+         "id": "7338",
+         "name": "Roasted Fingerling Potato",
+         "serving": "1.11oz",
+         "cal": 27.0,
+         "p": 0.71,
+         "c": 5.59,
+         "f": 0.27,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Field Greens Bar",
+       "items": [
+        {
+         "id": "3210",
+         "name": "Ranch Dressing",
+         "serving": "1.01oz",
+         "cal": 120.0,
+         "p": 0.43,
+         "c": 0.62,
+         "f": 12.63,
+         "tags": []
+        },
+        {
+         "id": "112",
+         "name": "Caesar Salad Dressing",
+         "serving": "2oz",
+         "cal": 690.0,
+         "p": 1.1,
+         "c": 0.88,
+         "f": 75.1,
+         "tags": []
+        },
+        {
+         "id": "142",
+         "name": "Grilled Rosemary Chicken Breast",
+         "serving": "4oz",
+         "cal": 165.0,
+         "p": 26.08,
+         "c": 0.27,
+         "f": 3.34,
+         "tags": []
+        },
+        {
+         "id": "5939",
+         "name": "Salad Bar",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "Market Salads & Fruit",
+       "items": [
+        {
+         "id": "465",
+         "name": "Watermelon",
+         "serving": "1oz",
+         "cal": 9.0,
+         "p": 0.17,
+         "c": 2.13,
+         "f": 0.04,
+         "tags": []
+        },
+        {
+         "id": "813",
+         "name": "Pineapple",
+         "serving": "1oz",
+         "cal": 15.0,
+         "p": 0.15,
+         "c": 3.7,
+         "f": 0.03,
+         "tags": []
+        },
+        {
+         "id": "463",
+         "name": "Cantaloupe",
+         "serving": "1oz",
+         "cal": 10.0,
+         "p": 0.24,
+         "c": 2.3,
+         "f": 0.05,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "The Sweet Stop",
+       "items": [
+        {
+         "id": "278",
+         "name": "Cheesecake",
+         "serving": "3.38oz",
+         "cal": 2988.0,
+         "p": 5.64,
+         "c": 24.42,
+         "f": 20.4,
+         "tags": []
+        },
+        {
+         "id": "299",
+         "name": "Old-Fashioned Oatmeal Raisin Cookie",
+         "serving": "1.3oz",
+         "cal": 152.0,
+         "p": 2.11,
+         "c": 22.86,
+         "f": 5.87,
+         "tags": []
+        },
+        {
+         "id": "3964",
+         "name": "Key Lime Pie",
+         "serving": "4.55oz",
+         "cal": 402.0,
+         "p": 7.81,
+         "c": 60.34,
+         "f": 13.44,
+         "tags": []
+        },
+        {
+         "id": "3954",
+         "name": "Chipmunk Bar",
+         "serving": "1.79oz",
+         "cal": 170.0,
+         "p": 3.26,
+         "c": 23.37,
+         "f": 8.22,
+         "tags": []
+        },
+        {
+         "id": "237",
+         "name": "Blackberry Peach Crisp",
+         "serving": "4.34oz",
+         "cal": 111.0,
+         "p": 1.67,
+         "c": 39.87,
+         "f": 4.38,
+         "tags": []
+        },
+        {
+         "id": "4910",
+         "name": "Peach Cobbler",
+         "serving": "5.55oz",
+         "cal": 278.0,
+         "p": 3.46,
+         "c": 51.99,
+         "f": 11.22,
+         "tags": []
+        },
+        {
+         "id": "9599",
+         "name": "Yogurt Bar",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "9600",
+         "name": "Ice Cream & Frozen Yogurt Bar",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   {
    "name": "The Study at Hedrick",
    "url": "https://dining.ucla.edu/the-study-at-hedrick/",
