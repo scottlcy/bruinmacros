@@ -1,8 +1,453 @@
 {
  "date": "2026-12-18",
- "updated": "2026-12-17T22:49:00+00:00",
+ "updated": "2026-12-18T02:18:45+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
+  {
+   "name": "De Neve",
+   "url": "https://dining.ucla.edu/de-neve-dining/",
+   "meals": [
+    {
+     "name": "Lunch",
+     "stations": [
+      {
+       "name": "Theme of the Day",
+       "items": [
+        {
+         "id": "1230",
+         "name": "LA Street Food",
+         "serving": "0.1oz",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "The Front Burner",
+       "items": [
+        {
+         "id": "6269",
+         "name": "Carne Asada Bowl",
+         "serving": "7.68oz",
+         "cal": 410.0,
+         "p": 24.57,
+         "c": 42.0,
+         "f": 14.99,
+         "tags": []
+        },
+        {
+         "id": "6270",
+         "name": "Beyond Beef Bowl",
+         "serving": "7.28oz",
+         "cal": 353.0,
+         "p": 17.29,
+         "c": 50.56,
+         "f": 8.5,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "The Kitchen",
+       "items": [
+        {
+         "id": "3367",
+         "name": "Pork Carnitas Nachos w/ Monterrey Jack Cheese Sauce",
+         "serving": "6.91oz",
+         "cal": 498.0,
+         "p": 13.61,
+         "c": 48.32,
+         "f": 27.9,
+         "tags": []
+        },
+        {
+         "id": "3403",
+         "name": "Guacamole Nachos",
+         "serving": "6.42oz",
+         "cal": 509.0,
+         "p": 13.9,
+         "c": 60.74,
+         "f": 23.68,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "The Pizzeria",
+       "items": [
+        {
+         "id": "3426",
+         "name": "Flaming Hot Cheetos Pizza",
+         "serving": "3.74oz",
+         "cal": 346.0,
+         "p": 7.9,
+         "c": 29.48,
+         "f": 21.28,
+         "tags": []
+        },
+        {
+         "id": "3821",
+         "name": "Pepper & Mushroom Pizza",
+         "serving": "3.67oz",
+         "cal": 278.0,
+         "p": 7.63,
+         "c": 23.87,
+         "f": 16.83,
+         "tags": []
+        },
+        {
+         "id": "3094",
+         "name": "Jalapeño Popper Pizza",
+         "serving": "3.74oz",
+         "cal": 383.0,
+         "p": 12.53,
+         "c": 24.08,
+         "f": 25.79,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "The Grill",
+       "items": [
+        {
+         "id": "6204",
+         "name": "Bruin Burger",
+         "serving": "8.61oz",
+         "cal": 440.0,
+         "p": 33.45,
+         "c": 35.5,
+         "f": 18.79,
+         "tags": []
+        },
+        {
+         "id": "6205",
+         "name": "Bruin Cheeseburger",
+         "serving": "9.14oz",
+         "cal": 492.0,
+         "p": 36.42,
+         "c": 36.23,
+         "f": 23.23,
+         "tags": []
+        },
+        {
+         "id": "1922",
+         "name": "LA Hot Chicken Sandwich",
+         "serving": "9.16oz",
+         "cal": 561.0,
+         "p": 22.72,
+         "c": 62.49,
+         "f": 24.95,
+         "tags": []
+        },
+        {
+         "id": "2601",
+         "name": "Pastrami Burger",
+         "serving": "10.06oz",
+         "cal": 593.0,
+         "p": 41.37,
+         "c": 34.7,
+         "f": 32.93,
+         "tags": []
+        },
+        {
+         "id": "10039",
+         "name": "Baja Fish Sandwich",
+         "serving": "7.68oz",
+         "cal": 497.0,
+         "p": 22.96,
+         "c": 50.11,
+         "f": 21.91,
+         "tags": []
+        },
+        {
+         "id": "8468",
+         "name": "Beyond Burger",
+         "serving": "7.63oz",
+         "cal": 394.0,
+         "p": 26.46,
+         "c": 39.35,
+         "f": 16.32,
+         "tags": []
+        },
+        {
+         "id": "9043",
+         "name": "Curly Fries",
+         "serving": "4oz",
+         "cal": 214.0,
+         "p": 2.66,
+         "c": 26.66,
+         "f": 10.66,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Harvest Kitchen",
+       "items": [
+        {
+         "id": "6912",
+         "name": "BBQ Chipotle Chicken Thigh",
+         "serving": "3.01oz",
+         "cal": 111.0,
+         "p": 11.9,
+         "c": 6.5,
+         "f": 3.4,
+         "tags": []
+        },
+        {
+         "id": "6915",
+         "name": "Quinoa Pilaf",
+         "serving": "4.45oz",
+         "cal": 228.0,
+         "p": 8.64,
+         "c": 39.41,
+         "f": 3.97,
+         "tags": []
+        },
+        {
+         "id": "6785",
+         "name": "Espinacas con Garbanzos",
+         "serving": "3.69oz",
+         "cal": 101.0,
+         "p": 3.9,
+         "c": 11.77,
+         "f": 4.49,
+         "tags": []
+        },
+        {
+         "id": "108",
+         "name": "Boston Clam Chowder",
+         "serving": "6oz",
+         "cal": 158.0,
+         "p": 6.9,
+         "c": 13.02,
+         "f": 7.82,
+         "tags": []
+        },
+        {
+         "id": "116",
+         "name": "Broccoli Cheddar Soup",
+         "serving": "6oz",
+         "cal": 385.0,
+         "p": 8.57,
+         "c": 11.03,
+         "f": 31.72,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Seasonal Sides",
+       "items": [
+        {
+         "id": "7339",
+         "name": "Roasted Carrots",
+         "serving": "3.91oz",
+         "cal": 69.0,
+         "p": 1.01,
+         "c": 10.36,
+         "f": 2.86,
+         "tags": []
+        },
+        {
+         "id": "7335",
+         "name": "Roasted Broccoli w/ Garlic",
+         "serving": "3.24oz",
+         "cal": 85.0,
+         "p": 2.65,
+         "c": 5.21,
+         "f": 6.36,
+         "tags": []
+        },
+        {
+         "id": "6903",
+         "name": "Pan Roasted Mushrooms with Onions",
+         "serving": "2.8oz",
+         "cal": 36.0,
+         "p": 2.03,
+         "c": 4.25,
+         "f": 1.47,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "Field Greens Bar",
+       "items": [
+        {
+         "id": "3210",
+         "name": "Ranch Dressing",
+         "serving": "1.01oz",
+         "cal": 120.0,
+         "p": 0.43,
+         "c": 0.62,
+         "f": 12.63,
+         "tags": []
+        },
+        {
+         "id": "112",
+         "name": "Caesar Salad Dressing",
+         "serving": "2oz",
+         "cal": 690.0,
+         "p": 1.1,
+         "c": 0.88,
+         "f": 75.1,
+         "tags": []
+        },
+        {
+         "id": "142",
+         "name": "Grilled Rosemary Chicken Breast",
+         "serving": "4oz",
+         "cal": 165.0,
+         "p": 26.08,
+         "c": 0.27,
+         "f": 3.34,
+         "tags": []
+        },
+        {
+         "id": "5939",
+         "name": "Salad Bar",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      },
+      {
+       "name": "Market Salads & Fruit",
+       "items": [
+        {
+         "id": "465",
+         "name": "Watermelon",
+         "serving": "1oz",
+         "cal": 9.0,
+         "p": 0.17,
+         "c": 2.13,
+         "f": 0.04,
+         "tags": []
+        },
+        {
+         "id": "813",
+         "name": "Pineapple",
+         "serving": "1oz",
+         "cal": 15.0,
+         "p": 0.15,
+         "c": 3.7,
+         "f": 0.03,
+         "tags": []
+        },
+        {
+         "id": "463",
+         "name": "Cantaloupe",
+         "serving": "1oz",
+         "cal": 10.0,
+         "p": 0.24,
+         "c": 2.3,
+         "f": 0.05,
+         "tags": []
+        }
+       ]
+      },
+      {
+       "name": "The Sweet Stop",
+       "items": [
+        {
+         "id": "248",
+         "name": "Twinkie Cake",
+         "serving": "2.05oz",
+         "cal": 315.0,
+         "p": 2.89,
+         "c": 33.94,
+         "f": 20.31,
+         "tags": []
+        },
+        {
+         "id": "302",
+         "name": "Sugar Cookies",
+         "serving": "1.3oz",
+         "cal": 180.0,
+         "p": 2.14,
+         "c": 18.98,
+         "f": 10.65,
+         "tags": []
+        },
+        {
+         "id": "307",
+         "name": "Cherry Almond Crumble Pie",
+         "serving": "3.2oz",
+         "cal": 226.0,
+         "p": 3.52,
+         "c": 27.11,
+         "f": 11.37,
+         "tags": []
+        },
+        {
+         "id": "312",
+         "name": "Almond Fudge Bar",
+         "serving": "2.26oz",
+         "cal": 268.0,
+         "p": 4.21,
+         "c": 38.31,
+         "f": 13.75,
+         "tags": []
+        },
+        {
+         "id": "4114",
+         "name": "Chocolate Cream Mousse",
+         "serving": "4.07oz",
+         "cal": 413.0,
+         "p": 3.66,
+         "c": 17.16,
+         "f": 33.06,
+         "tags": []
+        },
+        {
+         "id": "8570",
+         "name": "Chocolate Tres Leches Cake",
+         "serving": "5.16oz",
+         "cal": 459.0,
+         "p": 7.81,
+         "c": 50.76,
+         "f": 24.43,
+         "tags": []
+        },
+        {
+         "id": "9599",
+         "name": "Yogurt Bar",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        },
+        {
+         "id": "9600",
+         "name": "Ice Cream & Frozen Yogurt Bar",
+         "serving": "",
+         "cal": 0,
+         "p": 0,
+         "c": 0,
+         "f": 0,
+         "tags": [],
+         "nodata": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   {
    "name": "The Study at Hedrick",
    "url": "https://dining.ucla.edu/the-study-at-hedrick/",

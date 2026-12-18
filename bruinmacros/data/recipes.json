@@ -40,8 +40,8 @@
   "c": 60.74,
   "p": 13.9,
   "tags": [],
-  "fetched": "2026-11-05",
-  "seen": "2026-12-04"
+  "fetched": "2026-12-17",
+  "seen": "2026-12-17"
  },
  "3801": {
   "name": "Pepperoni Pizza",
@@ -240,7 +240,7 @@
   "p": 2.65,
   "tags": [],
   "fetched": "2026-11-28",
-  "seen": "2026-12-11"
+  "seen": "2026-12-17"
  },
  "7338": {
   "name": "Roasted Fingerling Potato",
@@ -1168,7 +1168,7 @@
   "tags": [],
   "nodata": true,
   "fetched": "2026-11-28",
-  "seen": "2026-12-11"
+  "seen": "2026-12-17"
  },
  "124": {
   "name": "Chicken Noodle Soup",
@@ -4156,18 +4156,18 @@
   "p": 2.03,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-12-11"
+  "seen": "2026-12-17"
  },
  "6915": {
   "name": "Quinoa Pilaf",
   "serving": "4.45oz",
-  "cal": 229.0,
+  "cal": 228.0,
   "f": 3.97,
   "c": 39.41,
   "p": 8.64,
   "tags": [],
-  "fetched": "2026-11-01",
-  "seen": "2026-11-27"
+  "fetched": "2026-12-17",
+  "seen": "2026-12-17"
  },
  "692": {
   "name": "Tuna Salad",
@@ -9565,7 +9565,7 @@
   "p": 3.66,
   "tags": [],
   "fetched": "2026-11-30",
-  "seen": "2026-12-11"
+  "seen": "2026-12-17"
  },
  "4273": {
   "name": "Roasted Chicken w/ Grilled Potato & Apple",
@@ -12338,7 +12338,7 @@
   "p": 7.63,
   "tags": [],
   "fetched": "2026-12-09",
-  "seen": "2026-12-10"
+  "seen": "2026-12-17"
  },
  "3954": {
   "name": "Chipmunk Bar",
@@ -13047,7 +13047,7 @@
   "p": 6.9,
   "tags": [],
   "fetched": "2026-12-10",
-  "seen": "2026-12-11"
+  "seen": "2026-12-17"
  },
  "1156": {
   "name": "Mexican Rice",
@@ -13289,7 +13289,7 @@
   "p": 2.89,
   "tags": [],
   "fetched": "2026-12-03",
-  "seen": "2026-12-11"
+  "seen": "2026-12-17"
  },
  "2515": {
   "name": "Cioppino Flatbread",
@@ -13399,7 +13399,7 @@
   "p": 2.14,
   "tags": [],
   "fetched": "2026-12-10",
-  "seen": "2026-12-11"
+  "seen": "2026-12-17"
  },
  "307": {
   "name": "Cherry Almond Crumble Pie",
@@ -13410,7 +13410,7 @@
   "p": 3.52,
   "tags": [],
   "fetched": "2026-12-10",
-  "seen": "2026-12-11"
+  "seen": "2026-12-17"
  },
  "312": {
   "name": "Almond Fudge Bar",
@@ -13421,7 +13421,7 @@
   "p": 4.21,
   "tags": [],
   "fetched": "2026-12-10",
-  "seen": "2026-12-11"
+  "seen": "2026-12-17"
  },
  "3185": {
   "name": "Mexican Style Deviled Shrimp (Camarones a la Diabla)",
@@ -13850,7 +13850,7 @@
   "p": 7.81,
   "tags": [],
   "fetched": "2026-12-10",
-  "seen": "2026-12-11"
+  "seen": "2026-12-17"
  },
  "881": {
   "name": "Tri-Tip, Red Potato, Egg, & Arugula Bowl",
@@ -13883,7 +13883,7 @@
   "p": 2.66,
   "tags": [],
   "fetched": "2026-12-10",
-  "seen": "2026-12-11"
+  "seen": "2026-12-17"
  },
  "9066": {
   "name": "Imogene's Black Bean & Potato Saute",
@@ -16512,7 +16512,7 @@
   "p": 1.01,
   "tags": [],
   "fetched": "2026-12-07",
-  "seen": "2026-12-08"
+  "seen": "2026-12-17"
  },
  "7641": {
   "name": "Chicken Spinach Florentine Lasagna",
@@ -19026,7 +19026,7 @@
   "p": 12.53,
   "tags": [],
   "fetched": "2026-11-21",
-  "seen": "2026-11-27"
+  "seen": "2026-12-17"
  },
  "3247": {
   "name": "Soy Garlic Grilled Flank Steak",
@@ -21375,7 +21375,7 @@
   "p": 22.96,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-11-27"
+  "seen": "2026-12-17"
  },
  "1009": {
   "name": "Forbidden Black Rice",
@@ -21485,7 +21485,7 @@
   "p": 41.37,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-11-27"
+  "seen": "2026-12-17"
  },
  "2957": {
   "name": "White Bean & Tri-Color Quinoa Taco",
@@ -21507,7 +21507,7 @@
   "p": 13.61,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-11-27"
+  "seen": "2026-12-17"
  },
  "3426": {
   "name": "Flaming Hot Cheetos Pizza",
@@ -21518,7 +21518,7 @@
   "p": 7.9,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-11-27"
+  "seen": "2026-12-17"
  },
  "3428": {
   "name": "Chicken Taco w/ Freekeh",
@@ -21562,7 +21562,7 @@
   "p": 24.57,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-11-27"
+  "seen": "2026-12-17"
  },
  "6270": {
   "name": "Beyond Beef Bowl",
@@ -21573,7 +21573,7 @@
   "p": 17.29,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-11-27"
+  "seen": "2026-12-17"
  },
  "6492": {
   "name": "Cochinita Pibil Tacos",
@@ -21595,7 +21595,7 @@
   "p": 3.9,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-11-27"
+  "seen": "2026-12-17"
  },
  "6912": {
   "name": "BBQ Chipotle Chicken Thigh",
@@ -21606,7 +21606,7 @@
   "p": 11.9,
   "tags": [],
   "fetched": "2026-11-26",
-  "seen": "2026-11-27"
+  "seen": "2026-12-17"
  },
  "7315": {
   "name": "Crab Roll Sandwich",
