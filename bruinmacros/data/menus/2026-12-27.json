@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated": "2026-12-27T22:52:21+00:00",
+ "updated": "2026-12-28T02:51:24+00:00",
  "source": "https://dining.ucla.edu",
  "locations": [
   {
@@ -247,10 +247,10 @@
          "id": "1976",
          "name": "Chicken Tortilla Soup",
          "serving": "6.05oz",
-         "cal": 182.0,
-         "p": 9.5,
-         "c": 25.74,
-         "f": 4.85,
+         "cal": 179.0,
+         "p": 9.51,
+         "c": 26.76,
+         "f": 4.71,
          "tags": []
         },
         {
